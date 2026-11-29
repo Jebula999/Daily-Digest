@@ -1,0 +1,100 @@
+{
+ "day": "12-06",
+ "south_africa": [
+  {
+   "year": 2013,
+   "title": "South Africans pay tribute to Nelson Mandela at the Grand Parade in Cape Town",
+   "text": "On 6 December 2013, Capetonians paid tribute to Nelson Mandela a day after he had passed away. The crowd gathered together at the Grand Parade in front of the City Hall in Cape Town, the place where…",
+   "url": "https://sahistory.org.za/dated-event/south-africans-pay-tribute-nelson-mandela-grand-parade-cape-town",
+   "cape_town": true
+  },
+  {
+   "year": 1906,
+   "title": "Self government is granted to the Transvaal",
+   "text": "The Transvaal Colony, former Zuid-Afrikaansche Republiek (ZAR) or Transvaal Republic, was granted self-government status by Britain, according to the terms of the Vereeniging Peace Treaty, signed…",
+   "url": "https://sahistory.org.za/dated-event/self-government-granted-transvaal",
+   "cape_town": false
+  },
+  {
+   "year": 1928,
+   "title": "Clarence Mlami Makwetu is born",
+   "text": "Clarence Mlami Makwetu, former president of the Pan Africanist Congress, is born in Hoyita, in the Cofimvaba district of the Transkei.",
+   "url": "https://sahistory.org.za/dated-event/clarence-mlami-makwetu-born",
+   "cape_town": false
+  },
+  {
+   "year": 1963,
+   "title": "Chief Kaiser Matanzima is elected Chief Minister",
+   "text": "Born in the Eastern Cape, Chief Daliwonga Kaiser Matanzima was made paramount chief of the emigrant Thembu clan. He was a strong proponent of the Apartheid regime’s Bantu Authorities Act (1951).For…",
+   "url": "https://sahistory.org.za/dated-event/chief-kaiser-matanzima-elected-chief-minister",
+   "cape_town": false
+  },
+  {
+   "year": 1977,
+   "title": "Zambian president Kenneth Kaunda refuses to take part in UK",
+   "text": "Kenneth David Kaunda was considered a key figure in the continuing conflict between Zimbabwean liberation movements and Ian Smith's Rhodesia. Zambia offered military bases for both Robert Mugabe's…",
+   "url": "https://sahistory.org.za/dated-event/zambian-president-kenneth-kaunda-refuses-take-part-uk",
+   "cape_town": false
+  },
+  {
+   "year": 1990,
+   "title": "ANC stage marches in major cities",
+   "text": "The African National Congress (ANC) and its allies staged marches in major cities across the country in protest at the delays in the release of political prisoners. These mass mobilisation campaigns…",
+   "url": "https://sahistory.org.za/dated-event/anc-stage-marches-major-cities",
+   "cape_town": false
+  },
+  {
+   "year": 1991,
+   "title": "Headman Tshabalala, founding member of the band Ladysmith Black Mambazo, is shot and killed",
+   "text": "Headman Tshabalala was born in 1945 in Ladysmith, Kwa-Zulu Natal. In 1960, he joined the first incarnation of the band Ladysmith Black Mambazo and sang alongside many of his relatives. The group was…",
+   "url": "https://sahistory.org.za/dated-event/headman-tshabalala-founding-member-band-ladysmith-black-mambazo-shot-and-killed",
+   "cape_town": false
+  },
+  {
+   "year": 1998,
+   "title": "Golfer,Nick Price beats Tiger Woods at Nedbank Million Dollar Golf Tournament at Sun City",
+   "text": "Zimbabwean born golfer, Nick Price beat American golf icon, Tiger Woods in the 1998 Nedbank Million Dollar Golf Tournament. It was Price’s third win of the tournament, having won his first in 1993…",
+   "url": "https://sahistory.org.za/dated-event/golfernick-price-beats-tiger-woods-nedbank-million-dollar-golf-tournament-sun-city",
+   "cape_town": false
+  },
+  {
+   "year": 2006,
+   "title": "Kabila is inaugurated as president of the DRC",
+   "text": "Joseph Kabila was inaugurated as president of the Democratic Republic of the Congo (DRC). Kabila was the country's first democratically elected president in over forty years. President Thabo Mbeki,…",
+   "url": "https://sahistory.org.za/dated-event/kabila-inaugurated-president-drc",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 963,
+   "text": "Leo VIII was ordained a bishop, claiming the Holy See as an antipope supported by Otto the Great.",
+   "url": "https://en.wikipedia.org/wiki/Pope_Leo_VIII",
+   "sa": false
+  },
+  {
+   "year": 1865,
+   "text": "Slavery in the United States was officially abolished with the ratification of the Thirteenth Amendment to the U.S. Constitution.",
+   "url": "https://en.wikipedia.org/wiki/Slavery_in_the_United_States",
+   "sa": false
+  },
+  {
+   "year": 1941,
+   "text": "The British Secret Intelligence Service established a facility known as Camp X in Ontario, Canada, to train covert agents in clandestine operations.",
+   "url": "https://en.wikipedia.org/wiki/MI6",
+   "sa": false
+  },
+  {
+   "year": 1957,
+   "text": "The first U.S. attempt to launch a satellite failed with an explosion on the launch pad at Cape Canaveral.",
+   "url": "https://en.wikipedia.org/wiki/Vanguard_TV-3",
+   "sa": true
+  },
+  {
+   "year": 1982,
+   "text": "The Irish National Liberation Army exploded a time bomb in Ballykelly, Northern Ireland, killing eleven British Army soldiers and six civilians.",
+   "url": "https://en.wikipedia.org/wiki/Irish_National_Liberation_Army",
+   "sa": false
+  }
+ ]
+}
