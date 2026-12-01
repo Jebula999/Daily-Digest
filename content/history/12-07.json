@@ -1,0 +1,93 @@
+{
+ "day": "12-07",
+ "south_africa": [
+  {
+   "year": 1988,
+   "title": "Mandela is moved to Victor Verster prison",
+   "text": "The government moved African National Congress (ANC) leader Nelson Mandela from the Constantiaberg private clinic in Cape Town, where he had been recovering from tuberculosis, to a house on the…",
+   "url": "https://sahistory.org.za/dated-event/mandela-moved-victor-verster-prison",
+   "cape_town": true
+  },
+  {
+   "year": 1900,
+   "title": "Emily Hobhouse travels to South Africa",
+   "text": "English social worker and reformer Emily Hobhouse, renowned for her exposure of conditions in concentration camps for Boer women and children during the Second South African War/ Anglo Boer War 2,…",
+   "url": "https://sahistory.org.za/dated-event/emily-hobhouse-travels-south-africa",
+   "cape_town": false
+  },
+  {
+   "year": 1941,
+   "title": "Japanese attack American Naval Forces at Pearl Harbor, Hawaii",
+   "text": "Japanese planes struck just before 8AM on a Sunday morning. Within a short time five of eight battleships at Pearl Harbor were sunk or sinking, with the rest damaged. Several other ships and most…",
+   "url": "https://sahistory.org.za/dated-event/japanese-attack-american-naval-forces-pearl-harbor-hawaii",
+   "cape_town": false
+  },
+  {
+   "year": 1953,
+   "title": "Grace Naledi Mandisa Pandor, SA minister of education since 2004, is born in Durban",
+   "text": "Grace Naledi Mandisa Pandor was born in Durban on 7 December 1953. Her father, Joe Matthews, was a prominent anti-apartheid activist and the son of academic Z.K. Matthews, whilst her mother, Regina…",
+   "url": "https://sahistory.org.za/dated-event/grace-naledi-mandisa-pandor-sa-minister-education-2004-born-durban-0",
+   "cape_town": false
+  },
+  {
+   "year": 1973,
+   "title": "Activist and Journalist, Robert Resha dies in exile",
+   "text": "Robert Resha was an activist, journalist and a member of the African National Congress (ANC). As an activist, he strived for a non-racial, non-sexist, just and democratic South Africa. In the 1940s…",
+   "url": "https://sahistory.org.za/dated-event/activist-and-journalist-robert-resha-dies-exile",
+   "cape_town": false
+  },
+  {
+   "year": 1978,
+   "title": "The Erasmus Commission’s report implicates Rhoodie, Mulder and van den Bergh in SA’s infamous ‘Information Scandal’",
+   "text": "The Information Scandal that broke out in 1978 is widely regarded as the single event that heralded the end of B. J. Voster's term as State President of South Africa. In an attempt to deflect…",
+   "url": "https://sahistory.org.za/dated-event/erasmus-commissions-report-implicates-rhoodie-mulder-and-van-den-bergh-sas-infamous",
+   "cape_town": false
+  },
+  {
+   "year": 1984,
+   "title": "Bishop Desmond Tutu leaves for the USA to meet with American President Ronald Reagan",
+   "text": "Archbishop Desmond Tutu is known around the world for his vigorous stand against injustice. More particularly, he is renowned for his involvement in the fight against apartheid. This included his…",
+   "url": "https://sahistory.org.za/dated-event/bishop-desmond-tutu-leaves-usa-meet-american-president-ronald-reagan",
+   "cape_town": false
+  },
+  {
+   "year": 2006,
+   "title": "Former City Press Editor Mathata Tsedu’s son is found burnt beyond recognition in the boot of his car",
+   "text": "The remains of Avhatakali Netshusaulu, accountant and son of the former City Press editor Mathata Tsedu, were found in the boot of his car after he had been burnt alive in a bush in Honeydew. An…",
+   "url": "https://sahistory.org.za/dated-event/former-city-press-editor-mathata-tsedus-son-found-burnt-beyond-recognition-boot-his-car",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": -43,
+   "text": "Cicero (bust pictured), widely considered one of ancient Rome's greatest orators and prose stylists, was killed after having been proscribed as an enemy of the state.",
+   "url": "https://en.wikipedia.org/wiki/Cicero",
+   "sa": false
+  },
+  {
+   "year": 1837,
+   "text": "British troops swiftly defeated rebels led by William Lyon Mackenzie and Anthony Van Egmond at the Battle of Montgomery's Tavern, the only major confrontation of the Upper Canada Rebellion.",
+   "url": "https://en.wikipedia.org/wiki/William_Lyon_Mackenzie",
+   "sa": false
+  },
+  {
+   "year": 1936,
+   "text": "Australian cricketer Jack Fingleton became the first player to score centuries in four consecutive Test innings.",
+   "url": "https://en.wikipedia.org/wiki/Cricket",
+   "sa": false
+  },
+  {
+   "year": 1975,
+   "text": "The Indonesian military began a lengthy occupation of East Timor under the pretext of anti-colonialism.",
+   "url": "https://en.wikipedia.org/wiki/Indonesian_occupation_of_East_Timor",
+   "sa": false
+  },
+  {
+   "year": 2011,
+   "text": "Iraq War: The last American base in the Al Anbar Governorate was transferred to the Iraqi government, ending the Anbar campaign against insurgents.",
+   "url": "https://en.wikipedia.org/wiki/Iraq_War",
+   "sa": false
+  }
+ ]
+}

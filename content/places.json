@@ -255,6 +255,11 @@
   "lon": 18.40226,
   "match": "Firdale Avenue, Cape Town Ward 77, Cape Town, City of Cape Town, Western Cape, 8001, South Africa"
  },
+ "Firgrove Way, Constantia": {
+  "lat": -34.04649,
+  "lon": 18.44171,
+  "match": "Firgrove Way, Sweet Valley, Constantia, Cape Town, City of Cape Town, Western Cape, 7864, South Africa"
+ },
  "Fish Hoek Beach": {
   "lat": -34.13697,
   "lon": 18.43423,
@@ -653,6 +658,11 @@
   "lon": 18.36888,
   "match": "Robben Island, Robben Island Village, City of Cape Town, Western Cape, South Africa"
  },
+ "Rocklands, Mitchells Plain": {
+  "lat": -34.064,
+  "lon": 18.609,
+  "match": "Rocklands, Cape Town Ward 81, Mitchells Plain, City of Cape Town, Western Cape, 7785, South Africa"
+ },
  "Rondebosch": {
   "lat": -33.96806,
   "lon": 18.48778,
@@ -817,10 +827,20 @@
   "lon": 18.59568,
   "match": "Westridge Secondary School, Silversands Avenue, Westridge, Cape Town Ward 78, Cape Town, City of Cape Town, Western Cape, 7798, South Africa"
  },
+ "Wisbeach Road, Sea Point": {
+  "lat": -33.91127,
+  "lon": 18.39216,
+  "match": "Wisbeach Road, Cape Town Ward 54, Cape Town, City of Cape Town, Western Cape, 8005, South Africa"
+ },
  "Woodstock": {
   "lat": -33.93056,
   "lon": 18.44722,
   "match": "Woodstock, Cape Town, City of Cape Town, Western Cape, South Africa"
+ },
+ "Wynberg Magistrate's Court": {
+  "lat": -34.00396,
+  "lon": 18.46597,
+  "match": "Wynberg Magistrate's Court, Church Street, Cape Town Ward 62, Cape Town, City of Cape Town, Western Cape, 7800, South Africa"
  },
  "Zeekoevlei": {
   "lat": -34.06202,
