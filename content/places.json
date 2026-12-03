@@ -128,6 +128,11 @@
   "match": "Brantwood, Cape Town Ward 8, Kuilsrivier, City of Cape Town, Western Cape, 7580, South Africa"
  },
  "Browns Farm, Philippi": null,
+ "Buitengracht Street, Cape Town": {
+  "lat": -33.91477,
+  "lon": 18.42317,
+  "match": "Buitengracht Street, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8001, South Africa"
+ },
  "Camps Bay": {
   "lat": -33.95477,
   "lon": 18.38185,
@@ -270,6 +275,11 @@
   "lon": 18.53663,
   "match": "Fisher Avenue, Epping 1, Cape Town Ward 53, Cape Town, City of Cape Town, Western Cape, 7455, South Africa"
  },
+ "Foreshore, Cape Town": {
+  "lat": -33.92295,
+  "lon": 18.43824,
+  "match": "Foreshore, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8001, South Africa"
+ },
  "Gardens Rugby Club": {
   "lat": -33.94477,
   "lon": 18.41343,
@@ -339,6 +349,11 @@
   "lat": -34.04309,
   "lon": 18.35564,
   "match": "Hout Bay, City of Cape Town, Western Cape, 7872, South Africa"
+ },
+ "Hout Bay Beach": {
+  "lat": -34.04588,
+  "lon": 18.35611,
+  "match": "Hout Bay Beach, Hanging Meadow, Cape Town Ward 74, Hout Bay, City of Cape Town, Western Cape, South Africa"
  },
  "Hout Bay Harbour": {
   "lat": -34.04987,

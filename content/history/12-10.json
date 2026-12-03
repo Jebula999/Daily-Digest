@@ -1,0 +1,107 @@
+{
+ "day": "12-10",
+ "south_africa": [
+  {
+   "year": 1998,
+   "title": "The birth of the Treatment Action Campaign",
+   "text": "On 10 December 1998, International Human Rights Day, a group of about 15 people protested on the steps of St George's Cathedral in Cape Town to demand medical treatment for people living with the…",
+   "url": "https://sahistory.org.za/dated-event/birth-treatment-action-campaign",
+   "cape_town": true
+  },
+  {
+   "year": 1901,
+   "title": "First Nobel prizes are awarded",
+   "text": "Swedish chemist and inventor of dynamite, Alfred B. Nobel, established the Nobel Prizes in his will. This bequeathment allegedly shocked his relatives and the countries where he had once lived, such…",
+   "url": "https://sahistory.org.za/dated-event/first-nobel-prizes-are-awarded",
+   "cape_town": false
+  },
+  {
+   "year": 1939,
+   "title": "Artist Allina Ndebele is born",
+   "text": "South African artist and master weaver Allina Ndebele, nee Khumalo, who returned to her father's village and established a small workshop to teach neighbourhood women to card, spin, dye and weave,…",
+   "url": "https://sahistory.org.za/dated-event/artist-allina-ndebele-born",
+   "cape_town": false
+  },
+  {
+   "year": 1948,
+   "title": "Universal Declaration of Human Rights is adopted by the United Nations",
+   "text": "The UN adopts and proclaims the Universal Declaration of Human Rights. The day is recognised and celebrated as International Human Rights Day. For a link to our History Classroom lesson on the South…",
+   "url": "https://sahistory.org.za/dated-event/universal-declaration-human-rights-adopted-united-nations",
+   "cape_town": false
+  },
+  {
+   "year": 1961,
+   "title": "Albert Luthuli accepts the Nobel Peace Prize",
+   "text": "Albert John Mvumbi Luthuli, president of the then banned African National Congress (ANC), was awarded the Nobel Peace Prize in 1960 for advocating non-violent resistance to racial discrimination in…",
+   "url": "https://sahistory.org.za/dated-event/albert-luthuli-accepts-nobel-peace-prize",
+   "cape_town": false
+  },
+  {
+   "year": 1981,
+   "title": "The British Broadcasting Corporation (BBC) announces that a mysterious epidemic (AIDS) is causing increasing concern in the United States",
+   "text": "December is known worldwide as AIDS Day due to the epidemic's existence worldwide. Research into AIDS has dramatically improved the diagnosis and treatment of the disease, however, in the 1980s,…",
+   "url": "https://sahistory.org.za/dated-event/british-broadcasting-corporation-bbc-announces-mysterious-epidemic-aids-causing",
+   "cape_town": false
+  },
+  {
+   "year": 1981,
+   "title": "The Committee of Artists of the World against Apartheid is established in Paris",
+   "text": "The Committee of Artists of the World against Apartheid was established in Paris with the support of the United Nations Special Committee against Apartheid. The United Nations Special Committee…",
+   "url": "https://sahistory.org.za/dated-event/committee-artists-world-against-apartheid-established-paris",
+   "cape_town": false
+  },
+  {
+   "year": 1984,
+   "title": "Bishop Desmond Tutu is awarded the Nobel Peace Prize in Oslo",
+   "text": "Archbishop Mpilo Desmond Tutu, world renowned preacher and strident voice against apartheid, first Black Secretary General of the South African Council of Churches, first Black Archbishop of the…",
+   "url": "https://sahistory.org.za/dated-event/bishop-desmond-tutu-awarded-nobel-peace-prize-oslo",
+   "cape_town": false
+  },
+  {
+   "year": 1993,
+   "title": "Former Presidents de Klerk and Nelson Mandela are joint recipients of the Nobel Peace Prize.",
+   "text": "Then President F.W. de Klerk, the last president of the white minority rule who abandoned the unsustainable and untenable apartheid system towards a non-racial and democratic South Africa. This meant…",
+   "url": "https://sahistory.org.za/dated-event/former-presidents-de-klerk-and-nelson-mandela-are-joint-recipients-nobel-peace-prize",
+   "cape_town": false
+  },
+  {
+   "year": 1996,
+   "title": "Mandela signs SA Constitution into law",
+   "text": "Two years after the first democratic election (1994) the President of the Republic of South Africa, Nelson Mandela, signed the final draft of the constitution into law at Sharpeville, Vereeniging on…",
+   "url": "https://sahistory.org.za/dated-event/mandela-signs-sa-constitution-law",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1508,
+   "text": "The Papal States, France, Aragon and the Holy Roman Empire formed the League of Cambrai, an alliance against the Republic of Venice.",
+   "url": "https://en.wikipedia.org/wiki/Papal_States",
+   "sa": false
+  },
+  {
+   "year": 1848,
+   "text": "Louis-Napoleon Bonaparte won France's first presidential election, and was elected as the first and only president of the French Second Republic.",
+   "url": "https://en.wikipedia.org/wiki/Napoleon_III",
+   "sa": false
+  },
+  {
+   "year": 1907,
+   "text": "During the Brown Dog affair, protesters marched through London and clashed with police officers in Trafalgar Square over the existence of a memorial for animals that had been vivisected.",
+   "url": "https://en.wikipedia.org/wiki/Brown_Dog_affair",
+   "sa": false
+  },
+  {
+   "year": 1941,
+   "text": "Second World War: The Royal Navy capital ships HMS Prince of Wales and HMS Repulse were sunk by Imperial Japanese Navy torpedo bombers east of Malaya.",
+   "url": "https://en.wikipedia.org/wiki/World_War_II",
+   "sa": false
+  },
+  {
+   "year": 1983,
+   "text": "Raúl Alfonsín became the first democratically elected president of Argentina to take office after more than seven years of military dictatorship.",
+   "url": "https://en.wikipedia.org/wiki/Ra%C3%BAl_Alfons%C3%ADn",
+   "sa": false
+  }
+ ]
+}

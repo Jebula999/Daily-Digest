@@ -1,0 +1,86 @@
+{
+ "day": "12-09",
+ "south_africa": [
+  {
+   "year": 1812,
+   "title": "Thomas William Bowler, prolific painter at the Cape, is born",
+   "text": "English born Thomas William Bowler was a self taught painter and printmaker who spent most of his life at the Cape of Good Hope. He arrived at the Cape with astronomer Thomas McClear in 1834 whom he…",
+   "url": "https://sahistory.org.za/dated-event/thomas-william-bowler-prolific-painter-cape-born",
+   "cape_town": true
+  },
+  {
+   "year": 1929,
+   "title": "Eli Weinberg arrives in South Africa from Latvia",
+   "text": "Eli Weinberg arrives in South Africa from Latvia. Eli Weinberg (1908-1981), a member of the South African Communist Party and trade union activist, was famous for his photo-documentary contribution…",
+   "url": "https://sahistory.org.za/dated-event/eli-weinberg-arrives-south-africa-latvia",
+   "cape_town": false
+  },
+  {
+   "year": 1961,
+   "title": "Tanzania gains independence",
+   "text": "During the fourteenth century, Tanzania's location on the East African coast made it easily accessible to Arab traders and slave traders, who operated in the region. While French interest in…",
+   "url": "https://sahistory.org.za/dated-event/tanzania-gains-independence",
+   "cape_town": false
+  },
+  {
+   "year": 1966,
+   "title": "Choirmaster and composer Kumalo dies",
+   "text": "Alfred Assegai (Mkhonto) Kumalo, Zulu choirmaster and composer who was a founder member and first secretary of the Bantu Social Centre in Beatrice Street, Durban (YMCA), died in Edendale,…",
+   "url": "https://sahistory.org.za/dated-event/choirmaster-and-composer-kumalo-dies",
+   "cape_town": false
+  },
+  {
+   "year": 1982,
+   "title": "South African Defence Force (SADF) raid Maseru in an effort to kill suspected members of the African National Congress",
+   "text": "In the early hours of December 9th, 1982, South African Defence Force commandos crossed the border into Lesotho. Their target was a cluster of houses on the outskirts of Maseru where members of…",
+   "url": "https://sahistory.org.za/dated-event/south-african-defence-force-sadf-raid-maseru-effort-kill-suspected-members-african",
+   "cape_town": false
+  },
+  {
+   "year": 1985,
+   "title": "State withdraws charges against Archibald Gumede and 12 others 9 December 1995 Francois Botha wins International Boxing Federation (IBF) title",
+   "text": "South African heavyweight boxer, Francois (Frans) Botha, nickamed the \"White Buffalo,\" secured a victory in a split decision against Germany's Axel Schulz to win the International Boxing…",
+   "url": "https://sahistory.org.za/dated-event/state-withdraws-charges-against-archibald-gumede-and-12-others",
+   "cape_town": false
+  },
+  {
+   "year": 1996,
+   "title": "Expelled ANC leader abandons court action",
+   "text": "General Bantu Holomisa announced that he was abandoning a Supreme Court action aimed at forcing the African National Congress (ANC) to reinstate him as a member. He aimed instead to organise a…",
+   "url": "https://sahistory.org.za/dated-event/expelled-anc-leader-abandons-court-action",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1688,
+   "text": "In one of two substantial military actions in England during the Glorious Revolution, forces loyal to William of Orange were decisively victorious at the Battle of Reading.",
+   "url": "https://en.wikipedia.org/wiki/Glorious_Revolution",
+   "sa": false
+  },
+  {
+   "year": 1897,
+   "text": "French actress, journalist and leading suffragette Marguerite Durand founded the feminist newspaper La Fronde.",
+   "url": "https://en.wikipedia.org/wiki/Marguerite_Durand",
+   "sa": false
+  },
+  {
+   "year": 1948,
+   "text": "The United Nations General Assembly adopted the Genocide Convention, which defines genocide in legal terms and obligates its signatories to pursue the enforcement of its prohibition.",
+   "url": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly",
+   "sa": false
+  },
+  {
+   "year": 1969,
+   "text": "U.S. secretary of state William P. Rogers proposed a plan, later called the Rogers Plan, for a ceasefire in the War of Attrition; Egypt's and Jordan's acceptance of the plan over Palestine Liberation Organization objections led to civil war in Jordan in September 1970.",
+   "url": "https://en.wikipedia.org/wiki/William_P._Rogers",
+   "sa": false
+  },
+  {
+   "year": 1990,
+   "text": "Lech Wałęsa became the first person elected President of Poland in a direct presidential election after the collapse of communism across Eastern Europe.",
+   "url": "https://en.wikipedia.org/wiki/Lech_Wa%C5%82%C4%99sa",
+   "sa": false
+  }
+ ]
+}

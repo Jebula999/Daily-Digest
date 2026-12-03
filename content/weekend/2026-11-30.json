@@ -4,6 +4,24 @@
  "weekend_end": "2026-12-06",
  "events": [
   {
+   "id": "29b2c8d2c2",
+   "title": "Playtopia 2026",
+   "category": "other",
+   "start": "2026-12-03T18:00+02:00",
+   "end": "2026-12-05T21:00+02:00",
+   "all_day": false,
+   "venue": "Homecoming Centre",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/340577-playtopia-2026/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-03T18:00+02:00"
+   ]
+  },
+  {
    "id": "4d40c4a719",
    "title": "Cape Town Oyster Festival",
    "category": "festivals",
@@ -16,7 +34,64 @@
    "url": "https://www.capetown.travel/event/cape-town-oyster-festival/",
    "source": "Cape Town Tourism",
    "description": "",
-   "added": "2026-12-01"
+   "added": "2026-12-01",
+   "sessions": [
+    "2026-12-04T00:00+02:00"
+   ]
+  },
+  {
+   "id": "e64d082b27",
+   "title": "Created with Purpose",
+   "category": "other",
+   "start": "2026-12-04T18:00+02:00",
+   "end": "2026-12-04T19:30+02:00",
+   "all_day": false,
+   "venue": "Elkanah House High School Theatre",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/404477-created-with-purpose/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-04T18:00+02:00"
+   ]
+  },
+  {
+   "id": "99b75c16bd",
+   "title": "DEMO 2026",
+   "category": "other",
+   "start": "2026-12-04T18:00+02:00",
+   "end": "2026-12-05T21:30+02:00",
+   "all_day": false,
+   "venue": "Stellenbosch High School",
+   "area": "Stellenbosch",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/407933-demo-2026/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-04T18:00+02:00"
+   ]
+  },
+  {
+   "id": "0b6a68e4f7",
+   "title": "Jeremy Olivier Trio",
+   "category": "other",
+   "start": "2026-12-04T18:00+02:00",
+   "end": "2026-12-04T21:30+02:00",
+   "all_day": false,
+   "venue": "Cafe Roux",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/396736-jeremy-olivier-trio/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-04T18:00+02:00"
+   ]
   },
   {
    "id": "m-meerendal-lights-2026",
@@ -33,7 +108,64 @@
    "description": "",
    "added": "2026-12-01",
    "highlight": true,
-   "blurb": "Opening weekend of a night-time display of about 75 illuminated works at Meerendal, with light shows at 20:30 and 22:00."
+   "blurb": "Opening weekend of a night-time display of about 75 illuminated works at Meerendal, with light shows at 20:30 and 22:00.",
+   "sessions": [
+    "2026-12-04T19:00+02:00"
+   ]
+  },
+  {
+   "id": "de3d06bb2d",
+   "title": "Dismember in December",
+   "category": "other",
+   "start": "2026-12-04T19:00+02:00",
+   "end": "2026-12-05T00:00+02:00",
+   "all_day": false,
+   "venue": "Trenchtown",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/166801-dismember-in-december/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-04T19:00+02:00"
+   ]
+  },
+  {
+   "id": "f825f0bbd4",
+   "title": "Phatt Affair: Festive Edition",
+   "category": "other",
+   "start": "2026-12-04T20:00+02:00",
+   "end": "2026-12-05T03:00+02:00",
+   "all_day": false,
+   "venue": "GrandWest Casino and Entertainment World",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/410072-phatt-affair-festive-edition/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-04T20:00+02:00"
+   ]
+  },
+  {
+   "id": "f5e9e66dc5",
+   "title": "Oh So 2000's Hip Hop Icons x Pop Princesses",
+   "category": "music",
+   "start": "2026-12-04T21:00+02:00",
+   "end": "2026-12-05T03:00+02:00",
+   "all_day": false,
+   "venue": "Destiny Cape Town",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/410475-oh-so-2000s-hip-hop-icons-x-pop-princesses/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-04T21:00+02:00"
+   ]
   },
   {
    "id": "795e0f7ffd",
@@ -56,19 +188,22 @@
    "blurb": "An afternoon benefit concert at Rust en Vreugd with Zolani Mahola and Cheswyn Ruiters among the acts, from 12:00 to 20:00 (over-18s)."
   },
   {
-   "id": "ecbf4e3aef",
-   "title": "Sidequest Avenue: Heritage Walking Tour Through the Company Gardens",
-   "category": "other",
+   "id": "a91c2ae0b7",
+   "title": "A Very Merry Family Picnic",
+   "category": "outdoors",
    "start": "2026-12-05T10:00+02:00",
-   "end": "2026-12-05T12:30+02:00",
+   "end": "2026-12-05T14:00+02:00",
    "all_day": false,
-   "venue": "The Labia Theatre",
+   "venue": "Ishta",
    "area": "Cape Town",
    "price_from": null,
-   "url": "https://www.quicket.co.za/events/409523-sidequest-avenue-a-heritage-walking-tour-through-the-company-gardens/",
+   "url": "https://www.quicket.co.za/events/407121-a-very-merry-family-picnic/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-01"
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-05T10:00+02:00"
+   ]
   },
   {
    "id": "m-hsbc-svns-2026",
@@ -88,19 +223,37 @@
    "blurb": "International men's and women's rugby sevens teams play over two days at DHL Stadium, listed from 10:00 each day."
   },
   {
-   "id": "60adbfa629",
-   "title": "Sip n Jazz",
-   "category": "music",
-   "start": "2026-12-05T13:00+02:00",
-   "end": "2026-12-05T22:00+02:00",
+   "id": "ecbf4e3aef",
+   "title": "Sidequest Avenue: Heritage Walking Tour Through the Company Gardens",
+   "category": "other",
+   "start": "2026-12-05T10:00+02:00",
+   "end": "2026-12-05T12:30+02:00",
    "all_day": false,
-   "venue": "De Arend",
+   "venue": "The Labia Theatre",
    "area": "Cape Town",
    "price_from": null,
-   "url": "https://www.quicket.co.za/events/408480-sip-n-jazz/",
+   "url": "https://www.quicket.co.za/events/409523-sidequest-avenue-a-heritage-walking-tour-through-the-company-gardens/",
    "source": "Quicket",
    "description": "",
    "added": "2026-12-01"
+  },
+  {
+   "id": "2245c85b8a",
+   "title": "Vinyl On The Lawn - 2026",
+   "category": "other",
+   "start": "2026-12-05T12:00+02:00",
+   "end": "2026-12-05T22:00+02:00",
+   "all_day": false,
+   "venue": "Allenby Drive Sports Facility",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/380469-vinyl-on-the-lawn-2026/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-05T12:00+02:00"
+   ]
   },
   {
    "id": "m-fashionably-able-2026",
@@ -118,6 +271,21 @@
    "added": "2026-12-01"
   },
   {
+   "id": "60adbfa629",
+   "title": "Sip n Jazz",
+   "category": "music",
+   "start": "2026-12-05T13:00+02:00",
+   "end": "2026-12-05T22:00+02:00",
+   "all_day": false,
+   "venue": "De Arend",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/408480-sip-n-jazz/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-01"
+  },
+  {
    "id": "a12a9e6b15",
    "title": "A Heritage Walking Tour Through Lower Gardens and the East City",
    "category": "other",
@@ -131,6 +299,78 @@
    "source": "Quicket",
    "description": "",
    "added": "2026-12-01"
+  },
+  {
+   "id": "b6d7744a7d",
+   "title": "NAZA - Cape Town Screening",
+   "category": "film-talks",
+   "start": "2026-12-05T15:00+02:00",
+   "end": "2026-12-05T17:30+02:00",
+   "all_day": false,
+   "venue": "School of Education, University of Cape Town",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/408284-naza-cape-town-screening/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-05T15:00+02:00"
+   ]
+  },
+  {
+   "id": "ef346a40a0",
+   "title": "Selva Soy (Colombia): Organic & Afro House DJ Set",
+   "category": "music",
+   "start": "2026-12-05T15:00+02:00",
+   "end": "2026-12-05T20:00+02:00",
+   "all_day": false,
+   "venue": "The Imaginarium, Baskloof Fynbos Nature Reserve",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/402935-sold-out-selva-soy-colombia-organic-afro-house-ritual-dj-set/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-05T15:00+02:00"
+   ]
+  },
+  {
+   "id": "6c7d98d894",
+   "title": "Framed Sessions Vol. 2",
+   "category": "other",
+   "start": "2026-12-05T16:00+02:00",
+   "end": "2026-12-05T22:00+02:00",
+   "all_day": false,
+   "venue": "The Pink Room @ Gorgeous George Hotel",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/385640-framed-sessions-vol-2/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-05T16:00+02:00"
+   ]
+  },
+  {
+   "id": "38ae316ec9",
+   "title": "Jenny & James - A Golden Circle Concert",
+   "category": "music",
+   "start": "2026-12-05T16:30+02:00",
+   "end": "2026-12-05T20:00+02:00",
+   "all_day": false,
+   "venue": "Cafe Roux",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/401325-jenny-james-a-golden-circle-concert/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-05T16:30+02:00"
+   ]
   },
   {
    "id": "5a2221e2f7",
@@ -160,22 +400,64 @@
    "url": "https://www.quicket.co.za/events/385742-clutchcntrl/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-01"
+   "added": "2026-12-01",
+   "sessions": [
+    "2026-12-05T18:00+02:00"
+   ]
   },
   {
-   "id": "4bf44543e8",
-   "title": "Cape Town Private Night Tours",
+   "id": "a2a494f207",
+   "title": "Lourensford",
    "category": "other",
-   "start": "2026-12-05T20:00+02:00",
-   "end": "2026-12-30T22:00+02:00",
+   "start": "2026-12-05T18:30+02:00",
+   "end": "2026-12-05T22:00+02:00",
    "all_day": false,
-   "venue": "SAAO Cape Town",
+   "venue": "Lourensford",
    "area": "Cape Town",
    "price_from": null,
-   "url": "https://www.quicket.co.za/events/409968-cape-town-private-night-tours/",
+   "url": "https://www.quicket.co.za/events/387752-lourensford-somerset-wes/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-01"
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-05T18:30+02:00"
+   ]
+  },
+  {
+   "id": "a2000f02a6",
+   "title": "Emo Night Presents: Carz",
+   "category": "other",
+   "start": "2026-12-05T20:00+02:00",
+   "end": "2026-12-06T02:00+02:00",
+   "all_day": false,
+   "venue": "Evol",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/403382-emo-night-presents-carz/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-05T20:00+02:00"
+   ]
+  },
+  {
+   "id": "be6b3073d1",
+   "title": "I LOVE CY Park Festival 2026",
+   "category": "festivals",
+   "start": "2026-12-06T13:00+02:00",
+   "end": "2026-12-06T19:00+02:00",
+   "all_day": false,
+   "venue": "Jack Muller & Danie Uys District Park",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/299744-i-love-cy-park-festival-2026/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-06T13:00+02:00"
+   ]
   },
   {
    "id": "8a8123a706",
@@ -190,7 +472,28 @@
    "url": "https://www.quicket.co.za/events/409014-people-in-colour/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-01"
+   "added": "2026-12-01",
+   "sessions": [
+    "2026-12-06T15:00+02:00"
+   ]
+  },
+  {
+   "id": "0883fa8449",
+   "title": "3 Tons of Fun - A Golden Circle OUTSIDE Concert",
+   "category": "music",
+   "start": "2026-12-06T16:30+02:00",
+   "end": "2026-12-06T20:00+02:00",
+   "all_day": false,
+   "venue": "Cafe Roux",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/382475-3-tons-of-fun-a-golden-circle-outside-concert/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-06T16:30+02:00"
+   ]
   },
   {
    "id": "m-kirstenbosch-dyantyis",
@@ -208,6 +511,42 @@
    "added": "2026-12-01",
    "highlight": true,
    "blurb": "Mandisi Dyantyis plays the Sunday sunset concert on the Kirstenbosch lawns; gates open at 16:00."
+  },
+  {
+   "id": "47aa311d7b",
+   "title": "Neil Young & Bob Dylan",
+   "category": "other",
+   "start": "2026-12-06T18:00+02:00",
+   "end": "2026-12-06T22:00+02:00",
+   "all_day": false,
+   "venue": "The Alma Cafe",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/409724-neil-young-bob-dylan/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-06T18:00+02:00"
+   ]
+  },
+  {
+   "id": "ff94adc916",
+   "title": "The Mzansi Philharmonic",
+   "category": "other",
+   "start": "2026-12-06T18:00+02:00",
+   "end": "2026-12-06T20:00+02:00",
+   "all_day": false,
+   "venue": "Cape Town City Hall",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/392982-the-mzansi-philharmonic-cape-town/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-03",
+   "sessions": [
+    "2026-12-06T18:00+02:00"
+   ]
   }
  ],
  "skipped": [
@@ -220,6 +559,26 @@
    "id": "e535a4e697",
    "title": "Black to The Future Ball",
    "reason": "Event page says it is a private event"
+  },
+  {
+   "id": "242ec6f703",
+   "title": "Burlesque Workshops with Jessabelle Thunder - SOLD OUT",
+   "reason": "Workshop (class), dated 30 November, not this weekend"
+  },
+  {
+   "id": "d6c2a2a835",
+   "title": "AFRICA GAMES WEEK 2026 - Delegate Tickets",
+   "reason": "Industry conference delegate tickets, not a public event"
+  },
+  {
+   "id": "4bf44543e8",
+   "title": "Cape Town Private Night Tours",
+   "reason": "Private bookable tours running all month"
+  },
+  {
+   "id": "11cf875c36",
+   "title": "Carols @ Cberg 2026",
+   "reason": "Church carol service (religious service)"
   }
  ],
  "articles_seen": [
@@ -239,6 +598,7 @@
   "https://www.capetown.travel/cape-town-takes-its-creator-campaign-to-the-uk-pairing-british-storytellers-with-locals/",
   "https://www.capetown.travel/inside-cape-towns-new-gallery-exhibition-tiriparwendo/",
   "https://www.capetown.travel/south-african-public-holidays-heres-how-to-maximise-your-2027-leave/",
+  "https://www.capetown.travel/summer-in-cape-town-after-work-adventures-worth-clocking-out-for/",
   "https://www.capetown.travel/the-greener-side-of-robben-island/",
   "https://www.capetown.travel/this-is-where-cape-town-is-partying-on-new-years-eve-2026/",
   "https://www.capetown.travel/tidal-pool-hopping-along-cape-towns-atlantic-seaboard/",
@@ -247,14 +607,19 @@
   "https://www.capetownetc.com/events/best-day-out-festival-2026-cape-town/",
   "https://www.capetownetc.com/events/cape-town-festive-lights-switch-on-record-crowd-2026/",
   "https://www.capetownetc.com/events/cape-towns-newest-summer-night-tradition-switches-on-at-meerendal-this-december/",
+  "https://www.capetownetc.com/events/conrad-koch-brings-award-winning-puppet-comedy-show-to-cape-town-this-festive-season/",
   "https://www.capetownetc.com/events/john-legend-announces-three-city-south-african-tour-for-february-2027/",
   "https://www.capetownetc.com/events/ready-for-one-last-ride-stanford-100-miler-returns-this-december/",
   "https://www.capetownetc.com/events/taste-of-cape-town-2/",
+  "https://www.capetownetc.com/featured/south-africa-ranks-among-worlds-top-destinations-for-a-digital-detox/",
   "https://www.capetownetc.com/lifestyle/5-south-african-destinations-to-consider-for-a-solo-trip/",
   "https://www.capetownetc.com/lifestyle/checkers-opens-three-new-toy-stores-in-the-western-cape/",
   "https://www.capetownetc.com/lifestyle/lumenocity-brings-a-new-glow-to-cape-towns-norval-foundation-this-november/",
   "https://www.capetownetc.com/lifestyle/major-cape-town-road-to-reopen-after-three-year-closure/",
+  "https://www.capetownetc.com/lifestyle/rust-en-vrede-portrait-award-2027-offers-r310-000-in-prizes/",
+  "https://www.capetownetc.com/sponsored/claras-barn-completes-vergenoegd-lows-culinary-transformation/",
   "https://www.capetownetc.com/sponsored/dont-drop-the-ball-on-december-plans-convert-your-weekend-at-the-dotsure-george-tens-2026-sport-and-lifestyle-festival/",
+  "https://www.capetownetc.com/sponsored/mineral-world-scratch-patch-cave-golf-a-gem-of-a-family-adventure/",
   "https://www.capetownetc.com/sponsored/the-birthday-gift-every-child-dreams-of-could-now-be-a-family-affair/",
   "https://www.capetownetc.com/sponsored/this-festive-season-at-the-president-hotel/",
   "https://www.capetownetc.com/things-to-do-cape-town/cape-town-carnival-2027-to-turn-green-point-into-a-celebration-of-south-african-music/",
@@ -262,7 +627,9 @@
   "https://www.capetownetc.com/things-to-do-cape-town/hotel-sky-brings-tree-of-hope-back-to-cape-town-for-festive-season/",
   "https://www.capetownetc.com/things-to-do-cape-town/restaurants/cape-town-in-december-a-summer-weekend-built-around-the-2026-hsbc-svns/",
   "https://www.capetownetc.com/things-to-do-cape-town/the-cape-1000-returns-in-march-2027-with-a-spectacular-five-day-western-cape-journey/",
+  "https://www.capetownetc.com/things-to-do-cape-town/travel/15-of-the-best-places-to-see-wildflowers-in-the-western-cape/",
   "https://www.capetownetc.com/things-to-do-cape-town/travel/escape-the-ordinary-lexus-and-tintswalo-bring-a-new-kind-of-luxury-to-the-cape/",
+  "https://www.capetownetc.com/things-to-do-cape-town/travel/the-president-hotel-260-years-of-cape-town-history/",
   "https://zeitzmocaa.museum/elvira-dyangani-ose-announced-as-artistic-director-of-zeitz-mocaa/",
   "https://zeitzmocaa.museum/everything-but-the-exhibition/",
   "https://zeitzmocaa.museum/zeitz-mocaa-announces-upcoming-exhibition-season-2026-2027/",
