@@ -210,6 +210,11 @@
   "lon": 18.41115,
   "match": "DHL Stadium, South Forecourt, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8005, South Africa"
  },
+ "Daniell Road, Sanddrift": {
+  "lat": -33.88235,
+  "lon": 18.50795,
+  "match": "Daniell Road, Sanddrift, Milnerton, City of Cape Town, Western Cape, 2251, South Africa"
+ },
  "Delft": {
   "lat": -33.9754,
   "lon": 18.64985,
@@ -364,6 +369,11 @@
   "lat": -34.02711,
   "lon": 18.67703,
   "match": "Ihobe Street, Sabata Dalindyebo Square (Green Point), Cape Town Ward 93, Khayelitsha, City of Cape Town, Western Cape, 7783, South Africa"
+ },
+ "Imizamo Yethu": {
+  "lat": -34.02881,
+  "lon": 18.36192,
+  "match": "Imizamo Yethu, Cape Town Ward 74, Hout Bay, City of Cape Town, Western Cape, 7872, South Africa"
  },
  "Joostenbergvlakte": {
   "lat": -33.82861,

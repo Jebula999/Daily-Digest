@@ -1,0 +1,93 @@
+{
+ "day": "12-11",
+ "south_africa": [
+  {
+   "year": 1920,
+   "title": "Olive Schreiner, noted SA author, dies in Wynberg, Cape Town",
+   "text": "Olive Schreiner was a writer, social theorist and a feminist whose world views were very advanced for her time. Her books though written over a century ago, seem to have predicted the modern day…",
+   "url": "https://sahistory.org.za/dated-event/olive-schreiner-noted-sa-author-dies-wynberg-cape-town",
+   "cape_town": true
+  },
+  {
+   "year": 1878,
+   "title": "Sir Bartle Frere, the new British High Commissioner delivers an ultimatum to Cetshwayo the Zulu king to disband his army’",
+   "text": "The newly appointed British High Commissioner for Southern Africa delivers to Cetshwayo the Zulu king to disband his army, handover offenders. Frere who was appointed in 1877 wanted to pursue the…",
+   "url": "https://sahistory.org.za/dated-event/sir-bartle-frere-new-british-high-commissioner-delivers-ultimatum-cetshwayo-zulu-king",
+   "cape_town": false
+  },
+  {
+   "year": 1899,
+   "title": "Methuen is defeated in the Battle of Magersfontein 11 December 1911 Naguib Mahfouz, Egyptian writer and Nobel laureate, is born",
+   "text": "Naguib Mahfouz was born in Cairo, Egypt. He knew from a very young age that he wanted to be a writer. He began writing at the age of eleven and at 17 he published his first article. At 21 he…",
+   "url": "https://sahistory.org.za/dated-event/methuen-defeated-battle-magersfontein",
+   "cape_town": false
+  },
+  {
+   "year": 1937,
+   "title": "Adriaan Vlok is born",
+   "text": "Former South African minister of law and order, Adriaan Johannes Vlok, was born in Sutherland, Cape Province. He started his career in the department of justice at the magistrate's offices in Keimoes…",
+   "url": "https://sahistory.org.za/dated-event/adriaan-vlok-born",
+   "cape_town": false
+  },
+  {
+   "year": 1961,
+   "title": "Albert Luthuli delivers his Nobel Peace Prize Lecture",
+   "text": "Albert Luthuli delivers his Nobel Lecture after receiving the Peace Prize the previous day. Luthuli was the first South African to receive the Nobel Prize for Peace. At the time, he was serving a…",
+   "url": "https://sahistory.org.za/dated-event/albert-luthuli-delivers-his-nobel-peace-prize-lecture",
+   "cape_town": false
+  },
+  {
+   "year": 1986,
+   "title": "ANC Matthews Mapumolo dies in police custody",
+   "text": "Matthews Mapumolo, an African National Congress (ANC) member, dies in police custody after he had been confronted at home in Swaziland by a group of armed men. He was shot and, while wounded,…",
+   "url": "https://sahistory.org.za/dated-event/anc-matthews-mapumolo-dies-police-custody",
+   "cape_town": false
+  },
+  {
+   "year": 1986,
+   "title": "Two Swiss citizens are abducted from Swaziland and questioned on their suspected involvement with the ANC 11 December 2003 Ahmadou Kourouma, Ivorian novelist dies in France",
+   "text": "Ahmadou Kourouma was born in 1927 in CÁ´te d'Ivoire. He went to live and attend school in Mali before leaving for France. When CÁ´te d'Ivoire gained independence in 1960, he returned to his home…",
+   "url": "https://sahistory.org.za/dated-event/two-swiss-citizens-are-abducted-swaziland-and-questioned-their-suspected-involvement",
+   "cape_town": false
+  },
+  {
+   "year": 2013,
+   "title": "The body of the former president Nelson Mandela is taken to the Union buildings in Pretoria.",
+   "text": "On 11 December 2013, Nelson Mandela’s body is taken to the Union buildings in Pretoria. As the body was transported from the Military Hospital people waiting guard of honour was formed in Madiba…",
+   "url": "https://sahistory.org.za/dated-event/body-former-president-nelson-mandela-taken-union-buildings-pretoria",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 861,
+   "text": "The Abbasid caliph al-Mutawakkil was assassinated by his guards, beginning the Anarchy at Samarra.",
+   "url": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
+   "sa": false
+  },
+  {
+   "year": 1789,
+   "text": "The University of North Carolina at Chapel Hill, one of the oldest public universities in the United States and the only one to award degrees in the 18th century, was chartered.",
+   "url": "https://en.wikipedia.org/wiki/University_of_North_Carolina_at_Chapel_Hill",
+   "sa": false
+  },
+  {
+   "year": 1907,
+   "text": "The original Parliament House in Wellington, New Zealand, was destroyed by fire.",
+   "url": "https://en.wikipedia.org/wiki/Parliament_House%2C_Wellington",
+   "sa": false
+  },
+  {
+   "year": 1972,
+   "text": "Apollo 17 (Lunar Roving Vehicle pictured), the last Apollo mission, landed on the Moon.",
+   "url": "https://en.wikipedia.org/wiki/Apollo_17",
+   "sa": false
+  },
+  {
+   "year": 2006,
+   "text": "Criticized worldwide as a \"meeting of Holocaust deniers\", the International Conference to Review the Global Vision of the Holocaust opened in Tehran.",
+   "url": "https://en.wikipedia.org/wiki/Holocaust_denial",
+   "sa": false
+  }
+ ]
+}
