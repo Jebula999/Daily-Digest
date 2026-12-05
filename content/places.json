@@ -45,6 +45,11 @@
   "lon": 18.66254,
   "match": "Bellville Hoër Tegniese Skool, College Road, Labiance, Cape Town Ward 9, Cape Town, City of Cape Town, Western Cape, 7530, South Africa"
  },
+ "Bellville Velodrome": {
+  "lat": -33.87984,
+  "lon": 18.6335,
+  "match": "Bellville Velodrome, Sportica Crescent, Cape Town Ward 70, Bellville, City of Cape Town, Western Cape, 7530, South Africa"
+ },
  "Betty's Bay": {
   "lat": -34.35361,
   "lon": 18.91778,
@@ -571,6 +576,11 @@
   "lat": -34.08136,
   "lon": 18.82384,
   "match": "Mall Information & Cape Town Tourism, N2, Westridge, Cape Town Ward 15, Somerset West, City of Cape Town, Western Cape, 7130, South Africa"
+ },
+ "Nelson Mandela Gateway": {
+  "lat": -33.90645,
+  "lon": 18.42252,
+  "match": "Nelson Mandela Gateway to Robben Island, Jetty 1, Foreshore, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8001, South Africa"
  },
  "Newlands": {
   "lat": -33.97428,

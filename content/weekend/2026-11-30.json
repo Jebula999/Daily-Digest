@@ -325,7 +325,10 @@
    "url": "https://www.quicket.co.za/events/409614-sips-giggles-the-fabulous-edition/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-04"
+   "added": "2026-12-04",
+   "sessions": [
+    "2026-12-05T11:00+02:00"
+   ]
   },
   {
    "id": "2245c85b8a",
@@ -373,7 +376,10 @@
    "url": "https://www.quicket.co.za/events/408480-sip-n-jazz/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-01"
+   "added": "2026-12-01",
+   "sessions": [
+    "2026-12-05T13:00+02:00"
+   ]
   },
   {
    "id": "a12a9e6b15",
@@ -445,6 +451,21 @@
    ]
   },
   {
+   "id": "920726b049",
+   "title": "Social Link-Up: Summer Paradise Edition",
+   "category": "other",
+   "start": "2026-12-05T16:00+02:00",
+   "end": "2026-12-05T23:00+02:00",
+   "all_day": false,
+   "venue": "Paradise Lounge",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/408577-social-link-up-summer-paradise-edition/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-05"
+  },
+  {
    "id": "38ae316ec9",
    "title": "Jenny & James - A Golden Circle Concert",
    "category": "music",
@@ -508,7 +529,25 @@
    "url": "https://www.quicket.co.za/events/407294-funk-fleetwood-mac-new-wave-pop-legends-best-of-the-90s-season-show/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-04"
+   "added": "2026-12-04",
+   "sessions": [
+    "2026-12-05T18:00+02:00"
+   ]
+  },
+  {
+   "id": "ed6679c599",
+   "title": "Spinäl Fëst 2026",
+   "category": "other",
+   "start": "2026-12-05T18:00+02:00",
+   "end": "2026-12-05T23:59+02:00",
+   "all_day": false,
+   "venue": "Woodstock Brewery",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/400952-spinl-fst-2026/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-05"
   },
   {
    "id": "a2a494f207",
@@ -529,6 +568,51 @@
    ]
   },
   {
+   "id": "a763736c3a",
+   "title": "Electric Blues ft. Basson Laubscher & The Violent Free Peace | Keenan Scott | Alec Griffiths & Hoi Polloi",
+   "category": "other",
+   "start": "2026-12-05T19:00+02:00",
+   "end": "2026-12-05T23:59+02:00",
+   "all_day": false,
+   "venue": "Springbok Arms - Observatory",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/405559-electric-blues-ft-basson-laubscher-the-violent-free-peace-keenan-scott-alec-gri/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "83d95a7ce1",
+   "title": "Esther Miller & Wayne Bosch: vocal jazz",
+   "category": "music",
+   "start": "2026-12-05T19:30+02:00",
+   "end": "2026-12-05T20:45+02:00",
+   "all_day": false,
+   "venue": "Brass Bell Kalk Bay",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/409098-beautiful-vocal-jazz-tomorrow-at-the-brass-room-kalk-bay-with-esther-miller-way/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "541394cfce",
+   "title": "FA LA LA LA LAUGH",
+   "category": "stage",
+   "start": "2026-12-05T19:30+02:00",
+   "end": "2026-12-05T20:45+02:00",
+   "all_day": false,
+   "venue": "The Galloway Theatre",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/410150-fa-la-la-la-laugh/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-05"
+  },
+  {
    "id": "a2000f02a6",
    "title": "Emo Night Presents: Carz",
    "category": "other",
@@ -545,6 +629,21 @@
    "sessions": [
     "2026-12-05T20:00+02:00"
    ]
+  },
+  {
+   "id": "470919ba1f",
+   "title": "NAUGHTY OR NICE? – The Holiday Improv Comedy Show!",
+   "category": "stage",
+   "start": "2026-12-05T20:00+02:00",
+   "end": "2026-12-05T21:30+02:00",
+   "all_day": false,
+   "venue": "The Outlore Base",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/409887-naughty-or-nice-the-holiday-improv-comedy-show/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-05"
   },
   {
    "id": "be6b3073d1",
@@ -577,7 +676,10 @@
    "url": "https://www.quicket.co.za/events/399261-tree-of-lights-2026/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-04"
+   "added": "2026-12-04",
+   "sessions": [
+    "2026-12-06T14:00+02:00"
+   ]
   },
   {
    "id": "0037faf3d8",
@@ -592,7 +694,10 @@
    "url": "https://www.quicket.co.za/events/407061-behind-the-rhythm/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-04"
+   "added": "2026-12-04",
+   "sessions": [
+    "2026-12-06T15:00+02:00"
+   ]
   },
   {
    "id": "8a8123a706",
@@ -648,6 +753,21 @@
    "blurb": "Mandisi Dyantyis plays the Sunday sunset concert on the Kirstenbosch lawns; gates open at 16:00."
   },
   {
+   "id": "d54d7e48ec",
+   "title": "Fam Jam",
+   "category": "other",
+   "start": "2026-12-06T18:00+02:00",
+   "end": "2026-12-06T20:00+02:00",
+   "all_day": false,
+   "venue": "Duchess Lounge",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/407274-fam-jam/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-05"
+  },
+  {
    "id": "47aa311d7b",
    "title": "Neil Young & Bob Dylan",
    "category": "other",
@@ -682,6 +802,51 @@
    "sessions": [
     "2026-12-06T18:00+02:00"
    ]
+  },
+  {
+   "id": "0d3a06ee39",
+   "title": "Viva Cantare Koor: Bolandse Vier Seisoene",
+   "category": "other",
+   "start": "2026-12-06T19:00+02:00",
+   "end": "2026-12-06T20:20+02:00",
+   "all_day": false,
+   "venue": "NG Kerk Stellenbosch-Wes",
+   "area": "Stellenbosch",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/376744-viva-cantare-koor-bolandse-vier-seisoene/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "m-mitchells-plain-festival-2026",
+   "title": "Mitchells Plain Festival",
+   "category": "festivals",
+   "start": "2026-12-04T00:00+02:00",
+   "end": "2026-12-06T23:59+02:00",
+   "all_day": true,
+   "venue": "Westridge Gardens",
+   "area": "Mitchells Plain",
+   "price_from": null,
+   "url": "https://www.capetownetc.com/events/cape-town-events-this-weekend-december-2026/",
+   "source": "Cape Town ETC",
+   "description": "",
+   "added": "2026-12-05"
+  },
+  {
+   "id": "m-cape-malay-choir-march-2026",
+   "title": "Cape Malay Choir Road March",
+   "category": "festivals",
+   "start": "2026-12-05T00:00+02:00",
+   "end": "2026-12-05T23:59+02:00",
+   "all_day": true,
+   "venue": "Hanover Street to the Castle of Good Hope",
+   "area": "District Six",
+   "price_from": null,
+   "url": "https://www.capetownetc.com/events/cape-town-events-this-weekend-december-2026/",
+   "source": "Cape Town ETC",
+   "description": "",
+   "added": "2026-12-05"
   }
  ],
  "skipped": [
@@ -749,6 +914,9 @@
   "https://www.capetown.travel/cape-town-named-one-of-the-worlds-most-desirable-cities-by-wanderlust-readers/",
   "https://www.capetown.travel/cape-town-restaurants-serving-up-a-feast-for-christmas-lunch/",
   "https://www.capetown.travel/cape-town-takes-its-creator-campaign-to-the-uk-pairing-british-storytellers-with-locals/",
+  "https://www.capetown.travel/dhl-stadium-this-summer-rugby-ice-cream-and-plenty-of-good-vibes/",
+  "https://www.capetown.travel/exploring-cape-town-on-the-city-sightseeing-red-bus-what-to-know/",
+  "https://www.capetown.travel/grandwest-is-bringing-the-fun-this-summer/",
   "https://www.capetown.travel/inside-cape-towns-new-gallery-exhibition-tiriparwendo/",
   "https://www.capetown.travel/south-african-public-holidays-heres-how-to-maximise-your-2027-leave/",
   "https://www.capetown.travel/summer-in-cape-town-after-work-adventures-worth-clocking-out-for/",
@@ -758,6 +926,7 @@
   "https://www.capetown.travel/your-neighbourhood-guide-to-de-waterkant/",
   "https://www.capetownetc.com/events/african-fashion-takes-centre-stage-at-cape-towns-iconic-mount-nelson-hotel/",
   "https://www.capetownetc.com/events/best-day-out-festival-2026-cape-town/",
+  "https://www.capetownetc.com/events/cape-town-events-this-weekend-december-2026/",
   "https://www.capetownetc.com/events/cape-town-festive-lights-switch-on-record-crowd-2026/",
   "https://www.capetownetc.com/events/cape-towns-newest-summer-night-tradition-switches-on-at-meerendal-this-december/",
   "https://www.capetownetc.com/events/conrad-koch-brings-award-winning-puppet-comedy-show-to-cape-town-this-festive-season/",
@@ -765,6 +934,7 @@
   "https://www.capetownetc.com/events/ready-for-one-last-ride-stanford-100-miler-returns-this-december/",
   "https://www.capetownetc.com/events/taste-of-cape-town-2/",
   "https://www.capetownetc.com/featured/south-africa-ranks-among-worlds-top-destinations-for-a-digital-detox/",
+  "https://www.capetownetc.com/food-and-drink/milk-cookies-festival-and-mondvol-invite-fans-to-create-cookie/",
   "https://www.capetownetc.com/lifestyle/5-south-african-destinations-to-consider-for-a-solo-trip/",
   "https://www.capetownetc.com/lifestyle/checkers-opens-three-new-toy-stores-in-the-western-cape/",
   "https://www.capetownetc.com/lifestyle/lumenocity-brings-a-new-glow-to-cape-towns-norval-foundation-this-november/",
@@ -780,6 +950,7 @@
   "https://www.capetownetc.com/things-to-do-cape-town/cape-town-this-weekend-kirstenbosch-opening-night-italian-piazza-vibes-and-more/",
   "https://www.capetownetc.com/things-to-do-cape-town/hotel-sky-brings-tree-of-hope-back-to-cape-town-for-festive-season/",
   "https://www.capetownetc.com/things-to-do-cape-town/restaurants/cape-town-in-december-a-summer-weekend-built-around-the-2026-hsbc-svns/",
+  "https://www.capetownetc.com/things-to-do-cape-town/shopping/lego-brings-south-african-heritage-to-life-at-the-va-waterfront/",
   "https://www.capetownetc.com/things-to-do-cape-town/the-cape-1000-returns-in-march-2027-with-a-spectacular-five-day-western-cape-journey/",
   "https://www.capetownetc.com/things-to-do-cape-town/travel/15-of-the-best-places-to-see-wildflowers-in-the-western-cape/",
   "https://www.capetownetc.com/things-to-do-cape-town/travel/escape-the-ordinary-lexus-and-tintswalo-bring-a-new-kind-of-luxury-to-the-cape/",
