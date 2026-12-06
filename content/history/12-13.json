@@ -1,0 +1,93 @@
+{
+ "day": "12-13",
+ "south_africa": [
+  {
+   "year": 1989,
+   "title": "Nelson Mandela meets F.W. de Klerk",
+   "text": "Prisoner Nelson Mandela had the first of three meetings with the State President F.W. de Klerk to discuss the future of SA. The meeting took place in De Klerk's office in Cape Town. Mandela was…",
+   "url": "https://sahistory.org.za/dated-event/nelson-mandela-meets-fw-de-klerk",
+   "cape_town": true
+  },
+  {
+   "year": 1880,
+   "title": "The Anglo-Boer War 1 (Transvaal War of Independence) begins",
+   "text": "Three years prior to this date, the British had annexed the Transvaal under Shepstone. Following this was a period of passive resistance and repeated attempts by Boer leaders to have the annexation…",
+   "url": "https://sahistory.org.za/dated-event/anglo-boer-war-1-transvaal-war-independence-begins",
+   "cape_town": false
+  },
+  {
+   "year": 1915,
+   "title": "Former South African Prime Minister and State President John Vorster is born",
+   "text": "Former South African Prime Minister and State President, Balthazar John Vorster was born in in Uitenhage in the Eastern Cape on 13 December 1915. Vorster began his political career as a lawyer after…",
+   "url": "https://sahistory.org.za/dated-event/former-south-african-prime-minister-and-state-president-john-vorster-born",
+   "cape_town": false
+  },
+  {
+   "year": 1941,
+   "title": "Simon Petros Matseke, prominent in African social and political life, dies in Pretoria",
+   "text": "Peter Matseke was born in 1878 in Pretoria. When the Anglo-Boer War broke out, he was drafted as driver for Boer Commandos. Through that experience, he learnt to speak Dutch as well as a number of…",
+   "url": "https://sahistory.org.za/dated-event/simon-petros-matseke-prominent-african-social-and-political-life-dies-pretoria",
+   "cape_town": false
+  },
+  {
+   "year": 1952,
+   "title": "South African artist Fikile Magadledla is born",
+   "text": "Fikile Magadlela was born on 13 December 1952 in Newclare, Johannesburg. He was a self- taught artist, who learned and benefited greatly from his peers. One of his mentors was Harold Jeppe, who…",
+   "url": "https://sahistory.org.za/dated-event/south-african-artist-fikile-magadledla-born",
+   "cape_town": false
+  },
+  {
+   "year": 1975,
+   "title": "Alexis Preller, SA visual artist, dies",
+   "text": "Alexis Preller was born on 6 September 1911 in Pretoria. Before pursuing a career in art, he had worked as a clerk. He left for England in 1934 where he studied art at the Westminster School of Art…",
+   "url": "https://sahistory.org.za/dated-event/alexis-preller-sa-visual-artist-dies",
+   "cape_town": false
+  },
+  {
+   "year": 1982,
+   "title": "Police pounce on AWB members",
+   "text": "Security Police arrested the leader, Eugene Terreblanche (Terre'Blanche), and eight other members of the right-wing group the Afrikaner Weerstandsbeweging (AWB), after uncovering illegal arms caches…",
+   "url": "https://sahistory.org.za/dated-event/police-pounce-awb-members",
+   "cape_town": false
+  },
+  {
+   "year": 1990,
+   "title": "Oliver Tambo returns from exile",
+   "text": "Oliver Tambo, former President of the African National Congress (ANC), returns to South Africa after going into exile nearly thirty years ago. Tambo was one of the founder members of the ANC Youth…",
+   "url": "https://sahistory.org.za/dated-event/oliver-tambo-returns-exile",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1294,
+   "text": "Saint Celestine V resigned the papacy after only five months to return to his previous life as an ascetic hermit.",
+   "url": "https://en.wikipedia.org/wiki/Pope_Celestine_V",
+   "sa": false
+  },
+  {
+   "year": 1769,
+   "text": "Dartmouth College (campus pictured) was established by royal charter in present-day Hanover, New Hampshire.",
+   "url": "https://en.wikipedia.org/wiki/Dartmouth_College",
+   "sa": false
+  },
+  {
+   "year": 1928,
+   "text": "An American in Paris, a jazz-influenced orchestral piece by George Gershwin, premiered at Carnegie Hall in New York.",
+   "url": "https://en.wikipedia.org/wiki/An_American_in_Paris",
+   "sa": false
+  },
+  {
+   "year": 1960,
+   "text": "With Haile Selassie, Emperor of Ethiopia, out of the country, four conspirators staged a coup attempt to install Crown Prince Asfaw Wossen on the throne.",
+   "url": "https://en.wikipedia.org/wiki/Haile_Selassie",
+   "sa": false
+  },
+  {
+   "year": 2001,
+   "text": "Armed militants from Lashkar-e-Taiba and Jaish-e-Mohammed attacked the Old Parliament House in New Delhi, India.",
+   "url": "https://en.wikipedia.org/wiki/Lashkar-e-Taiba",
+   "sa": false
+  }
+ ]
+}

@@ -55,6 +55,21 @@
    ]
   },
   {
+   "id": "m-mitchells-plain-festival-2026",
+   "title": "Mitchells Plain Festival",
+   "category": "festivals",
+   "start": "2026-12-04T00:00+02:00",
+   "end": "2026-12-06T23:59+02:00",
+   "all_day": true,
+   "venue": "Westridge Gardens",
+   "area": "Mitchells Plain",
+   "price_from": null,
+   "url": "https://www.capetownetc.com/events/cape-town-events-this-weekend-december-2026/",
+   "source": "Cape Town ETC",
+   "description": "",
+   "added": "2026-12-05"
+  },
+  {
    "id": "0f98b13a50",
    "title": "Black Noise Film Festival",
    "category": "festivals",
@@ -241,6 +256,21 @@
    "sessions": [
     "2026-12-04T21:00+02:00"
    ]
+  },
+  {
+   "id": "m-cape-malay-choir-march-2026",
+   "title": "Cape Malay Choir Road March",
+   "category": "festivals",
+   "start": "2026-12-05T00:00+02:00",
+   "end": "2026-12-05T23:59+02:00",
+   "all_day": true,
+   "venue": "Hanover Street to the Castle of Good Hope",
+   "area": "District Six",
+   "price_from": null,
+   "url": "https://www.capetownetc.com/events/cape-town-events-this-weekend-december-2026/",
+   "source": "Cape Town ETC",
+   "description": "",
+   "added": "2026-12-05"
   },
   {
    "id": "795e0f7ffd",
@@ -682,6 +712,21 @@
    ]
   },
   {
+   "id": "728a34b1c1",
+   "title": "A Cape Town Chamber Choir Christmas",
+   "category": "music",
+   "start": "2026-12-06T15:00+02:00",
+   "end": "2026-12-06T17:00+02:00",
+   "all_day": false,
+   "venue": "Christ Church Constantia",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/405294-a-cape-town-chamber-choir-christmas/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-06"
+  },
+  {
    "id": "0037faf3d8",
    "title": "Behind The Rhythm",
    "category": "other",
@@ -765,7 +810,10 @@
    "url": "https://www.quicket.co.za/events/407274-fam-jam/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-05"
+   "added": "2026-12-05",
+   "sessions": [
+    "2026-12-06T18:00+02:00"
+   ]
   },
   {
    "id": "47aa311d7b",
@@ -816,37 +864,10 @@
    "url": "https://www.quicket.co.za/events/376744-viva-cantare-koor-bolandse-vier-seisoene/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-05"
-  },
-  {
-   "id": "m-mitchells-plain-festival-2026",
-   "title": "Mitchells Plain Festival",
-   "category": "festivals",
-   "start": "2026-12-04T00:00+02:00",
-   "end": "2026-12-06T23:59+02:00",
-   "all_day": true,
-   "venue": "Westridge Gardens",
-   "area": "Mitchells Plain",
-   "price_from": null,
-   "url": "https://www.capetownetc.com/events/cape-town-events-this-weekend-december-2026/",
-   "source": "Cape Town ETC",
-   "description": "",
-   "added": "2026-12-05"
-  },
-  {
-   "id": "m-cape-malay-choir-march-2026",
-   "title": "Cape Malay Choir Road March",
-   "category": "festivals",
-   "start": "2026-12-05T00:00+02:00",
-   "end": "2026-12-05T23:59+02:00",
-   "all_day": true,
-   "venue": "Hanover Street to the Castle of Good Hope",
-   "area": "District Six",
-   "price_from": null,
-   "url": "https://www.capetownetc.com/events/cape-town-events-this-weekend-december-2026/",
-   "source": "Cape Town ETC",
-   "description": "",
-   "added": "2026-12-05"
+   "added": "2026-12-05",
+   "sessions": [
+    "2026-12-06T19:00+02:00"
+   ]
   }
  ],
  "skipped": [
@@ -894,6 +915,11 @@
    "id": "62b1ceffe0",
    "title": "UNLOCKED GAMES",
    "reason": "fitness studio competition, not a public event"
+  },
+  {
+   "id": "0d3029b935",
+   "title": "Secret Sunrise I December Joy",
+   "reason": "Outside the metro (Gqeberha)"
   }
  ],
  "articles_seen": [
