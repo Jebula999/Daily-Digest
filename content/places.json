@@ -127,6 +127,11 @@
  },
  "Brackengate": null,
  "Brackengate Business Park, Brackenfell": null,
+ "Braemar Road, Green Point": {
+  "lat": -33.91112,
+  "lon": 18.41267,
+  "match": "Braemar Road, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8005, South Africa"
+ },
  "Brantwood, Kuils River": {
   "lat": -33.92333,
   "lon": 18.67389,
@@ -147,6 +152,11 @@
   "lat": -33.95091,
   "lon": 18.37772,
   "match": "Camps Bay Beach, Camps Bay, Cape Town Ward 54, Cape Town, City of Cape Town, Western Cape, South Africa"
+ },
+ "Cape Point Lighthouse": {
+  "lat": -34.35694,
+  "lon": 18.4969,
+  "match": "Cape Point Lighthouse, Lighthouse Keeper's Trail, Cape Town Ward 61, City of Cape Town, Western Cape, South Africa"
  },
  "Cape Town CBD": null,
  "Cape Town Civic Centre": null,
@@ -229,6 +239,11 @@
   "lat": -33.95461,
   "lon": 18.44039,
   "match": "Devil's Peak, Cape Town, City of Cape Town, Western Cape, South Africa"
+ },
+ "Du Toitskloof Pass": {
+  "lat": -33.6963,
+  "lon": 19.07403,
+  "match": "Du Toitskloof Pass, Paarl, Drakenstein Local Municipality, Cape Winelands District Municipality, Western Cape, South Africa"
  },
  "Duinefontein Road, Phola Park": {
   "lat": -33.97845,
@@ -738,6 +753,11 @@
   "lon": 18.7246,
   "match": "Scottsdene High School, 12, Koopmans Avenue, Scottsdene, Cape Town Ward 7, Cape Town, City of Cape Town, Western Cape, 7570, South Africa"
  },
+ "Sea Point": {
+  "lat": -33.91722,
+  "lon": 18.39222,
+  "match": "Sea Point, Cape Town, City of Cape Town, Western Cape, South Africa"
+ },
  "Searle Street, District Six": {
   "lat": -33.93,
   "lon": 18.4407,
@@ -866,6 +886,11 @@
   "lat": -33.91127,
   "lon": 18.39216,
   "match": "Wisbeach Road, Cape Town Ward 54, Cape Town, City of Cape Town, Western Cape, 8005, South Africa"
+ },
+ "Witsand, Atlantis": {
+  "lat": -33.5861,
+  "lon": 18.50523,
+  "match": "Witsand, Cape Town Ward 32, Atlantis, City of Cape Town, Western Cape, 7353, South Africa"
  },
  "Woodstock": {
   "lat": -33.93056,
