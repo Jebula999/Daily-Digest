@@ -1,0 +1,107 @@
+{
+ "day": "12-15",
+ "south_africa": [
+  {
+   "year": 1811,
+   "title": "Dr JT van der Kemp, controversial missionary and physician, dies",
+   "text": "Dutch missionary Johannes Theodorus van der Kemp was the first missionary to work among the Xhosa. He became involved with the Khoi Khoi of the Cape Colony and was interested in alleviating their…",
+   "url": "https://sahistory.org.za/dated-event/dr-jt-van-der-kemp-controversial-missionary-and-physician-dies",
+   "cape_town": true
+  },
+  {
+   "year": 1815,
+   "title": "The Slagtersnek rebels are tried in the Uithenhage landdros court",
+   "text": "Frederik Bezuidenhout owned a farm east of the Cape Colony. After reports surfaced that he was allegedly mistreating one of his Khoikhoi laborers, he was summoned to appear in a magistrate's court…",
+   "url": "https://sahistory.org.za/dated-event/slagtersnek-rebels-are-tried-uithenhage-landdros-court",
+   "cape_town": true
+  },
+  {
+   "year": 1899,
+   "title": "The British attack in the battle of Colenso",
+   "text": "During Anglo-Boer War 2, the British troops under General Redvers Buller launched a frontal attack in the Battle of Colenso with the intention to relieve the besieged town of Ladysmith. This purpose…",
+   "url": "https://sahistory.org.za/dated-event/british-attack-battle-colenso",
+   "cape_town": false
+  },
+  {
+   "year": 1920,
+   "title": "Egyptian author, and trade unionist, Gamal al-Banna is born",
+   "text": "Though he was the younger brother of Hassan al-Banna, the founder of the Muslim Brotherhood, Gamal al-Banna was a liberal scholar and a critic of the Muslim traditional narrative. Al-Banna held a…",
+   "url": "https://sahistory.org.za/dated-event/egyptian-author-and-trade-unionist-gamal-al-banna-born",
+   "cape_town": false
+  },
+  {
+   "year": 1933,
+   "title": "Donald James Wood journalist and Anti apartheid activists is born",
+   "text": "Donald James Woods was born in Elliotdale, Transkei on 15 December 1933. He was educated at Christian Brothers College in Kimberley. After completing his matric, Woods enrolled at the University of…",
+   "url": "https://sahistory.org.za/dated-event/donald-james-wood-journalist-and-anti-apartheid-activists-born",
+   "cape_town": false
+  },
+  {
+   "year": 1956,
+   "title": "Tony Leon is born",
+   "text": "The national leader of the Democratic Alliance - Tony Leon was born in Durban. In 1994 he was elected Member of Parliament and leader of Democratic Party. He succeeded Zech De Beer as the leader of…",
+   "url": "https://sahistory.org.za/dated-event/tony-leon-born",
+   "cape_town": false
+  },
+  {
+   "year": 1963,
+   "title": "Walter Sisulu’s appeal is dismissed",
+   "text": "The Transvaal section of the Supreme Court dismissed an appeal by the African National Congress (ANC) Secretary-General Walter Sisulu against a six years sentence of imprisonment. Sisulu was arrested…",
+   "url": "https://sahistory.org.za/dated-event/walter-sisulus-appeal-dismissed",
+   "cape_town": false
+  },
+  {
+   "year": 1985,
+   "title": "ANC claim responsibility for a land mine explosion which kills six",
+   "text": "Six people, including three children aged between three and nine, were killed and three seriously injured in a landmine explosion on the fenced-in Chatsworth game farm 25 kilometres to the west of…",
+   "url": "https://sahistory.org.za/dated-event/anc-claim-responsibility-land-mine-explosion-which-kills-six",
+   "cape_town": false
+  },
+  {
+   "year": 1985,
+   "title": "Ruben Xulu, SA artist, dies in Marian Hill",
+   "text": "Ruben Xulu was a sculptor who specialized in wood and stone. He was born deaf on 10 May 1955. His disability was never a hindrance. Throughout his career, his subject matter was solely religious…",
+   "url": "https://sahistory.org.za/dated-event/ruben-xulu-sa-artist-dies-marian-hill",
+   "cape_town": false
+  },
+  {
+   "year": 1986,
+   "title": "Ebrahim, Maseko and Dladla are abducted in Swaziland",
+   "text": "South African Security Forces abducted African National Congress (ANC) activists Ebrahim Ismail Ebrahim, Mandla Maseko and Simon Dladla in Swaziland and transferred them to stand trial in SA. The…",
+   "url": "https://sahistory.org.za/dated-event/ebrahim-maseko-and-dladla-are-abducted-swaziland",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 533,
+   "text": "Byzantines led by Belisarius defeated the Vandal King Gelimer at the Battle of Tricamarum, completing the \"Reconquest of North Africa\" under Byzantine Emperor Justinian I.",
+   "url": "https://en.wikipedia.org/wiki/Belisarius",
+   "sa": false
+  },
+  {
+   "year": 1791,
+   "text": "The first ten amendments to the United States Constitution, collectively known as the Bill of Rights, were ratified.",
+   "url": "https://en.wikipedia.org/wiki/List_of_amendments_to_the_Constitution_of_the_United_States",
+   "sa": false
+  },
+  {
+   "year": 1906,
+   "text": "The Great Northern, Piccadilly and Brompton Railway (promotional poster pictured), a 14.17-kilometre (8.80 mi) long deep-level underground tube railway connecting Hammersmith and Finsbury Park, London, opened.",
+   "url": "https://en.wikipedia.org/wiki/Great_Northern%2C_Piccadilly_and_Brompton_Railway",
+   "sa": false
+  },
+  {
+   "year": 1943,
+   "text": "World War II: Australian and American forces began the Battle of Arawe against Japanese forces on New Britain as a diversion before a larger landing at Cape Gloucester.",
+   "url": "https://en.wikipedia.org/wiki/World_War_II",
+   "sa": true
+  },
+  {
+   "year": 1970,
+   "text": "The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.",
+   "url": "https://en.wikipedia.org/wiki/Venera_7",
+   "sa": false
+  }
+ ]
+}

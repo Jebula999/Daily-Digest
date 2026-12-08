@@ -16,7 +16,10 @@
       "url": "https://www.quicket.co.za/events/402898-cape-town-festival-of-lights/",
       "source": "Quicket",
       "description": "",
-      "added": "2026-12-07"
+      "added": "2026-12-07",
+      "sessions": [
+        "2026-12-04T19:00+02:00"
+      ]
     },
     {
       "id": "5da9599aa6",
@@ -31,7 +34,10 @@
       "url": "https://www.quicket.co.za/events/400165-fight-island-7-december-destruction/",
       "source": "Quicket",
       "description": "",
-      "added": "2026-12-07"
+      "added": "2026-12-07",
+      "sessions": [
+        "2026-12-11T16:00+02:00"
+      ]
     },
     {
       "id": "adcbbccb66",
@@ -46,7 +52,10 @@
       "url": "https://www.quicket.co.za/events/401260-friday-night-market-at-boschendal/",
       "source": "Quicket",
       "description": "",
-      "added": "2026-12-07"
+      "added": "2026-12-07",
+      "sessions": [
+        "2026-12-11T17:00+02:00"
+      ]
     },
     {
       "id": "9f7511c154",
@@ -61,7 +70,10 @@
       "url": "https://www.quicket.co.za/events/411475-live-classical-music-for-little-ones/",
       "source": "Quicket",
       "description": "",
-      "added": "2026-12-07"
+      "added": "2026-12-07",
+      "sessions": [
+        "2026-12-11T17:00+02:00"
+      ]
     },
     {
       "id": "59fbd5437f",
@@ -94,6 +106,21 @@
       "added": "2026-12-07"
     },
     {
+      "id": "0899727709",
+      "title": "Outdoor Family movie night",
+      "category": "family",
+      "start": "2026-12-11T18:30+02:00",
+      "end": "2026-12-11T21:00+02:00",
+      "all_day": false,
+      "venue": "Haasendal Gables Shopping Centre",
+      "area": "Cape Town",
+      "price_from": null,
+      "url": "https://www.quicket.co.za/events/409940-outdoor-family-movie-night/",
+      "source": "Quicket",
+      "description": "",
+      "added": "2026-12-08"
+    },
+    {
       "id": "3a3a2625ee",
       "title": "A Christmas Carol: A Ghost Story for Christmas",
       "category": "other",
@@ -108,7 +135,10 @@
       "description": "",
       "added": "2026-12-07",
       "highlight": true,
-      "blurb": "A stage version of Dickens's Christmas ghost story at the Masque Theatre in Muizenberg."
+      "blurb": "A stage version of Dickens's Christmas ghost story at the Masque Theatre in Muizenberg.",
+      "sessions": [
+        "2026-12-11T19:30+02:00"
+      ]
     },
     {
       "id": "11c4a0a681",
@@ -124,6 +154,21 @@
       "source": "Quicket",
       "description": "",
       "added": "2026-12-07"
+    },
+    {
+      "id": "5556cc3db9",
+      "title": "Gingerbread Circus",
+      "category": "stage",
+      "start": "2026-12-12T10:00+02:00",
+      "end": "2026-12-20T14:45+02:00",
+      "all_day": false,
+      "venue": "Willowbridge Shopping Centre",
+      "area": "Cape Town",
+      "price_from": null,
+      "url": "https://www.quicket.co.za/events/404588-gingerbread-circus/",
+      "source": "Quicket",
+      "description": "",
+      "added": "2026-12-08"
     },
     {
       "id": "1bbc5744a4",
@@ -185,7 +230,40 @@
       "description": "",
       "added": "2026-12-07",
       "highlight": true,
-      "blurb": "An open-air screening of the animated Christmas film in Kirstenbosch garden on Saturday evening."
+      "blurb": "An open-air screening of the animated Christmas film in Kirstenbosch garden on Saturday evening.",
+      "sessions": [
+        "2026-12-12T17:00+02:00"
+      ]
+    },
+    {
+      "id": "13c8d4b126",
+      "title": "Mark Haze & Band presents Masters of Rock",
+      "category": "music",
+      "start": "2026-12-12T18:00+02:00",
+      "end": "2026-12-12T21:30+02:00",
+      "all_day": false,
+      "venue": "Cafe Roux",
+      "area": "Cape Town",
+      "price_from": null,
+      "url": "https://www.quicket.co.za/events/396973-mark-haze-band-presents-masters-of-rock/",
+      "source": "Quicket",
+      "description": "",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "7e2c47a0d8",
+      "title": "PlaasDans",
+      "category": "other",
+      "start": "2026-12-12T18:00+02:00",
+      "end": "2026-12-12T23:00+02:00",
+      "all_day": false,
+      "venue": "Rusticana",
+      "area": "Paarl",
+      "price_from": null,
+      "url": "https://www.quicket.co.za/events/406160-plaasdans-sat-12-des-2026/",
+      "source": "Quicket",
+      "description": "",
+      "added": "2026-12-08"
     },
     {
       "id": "2a76112f1c",
@@ -200,7 +278,10 @@
       "url": "https://www.quicket.co.za/events/380431-road-to-two-million/",
       "source": "Quicket",
       "description": "",
-      "added": "2026-12-07"
+      "added": "2026-12-07",
+      "sessions": [
+        "2026-12-12T18:00+02:00"
+      ]
     },
     {
       "id": "211e83501f",
@@ -230,7 +311,10 @@
       "url": "https://www.quicket.co.za/events/388961-gerhard-joubert-solo-piano-recital/",
       "source": "Quicket",
       "description": "",
-      "added": "2026-12-07"
+      "added": "2026-12-07",
+      "sessions": [
+        "2026-12-12T19:00+02:00"
+      ]
     },
     {
       "id": "m-candlelight-norval",
@@ -246,6 +330,21 @@
       "source": "Cape Town ETC",
       "description": "",
       "added": "2026-12-07"
+    },
+    {
+      "id": "56e42166e6",
+      "title": "Classical Music Concert for kids",
+      "category": "music",
+      "start": "2026-12-13T10:00+02:00",
+      "end": "2026-12-13T13:00+02:00",
+      "all_day": false,
+      "venue": "140 Hout Bay Main Rd",
+      "area": "Cape Town",
+      "price_from": null,
+      "url": "https://www.quicket.co.za/events/411703-classical-music-concert-for-kids/",
+      "source": "Quicket",
+      "description": "",
+      "added": "2026-12-08"
     },
     {
       "id": "403bdae610",
@@ -277,7 +376,10 @@
       "url": "https://www.quicket.co.za/events/409857-somerklanke-vir-deon-meiring/",
       "source": "Quicket",
       "description": "",
-      "added": "2026-12-07"
+      "added": "2026-12-07",
+      "sessions": [
+        "2026-12-13T11:00+02:00"
+      ]
     }
   ],
   "skipped": [
@@ -315,6 +417,11 @@
       "id": "3869654ad3",
       "title": "Steenberg Christmas Carols 2026",
       "reason": "Listed for Thursday 10 Dec; Friday show added by hand"
+    },
+    {
+      "id": "d57bf068bd",
+      "title": "Uncle Willys Christmas Party 2026",
+      "reason": "Took place on 3 December, not this weekend"
     }
   ],
   "articles_seen": [
@@ -333,6 +440,7 @@
     "https://www.capetown.travel/12-days-of-summer-giveaways-day-3-twin-ventures/",
     "https://www.capetown.travel/12-days-of-summer-giveaways-day-4-southern-sun-the-cullinan-hotel/",
     "https://www.capetown.travel/12-days-of-summer-giveaways-day-4-sunsquare-cape-town-city-bowl/",
+    "https://www.capetown.travel/12-days-of-summer-giveaways-day-5-the-diamond-works/",
     "https://www.capetown.travel/dhl-stadium-this-summer-rugby-ice-cream-and-plenty-of-good-vibes/",
     "https://www.capetown.travel/exploring-cape-town-on-the-city-sightseeing-red-bus-what-to-know/",
     "https://www.capetown.travel/grandwest-is-bringing-the-fun-this-summer/",
@@ -352,6 +460,7 @@
     "https://www.capetownetc.com/sponsored/manor-kitchen-at-lanzerac-classics-reimagined/",
     "https://www.capetownetc.com/sponsored/mineral-world-scratch-patch-cave-golf-a-gem-of-a-family-adventure/",
     "https://www.capetownetc.com/things-to-do-cape-town/cape-town-christmas-carols/",
+    "https://www.capetownetc.com/things-to-do-cape-town/family-kids/cape-town-brings-a-taste-of-winter-to-the-summer-holidays-with-festive-ice-slides/",
     "https://www.capetownetc.com/things-to-do-cape-town/restaurants/cape-town-in-december-a-summer-weekend-built-around-the-2026-hsbc-svns/",
     "https://www.capetownetc.com/things-to-do-cape-town/shopping/lego-brings-south-african-heritage-to-life-at-the-va-waterfront/",
     "https://www.capetownetc.com/things-to-do-cape-town/travel/15-of-the-best-places-to-see-wildflowers-in-the-western-cape/",

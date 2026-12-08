@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-08",
+ "loadshedding": {
+  "stage": 0,
+  "label": "No load-shedding",
+  "source": "Eskom",
+  "url": "https://loadshedding.eskom.co.za/"
+ },
+ "weather": {
+  "min": 18,
+  "max": 26,
+  "rain_mm": 0.0,
+  "rain_chance": 0,
+  "wind_kmh": 35,
+  "gust_kmh": 99,
+  "wind_deg": 149,
+  "wind_from": "SSE",
+  "uv": 10,
+  "code": 1,
+  "source": "Open-Meteo"
+ },
+ "meetings": [
+  {
+   "id": 30252,
+   "title": "MPT North Eastern",
+   "date": "2026-12-08",
+   "start": "08:30",
+   "category": "MPTMeeting",
+   "venue": "Microsoft Teams",
+   "url": "https://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteemeetings"
+  },
+  {
+   "id": 30291,
+   "title": "MPT South Eastern",
+   "date": "2026-12-10",
+   "start": "08:30",
+   "category": "MPTMeeting",
+   "venue": "Microsoft Teams",
+   "url": "https://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteemeetings"
+  },
+  {
+   "id": 17041,
+   "title": "Council",
+   "date": "2026-12-10",
+   "start": "10:00",
+   "category": "ECSMeeting",
+   "venue": "Venue To Be Confirmed",
+   "url": "https://web1.capetown.gov.za/web1/councilhubonline/councilandCommitteemeetings"
+  }
+ ]
+}

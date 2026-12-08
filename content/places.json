@@ -445,6 +445,11 @@
   "lon": 18.6035,
   "match": "Klipkop, Cape Town Ward 10, Parow, City of Cape Town, Western Cape, South Africa"
  },
+ "Kloof Nek Road": {
+  "lat": -33.93994,
+  "lon": 18.39656,
+  "match": "Kloof Nek Road, Cape Town Ward 77, Cape Town, City of Cape Town, Western Cape, South Africa"
+ },
  "Kloof Road, Camps Bay": {
   "lat": -33.94353,
   "lon": 18.38182,
@@ -799,6 +804,11 @@
   "lat": -34.15578,
   "lon": 18.87313,
   "match": "Sir Lowry's Pass Road, Winslow, Gordon's Bay, Cape Town Ward 100, City of Cape Town, Western Cape, 7151, South Africa"
+ },
+ "Site B, Khayelitsha": {
+  "lat": -34.02305,
+  "lon": 18.66632,
+  "match": "Nonqubela (Site B), Cape Town Ward 89, Khayelitsha, City of Cape Town, Western Cape, 7783, South Africa"
  },
  "Somerset West": {
   "lat": -34.06797,
