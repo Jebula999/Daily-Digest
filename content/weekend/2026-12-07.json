@@ -118,7 +118,10 @@
       "url": "https://www.quicket.co.za/events/409940-outdoor-family-movie-night/",
       "source": "Quicket",
       "description": "",
-      "added": "2026-12-08"
+      "added": "2026-12-08",
+      "sessions": [
+        "2026-12-11T18:30+02:00"
+      ]
     },
     {
       "id": "3a3a2625ee",
@@ -168,7 +171,10 @@
       "url": "https://www.quicket.co.za/events/404588-gingerbread-circus/",
       "source": "Quicket",
       "description": "",
-      "added": "2026-12-08"
+      "added": "2026-12-08",
+      "sessions": [
+        "2026-12-12T10:00+02:00"
+      ]
     },
     {
       "id": "1bbc5744a4",
@@ -248,7 +254,10 @@
       "url": "https://www.quicket.co.za/events/396973-mark-haze-band-presents-masters-of-rock/",
       "source": "Quicket",
       "description": "",
-      "added": "2026-12-08"
+      "added": "2026-12-08",
+      "sessions": [
+        "2026-12-12T18:00+02:00"
+      ]
     },
     {
       "id": "7e2c47a0d8",
@@ -344,7 +353,10 @@
       "url": "https://www.quicket.co.za/events/411703-classical-music-concert-for-kids/",
       "source": "Quicket",
       "description": "",
-      "added": "2026-12-08"
+      "added": "2026-12-08",
+      "sessions": [
+        "2026-12-13T10:00+02:00"
+      ]
     },
     {
       "id": "403bdae610",
@@ -380,6 +392,21 @@
       "sessions": [
         "2026-12-13T11:00+02:00"
       ]
+    },
+    {
+      "id": "6bccbf433a",
+      "title": "The Deadbeats live",
+      "category": "other",
+      "start": "2026-12-13T17:00+02:00",
+      "end": "2026-12-13T19:00+02:00",
+      "all_day": false,
+      "venue": "Brass Bell Kalk Bay",
+      "area": "Cape Town",
+      "price_from": null,
+      "url": "https://www.quicket.co.za/events/404604-the-deadbeats-live-at-the-brass-bell/",
+      "source": "Quicket",
+      "description": "",
+      "added": "2026-12-09"
     }
   ],
   "skipped": [
@@ -422,6 +449,16 @@
       "id": "d57bf068bd",
       "title": "Uncle Willys Christmas Party 2026",
       "reason": "Took place on 3 December, not this weekend"
+    },
+    {
+      "id": "d4cda66851",
+      "title": "A Philharmonia Christmas 2026",
+      "reason": "Thursday 10 December, not on the weekend"
+    },
+    {
+      "id": "dbfc3b3eed",
+      "title": "PARODY NIGHT VOL.05: A Sketch Comedy Club Collab",
+      "reason": "Took place on 5 December, not this weekend"
     }
   ],
   "articles_seen": [
@@ -441,6 +478,7 @@
     "https://www.capetown.travel/12-days-of-summer-giveaways-day-4-southern-sun-the-cullinan-hotel/",
     "https://www.capetown.travel/12-days-of-summer-giveaways-day-4-sunsquare-cape-town-city-bowl/",
     "https://www.capetown.travel/12-days-of-summer-giveaways-day-5-the-diamond-works/",
+    "https://www.capetown.travel/12-days-of-summer-giveaways-day-6-the-royal-countess-zingara/",
     "https://www.capetown.travel/dhl-stadium-this-summer-rugby-ice-cream-and-plenty-of-good-vibes/",
     "https://www.capetown.travel/exploring-cape-town-on-the-city-sightseeing-red-bus-what-to-know/",
     "https://www.capetown.travel/grandwest-is-bringing-the-fun-this-summer/",
@@ -451,12 +489,15 @@
     "https://www.capetownetc.com/events/cape-town-festive-lights-switch-on-record-crowd-2026/",
     "https://www.capetownetc.com/events/cape-towns-newest-summer-night-tradition-switches-on-at-meerendal-this-december/",
     "https://www.capetownetc.com/events/conrad-koch-brings-award-winning-puppet-comedy-show-to-cape-town-this-festive-season/",
+    "https://www.capetownetc.com/events/pieter-dirk-uys-brings-christmas-comedy-to-darling/",
     "https://www.capetownetc.com/events/ready-for-one-last-ride-stanford-100-miler-returns-this-december/",
+    "https://www.capetownetc.com/featured/babylonstoren-opens-festive-gift-pop-up-at-mall-of-africa/",
     "https://www.capetownetc.com/featured/south-africa-ranks-among-worlds-top-destinations-for-a-digital-detox/",
     "https://www.capetownetc.com/food-and-drink/milk-cookies-festival-and-mondvol-invite-fans-to-create-cookie/",
     "https://www.capetownetc.com/lifestyle/lumenocity-brings-a-new-glow-to-cape-towns-norval-foundation-this-november/",
     "https://www.capetownetc.com/lifestyle/rust-en-vrede-portrait-award-2027-offers-r310-000-in-prizes/",
     "https://www.capetownetc.com/sponsored/dont-drop-the-ball-on-december-plans-convert-your-weekend-at-the-dotsure-george-tens-2026-sport-and-lifestyle-festival/",
+    "https://www.capetownetc.com/sponsored/dont-just-ring-in-2027-check-into-it/",
     "https://www.capetownetc.com/sponsored/manor-kitchen-at-lanzerac-classics-reimagined/",
     "https://www.capetownetc.com/sponsored/mineral-world-scratch-patch-cave-golf-a-gem-of-a-family-adventure/",
     "https://www.capetownetc.com/things-to-do-cape-town/cape-town-christmas-carols/",
@@ -475,6 +516,7 @@
     "https://zeitzmocaa.museum/zeitz-mocaa-presents-imprint-publishing-atelier/",
     "https://zeitzmocaa.museum/zeitz-mocaa-presents-turning-towards-the-sun/",
     "https://zeitzmocaa.museum/zeitz-mocaa-presents-were-it-not-for-shadows/",
+    "https://zeitzmocaa.museum/zeitz-mocaa-reinvents-its-annual-gala-with-shake-the-silo-2027/",
     "https://zeitzmocaa.museum/zeitz-mocaa-welcomes-jessica-nowitzki-to-its-board-of-trustees/",
     "https://zeitzmocaa.museum/zeitz-mocaa-welcomes-two-new-art-and-culture-luminaries-to-its-global-council-and-announces-founding-member-michele-sandoz-as-senior-strategic-advisor-global-patronage/"
   ]

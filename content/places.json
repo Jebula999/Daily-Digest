@@ -50,6 +50,7 @@
   "lon": 18.6335,
   "match": "Bellville Velodrome, Sportica Crescent, Cape Town Ward 70, Bellville, City of Cape Town, Western Cape, 7530, South Africa"
  },
+ "Bernardino Heights, Kraaifontein": null,
  "Betty's Bay": {
   "lat": -34.35361,
   "lon": 18.91778,
@@ -138,6 +139,11 @@
   "match": "Brantwood, Cape Town Ward 8, Kuilsrivier, City of Cape Town, Western Cape, 7580, South Africa"
  },
  "Browns Farm, Philippi": null,
+ "Buiten Crescent, Kraaifontein": {
+  "lat": -33.86213,
+  "lon": 18.7228,
+  "match": "Buiten Crescent, Scottsdene, Cape Town Ward 7, Kraaifontein, City of Cape Town, Western Cape, 7500, South Africa"
+ },
  "Buitengracht Street, Cape Town": {
   "lat": -33.91477,
   "lon": 18.42317,
@@ -199,6 +205,11 @@
   "lat": -33.94031,
   "lon": 18.37543,
   "match": "Fourth Beach, Clifton, Cape Town Ward 54, Cape Town, City of Cape Town, Western Cape, South Africa"
+ },
+ "Connaught Road, Parow": {
+  "lat": -33.91426,
+  "lon": 18.58713,
+  "match": "Connaught Road, Cape Town Ward 26, Parow, City of Cape Town, Western Cape, 7535, South Africa"
  },
  "Constantia": {
   "lat": -34.02833,

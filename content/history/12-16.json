@@ -1,0 +1,107 @@
+{
+ "day": "12-16",
+ "south_africa": [
+  {
+   "year": 1995,
+   "title": "Macassar Gas Disaster (AECI stockpile catches fire)",
+   "text": "The Coloured residential area of Macassar, Western Cape, was swiftly evacuated after a 15 000 ton sulphur dioxide stockpile belonging to the local African Explosives and Chemical Industries (AECI)…",
+   "url": "https://sahistory.org.za/dated-event/macassar-gas-disaster-aeci-stockpile-catches-fire",
+   "cape_town": true
+  },
+  {
+   "year": 1838,
+   "title": "The Battle of Blood River",
+   "text": "On 16 December 1838 the Battle of Blood River took place near the Ncome River in KwaZulu Natal. The Battle of Blood River was between the Voortrekkers under the leadership of Andries Pretorius and…",
+   "url": "https://sahistory.org.za/dated-event/battle-blood-river",
+   "cape_town": false
+  },
+  {
+   "year": 1913,
+   "title": "Women’s Memorial is unveiled in Bloemfontein",
+   "text": "The Women's Memorial was unveiled in Bloemfontein, on the same day as the celebration of Dingaan's Day upon which the Voortrekker victory over the Zulu at Bloodriver (Ncombe) was celebrated. The…",
+   "url": "https://sahistory.org.za/dated-event/womens-memorial-unveiled-bloemfontein",
+   "cape_town": false
+  },
+  {
+   "year": 1943,
+   "title": "African’s Claim is presented at the conference",
+   "text": "At the annual conference of the African National Congress (ANC) held in Bloemfontein, the document the African's Claim in South Africa, presented by the Atlantic Charter committee which was appointed…",
+   "url": "https://sahistory.org.za/dated-event/africans-claim-presented-conference",
+   "cape_town": false
+  },
+  {
+   "year": 1961,
+   "title": "uMkhoto weSizwe (MK) launches its first acts of sabotage",
+   "text": "On this date, uMkhonto we Sizwe (MK), the military wing of the African National Congress (ANC) announced its existence by launching its first acts of sabotage. During the evening of 16 December 1961…",
+   "url": "https://sahistory.org.za/dated-event/umkhoto-wesizwe-mk-launches-its-first-acts-sabotage",
+   "cape_town": false
+  },
+  {
+   "year": 1963,
+   "title": "Zanzibar and Kenya are admitted to the United Nations.",
+   "text": "Two African countries, Zanzibar (now part of Tanzania) and Kenya both became members of the United Nations on 16 December 1963. This year marks fifty years since the two African countries have been…",
+   "url": "https://sahistory.org.za/dated-event/zanzibar-and-kenya-are-admitted-united-nations",
+   "cape_town": false
+  },
+  {
+   "year": 1990,
+   "title": "ANC Consultative Conference comes to an end",
+   "text": "The African National Congress (ANC) Consultative Conference, which was held in Johannesburg following the Organisation's unbanning, came to conclusion. It was the first party conference held within…",
+   "url": "https://sahistory.org.za/dated-event/anc-consultative-conference-comes-end",
+   "cape_town": false
+  },
+  {
+   "year": 1995,
+   "title": "Day of Reconciliation celebrated as a public holiday in SA for the first time",
+   "text": "16 December is a day of great significance in South Africa due to two historical events that took place. The first of these was in 1838, when the Battle of Blood River took place between the…",
+   "url": "https://sahistory.org.za/dated-event/day-reconciliation-celebrated-public-holiday-sa-first-time",
+   "cape_town": false
+  },
+  {
+   "year": 1995,
+   "title": "Pirates win the African Champions Cup",
+   "text": "Orlando Pirates won the Second Leg of the 1995 African Champions Cup (ACC) Final against ASEC Mimosas with a score of 1 - 0. With this victory, Pirates became the first football club south of the…",
+   "url": "https://sahistory.org.za/dated-event/pirates-win-african-champions-cup",
+   "cape_town": false
+  },
+  {
+   "year": 1998,
+   "title": "AIDS activist stoned and stabbed to death by her neighbours",
+   "text": "On 16 December 1998, Gugu Dlamini, a young woman from KwaMashu, Durban, KwaZulu-Natal, who was dedicated to raising awareness around HIV/AIDS and fighting against the discrimination of infected…",
+   "url": "https://sahistory.org.za/dated-event/aids-activist-stoned-and-stabbed-death-her-neighbours",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1598,
+   "text": "Led by Admiral Yi Sun-sin, the Korean navy were victorious at Battle of Noryang, ending the Japanese invasions of Korea.",
+   "url": "https://en.wikipedia.org/wiki/Yi_Sun-sin",
+   "sa": false
+  },
+  {
+   "year": 1740,
+   "text": "Prussian forces, led by Frederick the Great, moved into the Habsburg region of Silesia, starting the First Silesian War.",
+   "url": "https://en.wikipedia.org/wiki/Frederick_the_Great",
+   "sa": false
+  },
+  {
+   "year": 1893,
+   "text": "Czech composer Antonín Dvořák's New World Symphony (audio featured) premiered at Carnegie Hall in New York City.",
+   "url": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k",
+   "sa": false
+  },
+  {
+   "year": 1920,
+   "text": "A magnitude-7.9 earthquake struck Haiyuan County, China, killing more than 250,000 people.",
+   "url": "https://en.wikipedia.org/wiki/1920_Haiyuan_earthquake",
+   "sa": false
+  },
+  {
+   "year": 1997,
+   "text": "Amid an outbreak of bovine spongiform encephalopathy, the British government banned the sale of beef on the bone for human consumption.",
+   "url": "https://en.wikipedia.org/wiki/United_Kingdom_BSE_outbreak",
+   "sa": false
+  }
+ ]
+}
