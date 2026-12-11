@@ -1,0 +1,100 @@
+{
+ "day": "12-18",
+ "south_africa": [
+  {
+   "year": 1998,
+   "title": "Allan Boesak’s plea for the acquittal on fraud charges is rejected and the case is postponed to the following year",
+   "text": "Allan Boesak graduated from the Belville Theological Seminary and worked as a pastor in Paarl between 1967 and 1970. After received his PhD from a university in New York, he led a parish in Belville…",
+   "url": "https://sahistory.org.za/dated-event/allan-boesaks-plea-acquittal-fraud-charges-rejected-and-case-postponed-following-year",
+   "cape_town": true
+  },
+  {
+   "year": 2006,
+   "title": "Skipper Bertie Reed passes away",
+   "text": "Stanley John (Bertie) Reed (63), international sailing legend and one of the most popular skippers in single-handed racing around the world, died at his home in Gordon's Bay, Cape Town, after a long…",
+   "url": "https://sahistory.org.za/dated-event/skipper-bertie-reed-passes-away",
+   "cape_town": true
+  },
+  {
+   "year": 1887,
+   "title": "SA painter Frederick Timpson I’Ons (85) dies",
+   "text": "Frederick Timpson l'Ons (85), SA painter of the early life in the Eastern Cape, died in Grahamstown. He was born in Islington, Middlesex, England on 15 November 1802 and, accompanied by his wife,…",
+   "url": "https://sahistory.org.za/dated-event/sa-painter-frederick-timpson-ions-85-dies",
+   "cape_town": false
+  },
+  {
+   "year": 1899,
+   "title": "Field Marshal Lord Roberts is appointed British supreme commander in South Africa",
+   "text": "The appointment of Lord Roberts as Supreme Commander of the British forces in South Africa came after a series of failed campaigns against Boer Commandos in the South African War (Second Anglo-Boer…",
+   "url": "https://sahistory.org.za/dated-event/field-marshal-lord-roberts-appointed-british-supreme-commander-south-africa",
+   "cape_town": false
+  },
+  {
+   "year": 1923,
+   "title": "The first experimental radio broadcast in South Africa takes place",
+   "text": "On 18 December 1923 the first experimental radio broadcast in South Africa took place in Johannesburg. The Broadcast was of a music concert and was made by the Western Electric Company. Radio…",
+   "url": "https://sahistory.org.za/dated-event/first-experimental-radio-broadcast-south-africa-takes-place",
+   "cape_town": false
+  },
+  {
+   "year": 1946,
+   "title": "Steve Biko, a pioneer of the Black Consciousness Movement, is born",
+   "text": "Sixty-five years ago Steve Bantu Biko who would become a pioneer of the Black Consciousness(BC) philosophy was born in King William's Town, Eastern Cape. Biko’s unshaken stance against apartheid…",
+   "url": "https://sahistory.org.za/dated-event/steve-biko-pioneer-black-consciousness-movement-born",
+   "cape_town": false
+  },
+  {
+   "year": 1965,
+   "title": "John “Shoes” Moshoeu was born on this day",
+   "text": "On this day the South African and International soccer player was born in Diepkloof, Soweto. One of the most successful players to have ever played the game and his nickname was derived from his his…",
+   "url": "https://sahistory.org.za/dated-event/john-shoes-moshoeu-was-born-day",
+   "cape_town": false
+  },
+  {
+   "year": 1991,
+   "title": "Buthelezi boycotts first session of CODESA",
+   "text": "Chief Mangosuthu Buthelezi, leader of the Inkatha Freedom Party (IFP), announced his intention not to attend the first session of CODESA. He considered the decision taken by the Steering Committee of…",
+   "url": "https://sahistory.org.za/dated-event/buthelezi-boycotts-first-session-codesa",
+   "cape_town": false
+  },
+  {
+   "year": 1995,
+   "title": "A Zairian aircraft crashes in Angola, killing 141 people.",
+   "text": "On 18 December 1995, a Lockheed L-188C Electra plane owned by Zaire’s (now Democratic Republic of Congo) Trans Service Airlift Company, crashed shortly after takeoff from Jamba Airport in Angola. A…",
+   "url": "https://sahistory.org.za/dated-event/zairian-aircraft-crashes-angola-killing-141-people",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1499,
+   "text": "Muslims in Granada began a rebellion against their Castilian rulers in response to forced conversions to Catholicism.",
+   "url": "https://en.wikipedia.org/wiki/Granada",
+   "sa": false
+  },
+  {
+   "year": 1867,
+   "text": "In Angola, New York, the last coach of a Lake Shore Railway train derailed, plunged 40 feet (12 m) down a gully, and caught fire, resulting in approximately 49 deaths.",
+   "url": "https://en.wikipedia.org/wiki/Angola%2C_New_York",
+   "sa": false
+  },
+  {
+   "year": 1939,
+   "text": "Second World War: The Luftwaffe won a victory over the Royal Air Force in the Battle of the Heligoland Bight, greatly influencing both sides' future aerial warfare strategy.",
+   "url": "https://en.wikipedia.org/wiki/World_War_II",
+   "sa": false
+  },
+  {
+   "year": 1966,
+   "text": "Epimetheus, one of the moons of Saturn, was discovered, but was mistaken for Janus; it took twelve years to determine that they are two distinct objects sharing the same orbit.",
+   "url": "https://en.wikipedia.org/wiki/Epimetheus_(moon)",
+   "sa": false
+  },
+  {
+   "year": 1996,
+   "text": "The school board of Oakland, California, passed a controversial resolution officially declaring African-American Vernacular English to be a separate language or dialect.",
+   "url": "https://en.wikipedia.org/wiki/Oakland_Unified_School_District",
+   "sa": false
+  }
+ ]
+}

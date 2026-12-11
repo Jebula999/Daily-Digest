@@ -396,6 +396,11 @@
   "lon": 18.34751,
   "match": "Hout Bay Yacht Club Marina, Harbour Road, The Spinnaker, Cape Town Ward 74, Hout Bay, City of Cape Town, Western Cape, 7872, South Africa"
  },
+ "Huguenot Tunnel": {
+  "lat": -33.73232,
+  "lon": 19.09264,
+  "match": "Huguenot Tunnel, Drakenstein Ward 25, Paarl, Drakenstein Local Municipality, Cape Winelands District Municipality, Western Cape, South Africa"
+ },
  "Ihobe Street, Khayelitsha": {
   "lat": -34.02711,
   "lon": 18.67703,
@@ -891,6 +896,11 @@
   "lat": -33.92785,
   "lon": 18.41801,
   "match": "Tuynhuys, Bouquet Street, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8001, South Africa"
+ },
+ "University of Cape Town": {
+  "lat": -33.95676,
+  "lon": 18.46758,
+  "match": "University of Cape Town, Rhodes Memorial, Cape Town Ward 57, Cape Town, City of Cape Town, Western Cape, 7430, South Africa"
  },
  "Vredelust, Bellville": {
   "lat": -33.89768,
