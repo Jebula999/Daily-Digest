@@ -411,6 +411,11 @@
   "lon": 18.36192,
   "match": "Imizamo Yethu, Cape Town Ward 74, Hout Bay, City of Cape Town, Western Cape, 7872, South Africa"
  },
+ "Jakkalsvlei Avenue, Bonteheuwel": {
+  "lat": -33.94476,
+  "lon": 18.54294,
+  "match": "Jakkalsvlei Avenue, Bonteheuwel, Cape Town, City of Cape Town, Western Cape, 7475, South Africa"
+ },
  "Joostenbergvlakte": {
   "lat": -33.82861,
   "lon": 18.73272,
@@ -784,6 +789,11 @@
   "lon": 18.39222,
   "match": "Sea Point, Cape Town, City of Cape Town, Western Cape, South Africa"
  },
+ "Seafarer Drive, Strandfontein": {
+  "lat": -34.07415,
+  "lon": 18.58269,
+  "match": "Seafarer Drive, Cape Town Ward 43, Mitchells Plain, City of Cape Town, Western Cape, 7456, South Africa"
+ },
  "Searle Street, District Six": {
   "lat": -33.93,
   "lon": 18.4407,
@@ -855,6 +865,11 @@
   "lat": -34.11873,
   "lon": 18.45955,
   "match": "St James Tidal Pool, Main Road, St. James, City of Cape Town, Western Cape, 7990, South Africa"
+ },
+ "Stanford, Overstrand": {
+  "lat": -34.43936,
+  "lon": 19.45448,
+  "match": "Stanford, Overstrand Local Municipality, Overberg District Municipality, Western Cape, 7210, South Africa"
  },
  "Strand Beach, Strand": {
   "lat": -34.11583,

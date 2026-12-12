@@ -1,0 +1,100 @@
+{
+ "day": "12-19",
+ "south_africa": [
+  {
+   "year": 1792,
+   "title": "Andries Hendrik Potgieter is born",
+   "text": "Andries Hendrik Potgieter, the leader of a Voortrekker group which he led during the battle of Vegkop when attacked by the Matabele (Ndebele), was born in the Graaff-Reinet district in the Cape…",
+   "url": "https://sahistory.org.za/dated-event/andries-hendrik-potgieter-born",
+   "cape_town": true
+  },
+  {
+   "year": 1982,
+   "title": "ANC attacks Koeberg nuclear power station",
+   "text": "In a well-planned attack on the Koeberg Nuclear Power Station in Cape Town, Umkhonto we Sizwe (MK) causes heavy damage with no injuries, reported.MK sabotaged the Koeberg plant, at the time Africa's…",
+   "url": "https://sahistory.org.za/dated-event/anc-attacks-koeberg-nuclear-power-station",
+   "cape_town": true
+  },
+  {
+   "year": 1880,
+   "title": "Marthinus Cornelius van Schoor, inventor of the single-line train control system and cultural leader, is born 19 December 1888 Henry Morton Stanley’s expedition reaches Fort Bodo, Congo",
+   "text": "Henry Morton Stanley, an English explorer who lived in America, was commissioned by The New York Herald with the task of finding explorer David Livingstone. No one had heard from Livingstone since he…",
+   "url": "https://sahistory.org.za/dated-event/marthinus-cornelius-van-schoor-inventor-single-line-train-control-system-and-cultural",
+   "cape_town": false
+  },
+  {
+   "year": 1953,
+   "title": "The 41st annual conference of the ANC in Queenstown gets underway",
+   "text": "The 41 annual conference of the African National Congress (ANC) in Queenstown, Eastern Cape, continues. Amongst the ANC leaders who attended the event was Walter Sisulu. At the conference the ANC…",
+   "url": "https://sahistory.org.za/dated-event/41st-annual-conference-anc-queenstown-gets-underway",
+   "cape_town": false
+  },
+  {
+   "year": 1969,
+   "title": "Ugandan premier Apollo Milton Obote is shot",
+   "text": "Milton Obote became Ugandan President twice. He led Uganda to Independence from Britain in 1962, becoming Prime Minister. Traditionally, the Bugandan King or Kabaka became President, although the…",
+   "url": "https://sahistory.org.za/dated-event/ugandan-premier-apollo-milton-obote-shot",
+   "cape_town": false
+  },
+  {
+   "year": 1969,
+   "title": "Ugandan premier Apollo Milton Obote is shot in the head by a gunman.",
+   "text": "Apollo Milton Obote was a Ugandan socialist political leader who led the country to independence in 1962. He became prime minister of Uganda and later president. In 1969, an attempt on his life was…",
+   "url": "https://sahistory.org.za/dated-event/ugandan-premier-apollo-milton-obote-shot-head-gunman",
+   "cape_town": false
+  },
+  {
+   "year": 1989,
+   "title": "Two rival movements merge in Zimbabwe",
+   "text": "Two rival political organisations in Zimbabwe, the Ndebele-dominated Zimbabwe African People's Union (ZAPU), led by Joshua Nkomo, and the Shona-dominated Zimbabwe African National Union (ZANU), led…",
+   "url": "https://sahistory.org.za/dated-event/two-rival-movements-merge-zimbabwe",
+   "cape_town": false
+  },
+  {
+   "year": 1992,
+   "title": "SADF officers dismissed",
+   "text": "State President F.W. de Klerk announced that 23 members of the South African Defence Force (SADF), including two generals and four brigadiers, were being forcibly retired or suspended. This followed…",
+   "url": "https://sahistory.org.za/dated-event/sadf-officers-dismissed",
+   "cape_town": false
+  },
+  {
+   "year": 1997,
+   "title": "Sugarboy Malinga wins the WBC title",
+   "text": "Sugarboy Malinga wins the WBC title. Tulane Sugarboy Malinga, South African super middleweight, won the World Boxing Council (WBC) title for the second time in his career. Malinga became the first…",
+   "url": "https://sahistory.org.za/dated-event/sugarboy-malinga-wins-wbc-title",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1154,
+   "text": "Henry II was crowned king of England in Westminster Abbey, London.",
+   "url": "https://en.wikipedia.org/wiki/Henry_II_of_England",
+   "sa": false
+  },
+  {
+   "year": 1828,
+   "text": "Nullification crisis: American vice president John C. Calhoun's South Carolina Exposition and Protest, written to protest the Tariff of Abominations, was presented to the South Carolina House of Representatives.",
+   "url": "https://en.wikipedia.org/wiki/Nullification_crisis",
+   "sa": false
+  },
+  {
+   "year": 1956,
+   "text": "British physician and suspected serial killer John Bodkin Adams was arrested in connection with the death of Edith Alice Morrell.",
+   "url": "https://en.wikipedia.org/wiki/John_Bodkin_Adams",
+   "sa": false
+  },
+  {
+   "year": 1983,
+   "text": "The Jules Rimet Trophy (replica pictured), awarded to the winner of the FIFA World Cup, was stolen from the offices of the Brazilian Football Confederation.",
+   "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup_Trophy",
+   "sa": false
+  },
+  {
+   "year": 1985,
+   "text": "Aeroflot Flight 101/435 was hijacked by its co-pilot; it landed in a cow pasture in China, where he was apprehended.",
+   "url": "https://en.wikipedia.org/wiki/Aeroflot_Flight_101%2F435",
+   "sa": false
+  }
+ ]
+}
