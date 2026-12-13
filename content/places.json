@@ -66,6 +66,11 @@
   "lon": 18.44667,
   "match": "Bishopscourt, Cape Town, City of Cape Town, Western Cape, South Africa"
  },
+ "Blikkiesdorp, Delft": {
+  "lat": -33.98044,
+  "lon": 18.63083,
+  "match": "Blikkiesdorp, Delft South, Cape Town Ward 106, City of Cape Town, Western Cape, 7100, South Africa"
+ },
  "Blode Street, Lavender Hill": {
   "lat": -34.07144,
   "lon": 18.48632,
@@ -506,6 +511,11 @@
   "lon": 18.48333,
   "match": "Lavender Hill, City of Cape Town, Western Cape, South Africa"
  },
+ "Leeuwen Street, Cape Town City Centre": {
+  "lat": -33.92393,
+  "lon": 18.41614,
+  "match": "Leeuwen Street, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8001, South Africa"
+ },
  "Leiden, Delft": {
   "lat": -33.96785,
   "lon": 18.64143,
@@ -911,6 +921,11 @@
   "lat": -33.92785,
   "lon": 18.41801,
   "match": "Tuynhuys, Bouquet Street, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8001, South Africa"
+ },
+ "Tygerberg Hospital": {
+  "lat": -33.91366,
+  "lon": 18.6143,
+  "match": "Tygerberg Hospital, 2, Francie van Zijl Drive, Cape Town Ward 10, Bellville, City of Cape Town, Western Cape, 7505, South Africa"
  },
  "University of Cape Town": {
   "lat": -33.95676,

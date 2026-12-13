@@ -1,0 +1,79 @@
+{
+ "day": "12-20",
+ "south_africa": [
+  {
+   "year": 1900,
+   "title": "Anglo-Boer War 2 - Kitchener proposes establishment of concentration camps",
+   "text": "The arrival of Lord Kitchener and Lord Roberts, with the latter taking up the role of Supreme Commander of British forces in 1900 helped turn the tide in the Anglo-Boer War. In the early stages of…",
+   "url": "https://sahistory.org.za/dated-event/anglo-boer-war-2-kitchener-proposes-establishment-concentration-camps",
+   "cape_town": false
+  },
+  {
+   "year": 1914,
+   "title": "Rebel commando leader Fourie is executed",
+   "text": "Josef Johannes (Jopie) Fourie, farmer, soldier and rebel commando leader during the 1914 Rebellion, was executed by a firing squad after being found guilty of high treason. The finding was based on…",
+   "url": "https://sahistory.org.za/dated-event/rebel-commando-leader-fourie-executed",
+   "cape_town": false
+  },
+  {
+   "year": 1965,
+   "title": "Arthur Elias Letele, medical doctor and prominent ANC leader who went into exile in Basutoland, dies",
+   "text": "Arthur Elias Letele was born in Lesotho in 1916, but grew up in Ladybrand in the Free State. After completing secondary school in the Eastern Cape, he studied medicine and started a practice in…",
+   "url": "https://sahistory.org.za/dated-event/arthur-elias-letele-medical-doctor-and-prominent-anc-leader-who-went-exile-basutoland",
+   "cape_town": false
+  },
+  {
+   "year": 1988,
+   "title": "Amichand Rajbansi is fired from Parliament",
+   "text": "South African President P.W. Botha fires the government's only Indian Cabinet Minister, Amichand Rajbansi, with effect from 1 January 1989. He also removes him from the leadership of the Indian House…",
+   "url": "https://sahistory.org.za/dated-event/amichand-rajbansi-fired-parliament",
+   "cape_town": false
+  },
+  {
+   "year": 1988,
+   "title": "P.W. Botha petitioned to open all sports venues",
+   "text": "The Sowetan reported that a petition calling for all sports venues to be opened to all races was handed to the state president, P.W. Botha. The petition, signed by 30 000 White South Africans, was…",
+   "url": "https://sahistory.org.za/dated-event/pw-botha-petitioned-open-all-sports-venues",
+   "cape_town": false
+  },
+  {
+   "year": 1991,
+   "title": "Egyptian and US Archaeologists discover a 5000 years old fleet of ships near the Nile",
+   "text": "On 20 December 1991 (21 December according to other sources) Egyptian and American Archaeologists discovered a 5000 years old fleet of ships near the Nile in Abydos. The boats were believed to be the…",
+   "url": "https://sahistory.org.za/dated-event/egyptian-and-us-archaeologists-discover-5000-years-old-fleet-ships-near-nile",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1248,
+   "text": "Attempting to form an alliance with the Mongol Empire, Louis IX of France met with two of their envoys while en route to the Seventh Crusade.",
+   "url": "https://en.wikipedia.org/wiki/Franco-Mongol_alliance",
+   "sa": false
+  },
+  {
+   "year": 1852,
+   "text": "Led by George Cathcart, British troops defeated Basuto and Taung forces at the Battle of Berea in present-day Lesotho, leading to an offer of peace from King Moshoeshoe I.",
+   "url": "https://en.wikipedia.org/wiki/George_Cathcart",
+   "sa": false
+  },
+  {
+   "year": 1980,
+   "text": "NBC aired the American football match between the New York Jets and the Miami Dolphins without announcers.",
+   "url": "https://en.wikipedia.org/wiki/NBC",
+   "sa": false
+  },
+  {
+   "year": 1987,
+   "text": "The deadliest peacetime maritime disaster in history occurred when the MV Doña Paz sank after colliding with an oil tanker in the Tablas Strait in the Philippines, resulting in an estimated 4,385 deaths.",
+   "url": "https://en.wikipedia.org/wiki/List_of_maritime_disasters",
+   "sa": false
+  },
+  {
+   "year": 1999,
+   "text": "Portugal transferred the sovereignty over Macau, which it had administered since the mid–16th century, to China.",
+   "url": "https://en.wikipedia.org/wiki/Handover_of_Macau",
+   "sa": false
+  }
+ ]
+}

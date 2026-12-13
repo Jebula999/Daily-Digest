@@ -189,6 +189,21 @@
    ]
   },
   {
+   "id": "d9a047a7b7",
+   "title": "Nina Hastie: Tangents",
+   "category": "other",
+   "start": "2026-12-11T20:00+02:00",
+   "end": "2026-12-13T21:15+02:00",
+   "all_day": false,
+   "venue": "The Capital 15 On Orange Hotel & Spa Cape Town CBD",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/391481-nina-hastie-tangents-live-in-cape-town-at-the-capital-15-on-orange-cape-town-11/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-13"
+  },
+  {
    "id": "37c1fdde50",
    "title": "The Saints: Techno Rebels",
    "category": "stage",
@@ -571,6 +586,21 @@
    "added": "2026-12-10"
   },
   {
+   "id": "a4b0cd04bd",
+   "title": "Alex Biaya live, feat. Sound Legacy Band & Ava Like Lava",
+   "category": "music",
+   "start": "2026-12-13T16:00+02:00",
+   "end": "2026-12-13T20:30+02:00",
+   "all_day": false,
+   "venue": "Just Shift Cafe",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/407647-alex-biaya-live-feat-sound-legacy-band-ava-like-lava/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-13"
+  },
+  {
    "id": "2ed876640f",
    "title": "Derek Gripper live at The Chapel",
    "category": "music",
@@ -701,6 +731,11 @@
    "id": "8819f84315",
    "title": "Cocktails & Sundowners (Enyi Silver Official Launch)",
    "reason": "Brand launch party: a product promotion"
+  },
+  {
+   "id": "73f79ad999",
+   "title": "Brownie Frost Kitchen",
+   "reason": "Shopping-mall food stall promotion, not a public event"
   }
  ],
  "articles_seen": [
@@ -742,6 +777,7 @@
   "https://www.capetownetc.com/events/pieter-dirk-uys-brings-christmas-comedy-to-darling/",
   "https://www.capetownetc.com/events/ready-for-one-last-ride-stanford-100-miler-returns-this-december/",
   "https://www.capetownetc.com/featured/babylonstoren-opens-festive-gift-pop-up-at-mall-of-africa/",
+  "https://www.capetownetc.com/featured/cape-town-restaurants-face-investigation-over-10-service-fees/",
   "https://www.capetownetc.com/featured/south-africa-ranks-among-worlds-top-destinations-for-a-digital-detox/",
   "https://www.capetownetc.com/food-and-drink/milk-cookies-festival-and-mondvol-invite-fans-to-create-cookie/",
   "https://www.capetownetc.com/lifestyle/a-stellenbosch-date-with-bonsai-and-something-sweet/",
@@ -759,10 +795,12 @@
   "https://www.capetownetc.com/things-to-do-cape-town/cape-town-beachgoers-urged-to-check-alerts-before-summer-visits/",
   "https://www.capetownetc.com/things-to-do-cape-town/cape-town-christmas-carols/",
   "https://www.capetownetc.com/things-to-do-cape-town/family-kids/cape-town-brings-a-taste-of-winter-to-the-summer-holidays-with-festive-ice-slides/",
+  "https://www.capetownetc.com/things-to-do-cape-town/outdoors/waddle-into-festive-fun-at-the-two-oceans-aquarium/",
   "https://www.capetownetc.com/things-to-do-cape-town/restaurants/cape-town-in-december-a-summer-weekend-built-around-the-2026-hsbc-svns/",
   "https://www.capetownetc.com/things-to-do-cape-town/shopping/lego-brings-south-african-heritage-to-life-at-the-va-waterfront/",
   "https://www.capetownetc.com/things-to-do-cape-town/the-cape-1000-returns-in-march-2027-with-a-spectacular-five-day-western-cape-journey/",
   "https://www.capetownetc.com/things-to-do-cape-town/travel/15-of-the-best-places-to-see-wildflowers-in-the-western-cape/",
+  "https://www.capetownetc.com/things-to-do-cape-town/travel/be-cautious-cape-town-warns-holidaymakers-against-e-hailing-scams/",
   "https://www.capetownetc.com/things-to-do-cape-town/travel/msc-world-asia-msc-cruises-unveils-new-flagship-ahead-of-mediterranean-debut/",
   "https://www.capetownetc.com/things-to-do-cape-town/travel/nearly-4-million-passengers-expected-at-south-african-airports-this-festive-season/",
   "https://www.capetownetc.com/things-to-do-cape-town/wine/avontuur-estate-celebrates-wine-awards-with-summer-offering/",
