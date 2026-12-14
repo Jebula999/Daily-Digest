@@ -1,0 +1,100 @@
+{
+ "day": "12-21",
+ "south_africa": [
+  {
+   "year": 1938,
+   "title": "A fishing trawler off the South African Coast catches a coelacanth",
+   "text": "In 1938, thirty two-year-old Marjorie Courtenay-Latimer was the curator of a small museum in the port town of East London, northeast of Cape Town, South Africa. She had an understanding with Captain…",
+   "url": "https://sahistory.org.za/dated-event/fishing-trawler-south-african-coast-catches-coelacanth",
+   "cape_town": true
+  },
+  {
+   "year": 1967,
+   "title": "Louis Washkansky dies",
+   "text": "Fifty four year old dentist Louis Washkansky, recipient of the first successful human heart transplant in the world, died in Cape Town, eighteen days after receiving the heart of Denise Darvall who…",
+   "url": "https://sahistory.org.za/dated-event/louis-washkansky-dies",
+   "cape_town": true
+  },
+  {
+   "year": 1795,
+   "title": "Kuruman missionary Robert Moffat is born",
+   "text": "Robert Moffat, missionary of the London Missionary Society at Kuruman and father-in-law of Dr David Livingstone, was born in Ormiston, Scotland, to a working class family. He was trained as a…",
+   "url": "https://sahistory.org.za/dated-event/kuruman-missionary-robert-moffat-born",
+   "cape_town": false
+  },
+  {
+   "year": 1870,
+   "title": "Sir Patrick Duncan, Governor-General of the Union of South Africa, is born",
+   "text": "Sir Patrick Duncan was born on 21 December 1870 in Fortrie, Banffshire, Scotland as the second son of a crofter. He received a Master of Arts in Classics from Balliol College in Oxford in 1981. After…",
+   "url": "https://sahistory.org.za/dated-event/sir-patrick-duncan-governor-general-union-south-africa-born",
+   "cape_town": false
+  },
+  {
+   "year": 1915,
+   "title": "Miners strike at the Van Rhyn Deep mines",
+   "text": "2,800 South African miners embark on a strike at the Van Rhyn Deep mines in a bid to redress some of their grievances. Located at Vanrhynsdorp, the mines were discovered during the South African…",
+   "url": "https://sahistory.org.za/dated-event/miners-strike-van-rhyn-deep-mines",
+   "cape_town": false
+  },
+  {
+   "year": 1964,
+   "title": "SA signs treaty with Great Britain on the supply of military equipment to South Africa",
+   "text": "Most historians consider the first half of the 1960s as a period in which the Nationalist Party (NP) Government consolidated white rule in the face of growing international pressure and condemnation…",
+   "url": "https://sahistory.org.za/dated-event/sa-signs-treaty-great-britain-supply-military-equipment-south-africa",
+   "cape_town": false
+  },
+  {
+   "year": 1975,
+   "title": "Madagascar adopts its second constitution",
+   "text": "Madagascar came under the colonial French Protectorate in 1890. By the late 1940's, the Malagasy had started to demand independence. A national uprising took place in 1947, but was crushed by the…",
+   "url": "https://sahistory.org.za/dated-event/madagascar-adopts-its-second-constitution",
+   "cape_town": false
+  },
+  {
+   "year": 1976,
+   "title": "Trial of nine BPC and SASO leaders ends",
+   "text": "The lengthy trial of nine student leaders from the Black People's Convention (BPC) and the South African Students' Organisation (SASO) ended on this date. They were found guilty under the Terrorism…",
+   "url": "https://sahistory.org.za/dated-event/trial-nine-bpc-and-saso-leaders-ends",
+   "cape_town": false
+  },
+  {
+   "year": 1982,
+   "title": "An inquest into the death in detention of the white trade union leader, Dr. Neil Aggett opens",
+   "text": "At the conclusion of a forty-four day inquest into the death in detention of white trade union leader, Dr. Neil Aggett, the Johannesburg magistrate, Pieter Kotze, found that no one was to blame for…",
+   "url": "https://sahistory.org.za/dated-event/inquest-death-detention-white-trade-union-leader-dr-neil-aggett-opens",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1124,
+   "text": "Lamberto Scannabecchi was elected pope, taking the name Honorius II.",
+   "url": "https://en.wikipedia.org/wiki/1124_papal_election",
+   "sa": false
+  },
+  {
+   "year": 1872,
+   "text": "HMS Challenger departed Portsmouth on a scientific expedition that laid the foundations of oceanography.",
+   "url": "https://en.wikipedia.org/wiki/HMS_Challenger_(1858)",
+   "sa": false
+  },
+  {
+   "year": 1923,
+   "text": "Nepal and the United Kingdom signed the first treaty that defined the international status of Nepal as an independent and a sovereign nation.",
+   "url": "https://en.wikipedia.org/wiki/Nepal%E2%80%93Britain_Treaty_of_1923",
+   "sa": false
+  },
+  {
+   "year": 1965,
+   "text": "The United Nations adopted the International Convention on the Elimination of All Forms of Racial Discrimination.",
+   "url": "https://en.wikipedia.org/wiki/United_Nations",
+   "sa": false
+  },
+  {
+   "year": 1994,
+   "text": "Mexico's Popocatépetl volcano, dormant for 47 years, began erupting, and is now one of the nation's most active volcanoes.",
+   "url": "https://en.wikipedia.org/wiki/Popocat%C3%A9petl",
+   "sa": false
+  }
+ ]
+}
