@@ -18,7 +18,10 @@
    "description": "",
    "added": "2026-12-14",
    "highlight": true,
-   "blurb": "A stage version of Dickens's Christmas ghost story at the Masque Theatre in Muizenberg, in its final weekend."
+   "blurb": "A stage version of Dickens's Christmas ghost story at the Masque Theatre in Muizenberg, in its final weekend.",
+   "sessions": [
+    "2026-12-11T19:30+02:00"
+   ]
   },
   {
    "id": "5556cc3db9",
@@ -33,7 +36,10 @@
    "url": "https://www.quicket.co.za/events/404588-gingerbread-circus/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "sessions": [
+    "2026-12-12T10:00+02:00"
+   ]
   },
   {
    "id": "87587858d6",
@@ -80,7 +86,25 @@
    "url": "https://www.quicket.co.za/events/402575-festive-friday-night-market-at-boschendal/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "sessions": [
+    "2026-12-18T17:00+02:00"
+   ]
+  },
+  {
+   "id": "d49522d9e7",
+   "title": "Through my Lens",
+   "category": "other",
+   "start": "2026-12-18T18:00+02:00",
+   "end": "2026-12-18T20:30+02:00",
+   "all_day": false,
+   "venue": "15 Buitenkant St",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/408863-through-my-lens/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-15"
   },
   {
    "id": "568a135498",
@@ -98,6 +122,21 @@
    "added": "2026-12-14"
   },
   {
+   "id": "95aae45e0b",
+   "title": "Fantasia: Love+Light Warm Up Party",
+   "category": "stage",
+   "start": "2026-12-18T20:00+02:00",
+   "end": "2026-12-19T04:00+02:00",
+   "all_day": false,
+   "venue": "Biblio",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/412570-fantasia-3-dance-floors-lovelight-warm-up-party-biblio-18-december-book-now/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-15"
+  },
+  {
    "id": "73d23ef758",
    "title": "The Soulful Reunion Festive Festival",
    "category": "festivals",
@@ -110,7 +149,27 @@
    "url": "https://www.quicket.co.za/events/369384-the-soulful-reunion-festive-festival/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "sessions": [
+    "2026-12-19T10:00+02:00"
+   ]
+  },
+  {
+   "id": "m-shark-talk-simonstown",
+   "title": "Great White Sharks of South Africa: talk by Alessandro De Maddalena",
+   "category": "film-talks",
+   "start": "2026-12-19T10:30+02:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Shark Museum",
+   "area": "Simon's Town",
+   "price_from": 80,
+   "url": "https://www.capetownetc.com/things-to-do-cape-town/great-white-shark-talk-coming-to-simons-town-this-december/",
+   "source": "Cape Town ETC",
+   "description": "",
+   "added": "2026-12-15",
+   "highlight": true,
+   "blurb": "A shark biology lecturer talks about great white research, sightings and conservation, on one of the few days the small Shark Museum opens; register in advance."
   },
   {
    "id": "3b37fc8053",
@@ -140,7 +199,10 @@
    "url": "https://www.quicket.co.za/events/403881-heart-fest/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "sessions": [
+    "2026-12-19T12:00+02:00"
+   ]
   },
   {
    "id": "m-scuba-claus",
@@ -170,7 +232,10 @@
    "url": "https://www.quicket.co.za/events/387597-unity-on-the-square/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "sessions": [
+    "2026-12-19T14:00+02:00"
+   ]
   },
   {
    "id": "0adc55cf97",
@@ -185,7 +250,10 @@
    "url": "https://www.capetown.travel/event/first-kids-christmas-market/",
    "source": "Cape Town Tourism",
    "description": "🎄IT\\'S HAPPENING! First Kids CHRISTMAS MARKET!🎄 Kingdom First family, are you READY?! 🥳 Our First Kids are hosting their very own CHRISTMAS MARKET and you ...",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "sessions": [
+    "2026-12-19T15:00+02:00"
+   ]
   },
   {
    "id": "1cb9717af0",
@@ -235,6 +303,51 @@
    "added": "2026-12-14"
   },
   {
+   "id": "c1878c3589",
+   "title": "THE PLAIN TRUTH - Let's Run It Back",
+   "category": "outdoors",
+   "start": "2026-12-19T16:30+02:00",
+   "end": "2026-12-19T19:00+02:00",
+   "all_day": false,
+   "venue": "Academia Theater, Islamia College",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/395443-the-plain-truth-lets-run-it-back/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "e376464711",
+   "title": "Crimson House live",
+   "category": "other",
+   "start": "2026-12-19T17:00+02:00",
+   "end": "2026-12-19T19:00+02:00",
+   "all_day": false,
+   "venue": "Brass Bell Kalk Bay",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/404607-crimson-house-live-at-the-brass-bell/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "cdc4670bfc",
+   "title": "The After Party in Cape Town with DJ Jazzy D",
+   "category": "music",
+   "start": "2026-12-19T20:00+02:00",
+   "end": "2026-12-20T01:00+02:00",
+   "all_day": false,
+   "venue": "Majestic at GrandWest Casino and Entertainment World",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/402683-the-after-party-in-cape-town-with-dj-jazzy-d/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-15"
+  },
+  {
    "id": "acfa347931",
    "title": "Festa Kuiers met Brendan Peyper en Bobby van Jaarsveld",
    "category": "other",
@@ -247,7 +360,10 @@
    "url": "https://www.quicket.co.za/events/406552-festa-kuiers-met-brendan-peyper-en-bobby-van-jaarsveld/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "sessions": [
+    "2026-12-20T11:00+02:00"
+   ]
   },
   {
    "id": "26f6f00778",
@@ -262,7 +378,10 @@
    "url": "https://www.capetown.travel/event/the-queer-hub-sunday-sessions/",
    "source": "Cape Town Tourism",
    "description": "Get ready for an exclusive Sunday experience filled with the timeless sounds of Jazz, Soul, R&B and House! Join us at ONOMO Cape Town Inn ...",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "sessions": [
+    "2026-12-20T14:00+02:00"
+   ]
   },
   {
    "id": "4b510626be",
@@ -277,7 +396,10 @@
    "url": "https://www.quicket.co.za/events/407993-silvertown-christmas-concert/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "sessions": [
+    "2026-12-20T17:00+02:00"
+   ]
   }
  ],
  "skipped": [
@@ -315,6 +437,7 @@
   "https://www.artscape.co.za/youth-classical-concert/",
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-10-radisson-collection-hotel-waterfront-cape-town/",
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-11-va-waterfront/",
+  "https://www.capetown.travel/12-days-of-summer-giveaways-day-12-the-ultimate-cape-town-experience-for-2/",
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-6-the-royal-countess-zingara/",
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-7-cavalli-estate-picnic-and-wine-experience/",
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-7-gourmet-oyster-wine-pairing-and-sunset-sessions-for-4/",
@@ -323,6 +446,7 @@
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-8-onomo-waterfront/",
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-9-zeitz-mocaa-and-time-out-market-cape-town/",
   "https://www.capetown.travel/beach-bound-heres-how-to-stay-safe-in-cape-town-this-summer/",
+  "https://www.capetownetc.com/entertainment/lira-matthew-mole-simphiwe-dana-lead-kirstenbosch-summer-sunset-concerts-festive-line-up/",
   "https://www.capetownetc.com/events/cape-town-events-this-weekend-december-2026/",
   "https://www.capetownetc.com/events/cape-town-festive-lights-switch-on-record-crowd-2026/",
   "https://www.capetownetc.com/events/conrad-koch-brings-award-winning-puppet-comedy-show-to-cape-town-this-festive-season/",
@@ -330,15 +454,18 @@
   "https://www.capetownetc.com/events/ready-for-one-last-ride-stanford-100-miler-returns-this-december/",
   "https://www.capetownetc.com/featured/cape-town-restaurants-face-investigation-over-10-service-fees/",
   "https://www.capetownetc.com/food-and-drink/milk-cookies-festival-and-mondvol-invite-fans-to-create-cookie/",
+  "https://www.capetownetc.com/lifestyle/5-south-african-destinations-to-consider-for-a-solo-trip/",
   "https://www.capetownetc.com/lifestyle/a-stellenbosch-date-with-bonsai-and-something-sweet/",
   "https://www.capetownetc.com/lifestyle/matcha-gatsby-keith-lee-mother-city-munch/",
   "https://www.capetownetc.com/lifestyle/rust-en-vrede-portrait-award-2027-offers-r310-000-in-prizes/",
+  "https://www.capetownetc.com/news/capenature-issues-summer-safety-warning-for-western-cape-visitors/",
   "https://www.capetownetc.com/sponsored/discover-the-living-wonder-of-cape-towns-kelp-forest/",
   "https://www.capetownetc.com/sponsored/dont-just-ring-in-2027-check-into-it/",
   "https://www.capetownetc.com/sponsored/festive-dining-by-the-ocean-at-radisson-collection-hotel-waterfront-cape-town/",
   "https://www.capetownetc.com/sponsored/hollywoodbets-cape-guineas-festive-fair-get-festive-at-the-races/",
   "https://www.capetownetc.com/sponsored/tobagos-restaurant-where-the-atlantic-shapes-every-experience/",
   "https://www.capetownetc.com/things-to-do-cape-town/cape-town-beachgoers-urged-to-check-alerts-before-summer-visits/",
+  "https://www.capetownetc.com/things-to-do-cape-town/great-white-shark-talk-coming-to-simons-town-this-december/",
   "https://www.capetownetc.com/things-to-do-cape-town/outdoors/on-foot-in-makuleke-a-different-kind-of-safari/",
   "https://www.capetownetc.com/things-to-do-cape-town/outdoors/waddle-into-festive-fun-at-the-two-oceans-aquarium/",
   "https://www.capetownetc.com/things-to-do-cape-town/the-cape-1000-returns-in-march-2027-with-a-spectacular-five-day-western-cape-journey/",

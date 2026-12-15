@@ -361,6 +361,11 @@
   "lon": 18.50325,
   "match": "Grassy Park, Cape Town, City of Cape Town, Western Cape, South Africa"
  },
+ "Greenmarket Square": {
+  "lat": -33.92271,
+  "lon": 18.42008,
+  "match": "Greenmarket Square, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8001, South Africa"
+ },
  "Gugulethu": {
   "lat": -33.97304,
   "lon": 18.57424,
@@ -586,6 +591,11 @@
   "lat": -33.72222,
   "lon": 18.44583,
   "match": "Melkbosstrand, City of Cape Town, Western Cape, South Africa"
+ },
+ "Mfuleni": {
+  "lat": -33.99228,
+  "lon": 18.67699,
+  "match": "Mfuleni, Cape Town Ward 108, Blue Downs, City of Cape Town, Western Cape, 7100, South Africa"
  },
  "Mfuli Road, Delft": null,
  "Middestad Mall, Bellville": {
