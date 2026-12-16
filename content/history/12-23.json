@@ -1,0 +1,107 @@
+{
+ "day": "12-23",
+ "south_africa": [
+  {
+   "year": 1897,
+   "title": "SA artist Helen Martins is born",
+   "text": "Helen Elizabeth Martins, artist known for her queer sculptures at the Owl House in the Karoo village of Nieu Bethesda, was born in Nieu Bethesda in the Eastern Cape. She was born in the same house in…",
+   "url": "https://sahistory.org.za/dated-event/sa-artist-helen-martins-born",
+   "cape_town": false
+  },
+  {
+   "year": 1924,
+   "title": "Raymond Dart completes work on Taung skull",
+   "text": "The skull, commonly called the Taung child, was found embedded in rock at a mine near Taung, a village 400 miles southwest of Johannesburg. When Raymond Dart, an anatomy professor at the University…",
+   "url": "https://sahistory.org.za/dated-event/raymond-dart-completes-work-taung-skull",
+   "cape_town": false
+  },
+  {
+   "year": 1932,
+   "title": "SA experiences a monetary crisis due to the heavy drain of gold from the country during the Great Depression",
+   "text": "The Great Depression had a profound effect on economies around the world and South Africa was no exception. South Africa's greatest exports at the time were in the agricultural and mineral sectors,…",
+   "url": "https://sahistory.org.za/dated-event/sa-experiences-monetary-crisis-due-heavy-drain-gold-country-during-great-depression",
+   "cape_town": false
+  },
+  {
+   "year": 1949,
+   "title": "At Botha, SA artist, is born.",
+   "text": "At Botha is one of South Africa’s most renowned artists. He was born in Kroonstad on 23 December 1949. Botha studied drama at the Potchefstroomse Universiteit vir Christelike Hoër Onderwys and has…",
+   "url": "https://sahistory.org.za/dated-event/botha-sa-artist-born",
+   "cape_town": false
+  },
+  {
+   "year": 1951,
+   "title": "Music teacher Dorothy Boxall dies",
+   "text": "Dorothy Ruth Boxall, music teacher and lecturer, writer and organiser of orchestral activities for the youth, died in Johannesburg. Following Boxall's death, the Children's Music Festival Society,…",
+   "url": "https://sahistory.org.za/dated-event/music-teacher-dorothy-boxall-dies",
+   "cape_town": false
+  },
+  {
+   "year": 1960,
+   "title": "Zindzi Mandela is born",
+   "text": "Zindziswa (Zindzi) Nobutho Mandela, second daughter of African National Congress (ANC) leader Nelson Mandela and his second wife Winnie Madikizela-Mandela was born in a year of turmoil, during which…",
+   "url": "https://sahistory.org.za/dated-event/zindzi-mandela-born",
+   "cape_town": false
+  },
+  {
+   "year": 1961,
+   "title": "Moïse Kapenda Tshombe leads the Congelese Province of Katanga into secession",
+   "text": "Following the independence of Congo in June 1960 from Belgium, MoÁ¯se Kapenda Tshombe led the Congo province of Katanga into secession on 23 December 1961. Tshombe was born in 1919 in the southern…",
+   "url": "https://sahistory.org.za/dated-event/moise-kapenda-tshombe-leads-congelese-province-katanga-secession",
+   "cape_town": false
+  },
+  {
+   "year": 1962,
+   "title": "Kwame Nkrumah orders release of political prisoners",
+   "text": "President Kwame Nkrumah of Ghana (formerly Gold Coast), a leading exponent of Pan-Africanism, ordered the release of the last of his political prisoners, detained under the Preventive Detention Act…",
+   "url": "https://sahistory.org.za/dated-event/kwame-nkrumah-orders-release-political-prisoners",
+   "cape_town": false
+  },
+  {
+   "year": 1980,
+   "title": "Four black newspapers are banned by the SA government",
+   "text": "Four black newspapers, Post Transvaal, Saturday Post, Sunday Post and the Sowetan, were banned, technically on the same day that the eight week strike of black journalists ends. Six days later, in…",
+   "url": "https://sahistory.org.za/dated-event/four-black-newspapers-are-banned-sa-government",
+   "cape_town": false
+  },
+  {
+   "year": 1985,
+   "title": "Amanzimtoti blast kills five",
+   "text": "Five civilians were killed and forty injured in a bomb explosion in the Sanlam shopping centre in Amanzimtoti, Natal South Coast. Umkhonto we Siswe (MK) cadre Andrew Sibusiso Zondo, who detonated the…",
+   "url": "https://sahistory.org.za/dated-event/amanzimtoti-blast-kills-five",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 583,
+   "text": "Yohl Ikʼnal (signature pictured) acceded to the throne of the Maya city-state of Palenque.",
+   "url": "https://en.wikipedia.org/wiki/Yohl_Ik%CA%BCnal",
+   "sa": false
+  },
+  {
+   "year": 1815,
+   "text": "Jane Austen's novel Emma was first published, the last novel released during her lifetime.",
+   "url": "https://en.wikipedia.org/wiki/Jane_Austen",
+   "sa": false
+  },
+  {
+   "year": 1916,
+   "text": "First World War: Allied forces gained a strategic victory at the Battle of Magdhaba on the Sinai Peninsula.",
+   "url": "https://en.wikipedia.org/wiki/World_War_I",
+   "sa": false
+  },
+  {
+   "year": 1957,
+   "text": "Leading the Australia national cricket team, Ian Craig became the youngest-ever Test cricket captain at the time.",
+   "url": "https://en.wikipedia.org/wiki/Australia_national_cricket_team",
+   "sa": false
+  },
+  {
+   "year": 1990,
+   "text": "About 88 percent of eligible voters in Slovenia voted to secede from the Socialist Federal Republic of Yugoslavia.",
+   "url": "https://en.wikipedia.org/wiki/1990_Slovenian_independence_referendum",
+   "sa": false
+  }
+ ]
+}
