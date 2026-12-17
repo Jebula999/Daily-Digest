@@ -17,8 +17,6 @@
    "source": "Quicket",
    "description": "",
    "added": "2026-12-14",
-   "highlight": true,
-   "blurb": "A stage version of Dickens's Christmas ghost story at the Masque Theatre in Muizenberg, in its final weekend.",
    "sessions": [
     "2026-12-11T19:30+02:00"
    ]
@@ -108,6 +106,23 @@
    ]
   },
   {
+   "id": "m-kirstenbosch-carols",
+   "title": "Cape Town Carols at Kirstenbosch",
+   "category": "music",
+   "start": "2026-12-18T17:00+02:00",
+   "end": "2026-12-20T21:15+02:00",
+   "all_day": false,
+   "venue": "Kirstenbosch National Botanical Garden",
+   "area": "Newlands",
+   "price_from": 135,
+   "url": "https://www.capetownetc.com/things-to-do-cape-town/cape-town-christmas-carols/",
+   "source": "Cape Town ETC",
+   "description": "Nightly from 17 to 20 December; concert area opens 17:00, carols at 19:30.",
+   "added": "2026-12-17",
+   "highlight": true,
+   "blurb": "The Rotary Club of Kirstenbosch's charity carol evenings on the garden lawns, with a nativity pageant; carols start at 19:30 and candles are not allowed."
+  },
+  {
    "id": "d49522d9e7",
    "title": "Through My Lens",
    "category": "other",
@@ -126,6 +141,21 @@
    ],
    "highlight": true,
    "blurb": "Forty people who have experienced homelessness show their own photographs at the Homecoming Centre in District Six, with proceeds going to the Haven Night Shelter."
+  },
+  {
+   "id": "9ec907e225",
+   "title": "Risqué Cabaret Vol. 2",
+   "category": "stage",
+   "start": "2026-12-18T19:00+02:00",
+   "end": "2026-12-18T22:00+02:00",
+   "all_day": false,
+   "venue": "Bombshelter Restaurant and Bar",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/411585-risqu-cabaret-vol-2/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-17"
   },
   {
    "id": "568a135498",
@@ -485,6 +515,16 @@
    "id": "73f79ad999",
    "title": "Brownie Frost Kitchen",
    "reason": "Shopping-mall food stall promotion, not a public event"
+  },
+  {
+   "id": "862f752c9c",
+   "title": "Fantasia - This Saturday As Well - Book Now - Love+Light AFTERParty - Biblio - 19 December",
+   "reason": "repeat listing of Fantasia Love+Light AfterParty"
+  },
+  {
+   "id": "bc87a23c8a",
+   "title": "The pamper park",
+   "reason": "shopping-centre promotion, not on this weekend"
   }
  ],
  "articles_seen": [
@@ -509,6 +549,7 @@
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-8-onomo-waterfront/",
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-9-zeitz-mocaa-and-time-out-market-cape-town/",
   "https://www.capetown.travel/beach-bound-heres-how-to-stay-safe-in-cape-town-this-summer/",
+  "https://www.capetown.travel/stay-safe-on-cape-towns-trails/",
   "https://www.capetownetc.com/entertainment/lira-matthew-mole-simphiwe-dana-lead-kirstenbosch-summer-sunset-concerts-festive-line-up/",
   "https://www.capetownetc.com/events/cape-town-events-this-weekend-december-2026/",
   "https://www.capetownetc.com/events/cape-town-festive-lights-switch-on-record-crowd-2026/",
