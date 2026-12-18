@@ -88,6 +88,23 @@
    "added": "2026-12-14"
   },
   {
+   "id": "m-kirstenbosch-carols",
+   "title": "Cape Town Carols at Kirstenbosch",
+   "category": "music",
+   "start": "2026-12-18T17:00+02:00",
+   "end": "2026-12-20T21:15+02:00",
+   "all_day": false,
+   "venue": "Kirstenbosch National Botanical Garden",
+   "area": "Newlands",
+   "price_from": 135,
+   "url": "https://www.capetownetc.com/things-to-do-cape-town/cape-town-christmas-carols/",
+   "source": "Cape Town ETC",
+   "description": "Nightly from 17 to 20 December; concert area opens 17:00, carols at 19:30.",
+   "added": "2026-12-17",
+   "highlight": true,
+   "blurb": "The Rotary Club of Kirstenbosch's charity carol evenings on the garden lawns, with a nativity pageant; carols start at 19:30 and candles are not allowed."
+  },
+  {
    "id": "c322976775",
    "title": "Festive Friday Night Market at Boschendal",
    "category": "markets",
@@ -104,23 +121,6 @@
    "sessions": [
     "2026-12-18T17:00+02:00"
    ]
-  },
-  {
-   "id": "m-kirstenbosch-carols",
-   "title": "Cape Town Carols at Kirstenbosch",
-   "category": "music",
-   "start": "2026-12-18T17:00+02:00",
-   "end": "2026-12-20T21:15+02:00",
-   "all_day": false,
-   "venue": "Kirstenbosch National Botanical Garden",
-   "area": "Newlands",
-   "price_from": 135,
-   "url": "https://www.capetownetc.com/things-to-do-cape-town/cape-town-christmas-carols/",
-   "source": "Cape Town ETC",
-   "description": "Nightly from 17 to 20 December; concert area opens 17:00, carols at 19:30.",
-   "added": "2026-12-17",
-   "highlight": true,
-   "blurb": "The Rotary Club of Kirstenbosch's charity carol evenings on the garden lawns, with a nativity pageant; carols start at 19:30 and candles are not allowed."
   },
   {
    "id": "d49522d9e7",
@@ -155,7 +155,25 @@
    "url": "https://www.quicket.co.za/events/411585-risqu-cabaret-vol-2/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "sessions": [
+    "2026-12-18T19:00+02:00"
+   ]
+  },
+  {
+   "id": "256f579c5e",
+   "title": "The Christmas Story",
+   "category": "other",
+   "start": "2026-12-18T19:00+02:00",
+   "end": "2026-12-19T17:00+02:00",
+   "all_day": false,
+   "venue": "Cape Town City Hall",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/385391-the-christmas-story/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-18"
   },
   {
    "id": "568a135498",
@@ -186,6 +204,36 @@
    "source": "Quicket",
    "description": "",
    "added": "2026-12-15"
+  },
+  {
+   "id": "d35336854f",
+   "title": "OTR - Year End Finale",
+   "category": "other",
+   "start": "2026-12-18T21:00+02:00",
+   "end": "2026-12-19T04:00+02:00",
+   "all_day": false,
+   "venue": "The Village Idiot",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/410853-otr-year-end-finale/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "441d1f33ca",
+   "title": "Oh So 2000's Step up 2 - The Streets",
+   "category": "other",
+   "start": "2026-12-18T21:00+02:00",
+   "end": "2026-12-19T03:00+02:00",
+   "all_day": false,
+   "venue": "Destiny Cape Town",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/412659-oh-so-2000s-step-up-2-the-streets/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-18"
   },
   {
    "id": "73d23ef758",
@@ -236,6 +284,21 @@
    "source": "Quicket",
    "description": "",
    "added": "2026-12-14"
+  },
+  {
+   "id": "3a4c887fac",
+   "title": "Veuve Clicquot Brunch",
+   "category": "food",
+   "start": "2026-12-19T11:30+02:00",
+   "end": "2026-12-20T00:00+02:00",
+   "all_day": false,
+   "venue": "Cabo Beach",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/409322-veuve-clicquot-brunch-edition/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-18"
   },
   {
    "id": "47a32be9e4",
@@ -459,6 +522,21 @@
    ]
   },
   {
+   "id": "751da2271d",
+   "title": "Cinema Craft Club: The Holiday",
+   "category": "film-talks",
+   "start": "2026-12-20T12:00+02:00",
+   "end": "2026-12-20T14:15+02:00",
+   "all_day": false,
+   "venue": "The Labia",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/410732-cinema-craft-club-the-holiday-20-dec/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-18"
+  },
+  {
    "id": "26f6f00778",
    "title": "The Queer Hub – Sunday Sessions",
    "category": "music",
@@ -493,6 +571,36 @@
    "sessions": [
     "2026-12-20T17:00+02:00"
    ]
+  },
+  {
+   "id": "f6b0d1a2b8",
+   "title": "The Saints: dress all black or all white",
+   "category": "other",
+   "start": "2026-12-20T18:00+02:00",
+   "end": "2026-12-21T03:00+02:00",
+   "all_day": false,
+   "venue": "Halo - 71 Loop St",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/412816-the-saints-halo-nightclub-20-december-dress-all-black-or-all-white-book-now/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "m-proteas-women-india-odi",
+   "title": "Proteas Women v India Women: second ODI",
+   "category": "sport",
+   "start": "2026-12-19T14:00+02:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Newlands Cricket Ground",
+   "area": "Newlands",
+   "price_from": null,
+   "url": "https://www.capetownetc.com/news/cape-town-events-to-attract-over-220-000-people-this-festive-week/",
+   "source": "Cape Town ETC",
+   "description": "",
+   "added": "2026-12-18"
   }
  ],
  "skipped": [
@@ -525,6 +633,11 @@
    "id": "bc87a23c8a",
    "title": "The pamper park",
    "reason": "shopping-centre promotion, not on this weekend"
+  },
+  {
+   "id": "4fc97be139",
+   "title": "The Hilarious Deep Amazing Cape Town Comedy Show Returns with Gilli Apter",
+   "reason": "Was on Thursday 17 December, not this weekend"
   }
  ],
  "articles_seen": [

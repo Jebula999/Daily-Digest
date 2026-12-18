@@ -516,6 +516,11 @@
   "lon": 18.68869,
   "match": "Kuyasa, Cape Town Ward 97, Khayelitsha, City of Cape Town, Western Cape, 7748, South Africa"
  },
+ "La Belle Road, Stikland": {
+  "lat": -33.89454,
+  "lon": 18.67234,
+  "match": "La Belle Road, Stikland, Cape Town Ward 3, Bellville, City of Cape Town, Western Cape, 7532, South Africa"
+ },
  "Langa": {
   "lat": -33.94556,
   "lon": 18.53,
@@ -900,6 +905,11 @@
   "lat": -34.07223,
   "lon": 18.54851,
   "match": "St. Helena Close Park, 16, Cape Town Ward 43, City of Cape Town, Western Cape, South Africa"
+ },
+ "St James Beach, St James": {
+  "lat": -34.11857,
+  "lon": 18.45934,
+  "match": "St James Beach, Cape Town Ward 64, City of Cape Town, Western Cape, South Africa"
  },
  "St James Tidal Pool, St James": {
   "lat": -34.11873,

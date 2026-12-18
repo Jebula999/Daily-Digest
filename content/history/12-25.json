@@ -1,0 +1,72 @@
+{
+ "day": "12-25",
+ "south_africa": [
+  {
+   "year": 1906,
+   "title": "The Bondelswarts surrender to the German forces",
+   "text": "Germany's occupation of Namibia was accomplished through military conquest of the numerous groups in the region, with the Khoikhoi being among the last to be subdued. In some cases Germany is reputed…",
+   "url": "https://sahistory.org.za/dated-event/bondelswarts-surrender-german-forces",
+   "cape_town": false
+  },
+  {
+   "year": 1918,
+   "title": "Former Egyptian President Anwar al-Sadat is born",
+   "text": "On 25 December 1918, Anwar al-Sadat was born at Tala District. al-Sadat was a graduate of the Royal Military Academy in Cairo. During the 1952 revolution which saw the end of British rule in Egypt,…",
+   "url": "https://sahistory.org.za/dated-event/former-egyptian-president-anwar-al-sadat-born",
+   "cape_town": false
+  },
+  {
+   "year": 1925,
+   "title": "ANC member and UDF-leader Christmas Tinto, is born in Mqanduli in the Transkei",
+   "text": "Christmas Fihla Tinto was born on Christmas day on 25 December 1925 in the Mqanduli district of the former Transkei, now part of Eastern Cape Province. His involvement in political activities started…",
+   "url": "https://sahistory.org.za/dated-event/anc-member-and-udf-leader-christmas-tinto-born-mqanduli-transkei",
+   "cape_town": false
+  },
+  {
+   "year": 1940,
+   "title": "Foreign Affairs Deputy Minister Pahad is born",
+   "text": "Aziz Pahad, SA Deputy Minister of Foreign Affairs, was born in Schweizer Reneke, Western Transvaal (North West Province). Pahad had been a m ember of the National Executive (NEC) of the African…",
+   "url": "https://sahistory.org.za/dated-event/foreign-affairs-deputy-minister-pahad-born",
+   "cape_town": false
+  },
+  {
+   "year": 1992,
+   "title": "Helen Joseph dies",
+   "text": "South African political and human rights activist, Helen Beatrice May Joseph, died at the age of 87 in Johannesburg, South Africa. She came to SA in 1931 and, with Lilian Ngoyi and other prominent…",
+   "url": "https://sahistory.org.za/dated-event/helen-joseph-dies",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 36,
+   "text": "After the death of Emperor Gongsun Shu of Chengjia, the empire was conquered by the Eastern Han dynasty.",
+   "url": "https://en.wikipedia.org/wiki/30s",
+   "sa": false
+  },
+  {
+   "year": 1100,
+   "text": "Baldwin I was crowned the first king of Jerusalem in the Church of the Nativity in Bethlehem.",
+   "url": "https://en.wikipedia.org/wiki/Baldwin_I_of_Jerusalem",
+   "sa": false
+  },
+  {
+   "year": 1809,
+   "text": "American physician Ephraim McDowell performed the world's first removal of an ovarian tumor.",
+   "url": "https://en.wikipedia.org/wiki/Ephraim_McDowell",
+   "sa": false
+  },
+  {
+   "year": 1989,
+   "text": "Romanian Revolution: Communist dictator Nicolae Ceaușescu and his wife Elena were condemned to death on a wide range of charges and executed.",
+   "url": "https://en.wikipedia.org/wiki/Romanian_revolution",
+   "sa": false
+  },
+  {
+   "year": 2007,
+   "text": "A tiger at the San Francisco Zoo escaped from its enclosure and attacked three patrons before it was shot and killed.",
+   "url": "https://en.wikipedia.org/wiki/San_Francisco_Zoo",
+   "sa": false
+  }
+ ]
+}
