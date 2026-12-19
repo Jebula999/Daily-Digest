@@ -1,0 +1,86 @@
+{
+ "day": "12-26",
+ "south_africa": [
+  {
+   "year": 1652,
+   "title": "Van Riebeeck states first butter is churned at the Cape 26 December 1838 The possessions of Piet Retief are auctioned",
+   "text": "Piet Retief's visit to Dingane's kraal in October 1837 was the beginning of an eventful relationship between the Zulu and the Voortrekkers. Retief was in high spirits at the prospect of negotiating a…",
+   "url": "https://sahistory.org.za/dated-event/van-riebeeck-states-first-butter-churned-cape",
+   "cape_town": true
+  },
+  {
+   "year": 1926,
+   "title": "Edgar D. Ngoyi, South African ANC leader who spent seventeen years on Robben Island, is born.",
+   "text": "Edgar Dumile Ngoyi was born on 26 December 1926 in the Eastern Cape. Ngoyi became politically active in the African National Congress (ANC) as a member of the ANC Youth League in the 1950s. After the…",
+   "url": "https://sahistory.org.za/dated-event/edgar-d-ngoyi-south-african-anc-leader-who-spent-seventeen-years-robben-island-born",
+   "cape_town": true
+  },
+  {
+   "year": 1890,
+   "title": "King Mwanga of Uganda signs a contract with the British East Africa Company",
+   "text": "Danieri Basammula-Ekkere Mwanga II, Mukasa beter known as King Mwanga II, was Kabaka of the kingdom of Bungada after the death of his father, Muteesa I in 1884. Upon ascending to the throne, mwanga…",
+   "url": "https://sahistory.org.za/dated-event/king-mwanga-uganda-signs-contract-british-east-africa-company",
+   "cape_town": false
+  },
+  {
+   "year": 1901,
+   "title": "The Kenya-Uganda railway is completed",
+   "text": "The Uganda railway line in Kenya was seen as a very ambitious infrastructure at its inception with the cost of the project causing most of the controversy. The railway was built by the British East…",
+   "url": "https://sahistory.org.za/dated-event/kenya-uganda-railway-completed",
+   "cape_town": false
+  },
+  {
+   "year": 1918,
+   "title": "Prime Minister of Transkei George Matanzima is born",
+   "text": "George Mzimvube Matanzima, younger brother of Kaiser Matanzima and prime minister of the Transkei in 1979 and 1987, was born in Qamata, Transkei. The government of the Transkei homeland was toppled…",
+   "url": "https://sahistory.org.za/dated-event/prime-minister-transkei-george-matanzima-born",
+   "cape_town": false
+  },
+  {
+   "year": 1995,
+   "title": "Paul Adams becomes SA’s youngest Test Cricket player",
+   "text": "South African cricket player, Paul \"Gogga\" Adams, became South Africa's youngest Test Cricket player, when he featured in his first test debut at the age of 18 years and 340 days. Adams represented…",
+   "url": "https://sahistory.org.za/dated-event/paul-adams-becomes-sas-youngest-test-cricket-player",
+   "cape_town": false
+  },
+  {
+   "year": 2004,
+   "title": "Hundreds of thousands of people killed as tsunamis devastate large swathes of South and Southeast Asia, coming as far as South Africa",
+   "text": "On the morning of 26 December 2004, a magnitude 9.3 earthquake struck off the Northwest coast of the Indonesian island of Sumatra. The earthquake deformed the ocean floor, pushing the overlying water…",
+   "url": "https://sahistory.org.za/dated-event/hundreds-thousands-people-killed-tsunamis-devastate-large-swathes-south-and-southeast",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1606,
+   "text": "The first known performance of King Lear, a tragedy written by William Shakespeare and based on the legend of Leir of Britain, took place before King James I.",
+   "url": "https://en.wikipedia.org/wiki/King_Lear",
+   "sa": false
+  },
+  {
+   "year": 1811,
+   "text": "Seventy-two people died when a theater in Richmond, Virginia, was destroyed by fire, becoming the worst urban disaster in American history at the time.",
+   "url": "https://en.wikipedia.org/wiki/Richmond%2C_Virginia",
+   "sa": false
+  },
+  {
+   "year": 1943,
+   "text": "World War II: In the Battle of Cape Gloucester, American and Australian forces bombarded Japanese positions on New Britain in the Territory of New Guinea while U.S. Marines invaded from two sides of the island.",
+   "url": "https://en.wikipedia.org/wiki/World_War_II",
+   "sa": true
+  },
+  {
+   "year": 1943,
+   "text": "Second World War: The German battleship Scharnhorst was sunk at the Battle of the North Cape during an attempt to attack Arctic convoys.",
+   "url": "https://en.wikipedia.org/wiki/World_War_II",
+   "sa": true
+  },
+  {
+   "year": 1946,
+   "text": "American gangster Bugsy Siegel opened The Flamingo Hotel & Casino in Las Vegas, the oldest casino still in operation on the Las Vegas Strip.",
+   "url": "https://en.wikipedia.org/wiki/Bugsy_Siegel",
+   "sa": false
+  }
+ ]
+}

@@ -286,6 +286,11 @@
   "lon": 18.53842,
   "match": "Dunoon Masjid, 40, Dumani Road, Racing Park, Cape Town Ward 104, Cape Town, City of Cape Town, Western Cape, 7435, South Africa"
  },
+ "Earl Street, Woodstock": {
+  "lat": -33.93101,
+  "lon": 18.4484,
+  "match": "Earl Street, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 7925, South Africa"
+ },
  "Edgemead": {
   "lat": -33.87557,
   "lon": 18.53995,
@@ -436,6 +441,12 @@
   "lon": 18.36192,
   "match": "Imizamo Yethu, Cape Town Ward 74, Hout Bay, City of Cape Town, Western Cape, 7872, South Africa"
  },
+ "India Venster": {
+  "lat": -33.95969,
+  "lon": 18.40407,
+  "match": "India Venster, Bakoven, Cape Town Ward 54, Cape Town, City of Cape Town, Western Cape, South Africa"
+ },
+ "India Venster, Table Mountain": null,
  "Jakkalsvlei Avenue, Bonteheuwel": {
   "lat": -33.94476,
   "lon": 18.54294,
@@ -838,6 +849,11 @@
   "lat": -34.07415,
   "lon": 18.58269,
   "match": "Seafarer Drive, Cape Town Ward 43, Mitchells Plain, City of Cape Town, Western Cape, 7456, South Africa"
+ },
+ "Seaforth, Simon's Town": {
+  "lat": -34.19667,
+  "lon": 18.45,
+  "match": "Seaforth, Cape Town Ward 61, Simon's Town, City of Cape Town, Western Cape, 7995, South Africa"
  },
  "Searle Street, District Six": {
   "lat": -33.93,

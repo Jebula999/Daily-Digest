@@ -173,7 +173,10 @@
    "url": "https://www.quicket.co.za/events/385391-the-christmas-story/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "sessions": [
+    "2026-12-18T19:00+02:00"
+   ]
   },
   {
    "id": "568a135498",
@@ -204,6 +207,21 @@
    "source": "Quicket",
    "description": "",
    "added": "2026-12-15"
+  },
+  {
+   "id": "34acfeb302",
+   "title": "Love Bombing by The Outlore",
+   "category": "other",
+   "start": "2026-12-18T20:00+02:00",
+   "end": "2026-12-19T21:30+02:00",
+   "all_day": false,
+   "venue": "The Outlore Base",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/412220-love-bombing-by-the-outlore/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-19"
   },
   {
    "id": "d35336854f",
@@ -334,6 +352,51 @@
    "added": "2026-12-14"
   },
   {
+   "id": "1c967a9381",
+   "title": "We Made It - A Celebration",
+   "category": "festivals",
+   "start": "2026-12-19T12:00+02:00",
+   "end": "2026-12-19T16:59+02:00",
+   "all_day": false,
+   "venue": "Meerdam Farm Kraaifontein",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/403035-we-made-it-a-celebration/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "m-proteas-women-india-odi",
+   "title": "Proteas Women v India Women: second ODI",
+   "category": "sport",
+   "start": "2026-12-19T14:00+02:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Newlands Cricket Ground",
+   "area": "Newlands",
+   "price_from": null,
+   "url": "https://www.capetownetc.com/news/cape-town-events-to-attract-over-220-000-people-this-festive-week/",
+   "source": "Cape Town ETC",
+   "description": "",
+   "added": "2026-12-18"
+  },
+  {
+   "id": "446d9a0efc",
+   "title": "The Latin Matinee",
+   "category": "other",
+   "start": "2026-12-19T14:00+02:00",
+   "end": "2026-12-19T19:00+02:00",
+   "all_day": false,
+   "venue": "Bokeh Karaoke Bar & Lounge Claremont",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/411924-the-latin-matinee-19-dec-2026/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-19"
+  },
+  {
    "id": "e9b7ff1c3f",
    "title": "Unity on the Square",
    "category": "other",
@@ -402,6 +465,21 @@
    "blurb": "The Stormers host the Lions in a Saturday afternoon derby, with a street party outside the stadium from 13:00."
   },
   {
+   "id": "129d1ffdb0",
+   "title": "AFTERGLOW — THE YACHT EDITION",
+   "category": "other",
+   "start": "2026-12-19T16:30+02:00",
+   "end": "2026-12-19T20:00+02:00",
+   "all_day": false,
+   "venue": "Cape Town Activities",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/409047-afterglow-the-yacht-edition/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-19"
+  },
+  {
    "id": "c7a5599ae6",
    "title": "Alexander Broussard & The Lords of Long Street: The Billy Joel Experience",
    "category": "music",
@@ -468,6 +546,36 @@
    ]
   },
   {
+   "id": "9d526cbe63",
+   "title": "Somewhere In Between with Paxton",
+   "category": "other",
+   "start": "2026-12-19T18:00+02:00",
+   "end": "2026-12-19T21:30+02:00",
+   "all_day": false,
+   "venue": "De Arend",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/403873-somewhere-in-between-with-paxton/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-19"
+  },
+  {
+   "id": "8e06002c44",
+   "title": "Baked Shakespeare: Romeo and Juliet",
+   "category": "other",
+   "start": "2026-12-19T19:00+02:00",
+   "end": "2026-12-19T23:00+02:00",
+   "all_day": false,
+   "venue": "The Daisy Jones, Summerhill Wines, R44, Stellenbosch",
+   "area": "Stellenbosch",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/408605-baked-shakespeare-presents-romeo-and-juliet-daisy-jones-bar-stellenbosch/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-19"
+  },
+  {
    "id": "cdc4670bfc",
    "title": "The After Party in Cape Town with DJ Jazzy D",
    "category": "music",
@@ -484,6 +592,21 @@
    "sessions": [
     "2026-12-19T20:00+02:00"
    ]
+  },
+  {
+   "id": "d22f10c03e",
+   "title": "PJ Powers live",
+   "category": "other",
+   "start": "2026-12-19T20:30+02:00",
+   "end": "2026-12-19T22:00+02:00",
+   "all_day": false,
+   "venue": "Triggerfish Brewing",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/400425-pj-powers-live-at-triggerfish-brewing-2026/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-19"
   },
   {
    "id": "780cb20127",
@@ -573,6 +696,21 @@
    ]
   },
   {
+   "id": "455a42c0ab",
+   "title": "The World Café Trio (South Africa) presents The Story of Vivaldi’s Four Seasons",
+   "category": "other",
+   "start": "2026-12-20T17:00+02:00",
+   "end": "2026-12-20T20:30+02:00",
+   "all_day": false,
+   "venue": "Cafe Roux",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/402923-the-world-caf-trio-south-africa-presents-the-story-of-vivaldis-four-seasons/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-19"
+  },
+  {
    "id": "f6b0d1a2b8",
    "title": "The Saints: dress all black or all white",
    "category": "other",
@@ -584,21 +722,6 @@
    "price_from": null,
    "url": "https://www.quicket.co.za/events/412816-the-saints-halo-nightclub-20-december-dress-all-black-or-all-white-book-now/",
    "source": "Quicket",
-   "description": "",
-   "added": "2026-12-18"
-  },
-  {
-   "id": "m-proteas-women-india-odi",
-   "title": "Proteas Women v India Women: second ODI",
-   "category": "sport",
-   "start": "2026-12-19T14:00+02:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Newlands Cricket Ground",
-   "area": "Newlands",
-   "price_from": null,
-   "url": "https://www.capetownetc.com/news/cape-town-events-to-attract-over-220-000-people-this-festive-week/",
-   "source": "Cape Town ETC",
    "description": "",
    "added": "2026-12-18"
   }
@@ -638,6 +761,11 @@
    "id": "4fc97be139",
    "title": "The Hilarious Deep Amazing Cape Town Comedy Show Returns with Gilli Apter",
    "reason": "Was on Thursday 17 December, not this weekend"
+  },
+  {
+   "id": "21b1fde287",
+   "title": "Experience Festive Magic at Hazendal Wine Estate!",
+   "reason": "Wine estate festive promotion running all season, not a weekend event"
   }
  ],
  "articles_seen": [
@@ -662,7 +790,9 @@
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-8-onomo-waterfront/",
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-9-zeitz-mocaa-and-time-out-market-cape-town/",
   "https://www.capetown.travel/beach-bound-heres-how-to-stay-safe-in-cape-town-this-summer/",
+  "https://www.capetown.travel/museum-hopping-in-cape-town-tips-for-exploring-safely-this-summer/",
   "https://www.capetown.travel/stay-safe-on-cape-towns-trails/",
+  "https://www.capetown.travel/whats-on-cape-town-jan-mar-2027/",
   "https://www.capetownetc.com/entertainment/lira-matthew-mole-simphiwe-dana-lead-kirstenbosch-summer-sunset-concerts-festive-line-up/",
   "https://www.capetownetc.com/events/cape-town-events-this-weekend-december-2026/",
   "https://www.capetownetc.com/events/cape-town-festive-lights-switch-on-record-crowd-2026/",
@@ -689,6 +819,8 @@
   "https://www.capetownetc.com/things-to-do-cape-town/swan-lake-returns-to-cape-town-with-extra-valentines-day-performances/",
   "https://www.capetownetc.com/things-to-do-cape-town/the-cape-1000-returns-in-march-2027-with-a-spectacular-five-day-western-cape-journey/",
   "https://www.capetownetc.com/things-to-do-cape-town/travel/be-cautious-cape-town-warns-holidaymakers-against-e-hailing-scams/",
+  "https://www.capetownetc.com/things-to-do-cape-town/travel/south-africa-closes-in-on-tourism-record-as-arrivals-surpass-10-4-million/",
+  "https://www.capetownetc.com/things-to-do-cape-town/travel/us-embassy-warns-tourists-about-rising-drink-spiking-incidents-in-south-africa/",
   "https://zeitzmocaa.museum/elvira-dyangani-ose-announced-as-artistic-director-of-zeitz-mocaa/",
   "https://zeitzmocaa.museum/everything-but-the-exhibition/",
   "https://zeitzmocaa.museum/zeitz-mocaa-announces-upcoming-exhibition-season-2026-2027/",
