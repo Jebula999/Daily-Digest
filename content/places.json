@@ -86,6 +86,11 @@
   "lon": 18.48632,
   "match": "Blode Street, Cape Town Ward 68, City of Cape Town, Western Cape, 7945, South Africa"
  },
+ "Bloekombos": {
+  "lat": -33.84388,
+  "lon": 18.74887,
+  "match": "Bloekombos Primary School, 44, Magubudela Street, Kraaifontein East, Cape Town Ward 101, Kraaifontein, City of Cape Town, Western Cape, 6850, South Africa"
+ },
  "Bloubergstrand": {
   "lat": -33.79734,
   "lon": 18.46102,
@@ -185,6 +190,11 @@
   "lat": -33.97185,
   "lon": 18.60211,
   "match": "Cape Town International Airport, Borcherds Quarry Road, Bishop Lavis, Cape Town Ward 24, Elsiesriver, City of Cape Town, Western Cape, 7490, South Africa"
+ },
+ "Cape Town Stadium": {
+  "lat": -33.90346,
+  "lon": 18.41115,
+  "match": "DHL Stadium, South Forecourt, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8005, South Africa"
  },
  "Cape Town city centre": {
   "lat": -33.92242,
@@ -340,6 +350,11 @@
   "lat": -33.92295,
   "lon": 18.43824,
   "match": "Foreshore, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8001, South Africa"
+ },
+ "Franschhoek, Stellenbosch": {
+  "lat": -33.90917,
+  "lon": 19.11944,
+  "match": "Franschhoek, Stellenbosch Local Municipality, Cape Winelands District Municipality, Western Cape, 7690, South Africa"
  },
  "Gardens Rugby Club": {
   "lat": -33.94477,
@@ -516,6 +531,11 @@
   "lat": -33.94353,
   "lon": 18.38182,
   "match": "Kloof Road, Camps Bay, Cape Town Ward 54, Cape Town, City of Cape Town, Western Cape, South Africa"
+ },
+ "Kloof Road, Sea Point": {
+  "lat": -33.92118,
+  "lon": 18.38558,
+  "match": "Kloof Road, Fresnaye, Cape Town Ward 54, Cape Town, City of Cape Town, Western Cape, 8005, South Africa"
  },
  "Koeberg Interchange": {
   "lat": -33.92093,

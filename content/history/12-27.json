@@ -1,0 +1,72 @@
+{
+ "day": "12-27",
+ "south_africa": [
+  {
+   "year": 1794,
+   "title": "The ship São José is wrecked",
+   "text": "The Portuguese battleship São José Paquete Africa (also, São José-Paquete de Africa) was grounded in Camps Bay, Cape, with nearly 500 slaves on board. The ship was totally wrecked and about 200…",
+   "url": "https://sahistory.org.za/dated-event/ship-sao-jose-wrecked",
+   "cape_town": false
+  },
+  {
+   "year": 1838,
+   "title": "Voortrekker commando is ambushed by the Zulu army in the Battle of the White Umfolozi 27 December 1900 Prof. Astley Hilary Goodwin, first professional archaeologist in SA, is born",
+   "text": "Astley John Hilary Goodwin was born in Natal (now Kwazulu Natal). He went to study at St. John’s College in Johannesburg and became the first professionally trained archaeologist to be appointed in…",
+   "url": "https://sahistory.org.za/dated-event/voortrekker-commando-ambushed-zulu-army-battle-white-umfolozi",
+   "cape_town": false
+  },
+  {
+   "year": 1919,
+   "title": "Dr Joosub Ebrahim is born",
+   "text": "Dr Joosub Hajee Suliman Ebrahim, recipient of the Order for Meritorious Service Class 1: Gold from the state president in 1992, for his contribution as businessman, philanthropist and humanitarian,…",
+   "url": "https://sahistory.org.za/dated-event/dr-joosub-ebrahim-born",
+   "cape_town": false
+  },
+  {
+   "year": 1932,
+   "title": "South Africa abandons the Gold Standard, sparking a period of economic expansion",
+   "text": "As the Great Depression set in, many countries (including Great Britain) abandoned their gold standard and devaluated their currencies. South Africa, however, (under General J.B.M. Hertzog) briefly…",
+   "url": "https://sahistory.org.za/dated-event/south-africa-abandons-gold-standard-sparking-period-economic-expansion",
+   "cape_town": false
+  },
+  {
+   "year": 1956,
+   "title": "5,580 Egyptian prisoners of war are exchanged for four Israelis held by Egyptian troops",
+   "text": "5,580 Egyptian prisoners of war were exchanged for four Israelis held by Egyptian troops following the Tripartite Invasion (Israel, Britain and France). The invasion of Egypt by the three…",
+   "url": "https://sahistory.org.za/dated-event/5580-egyptian-prisoners-war-are-exchanged-four-israelis-held-egyptian-troops",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 537,
+   "text": "The reconstructed Hagia Sophia in Constantinople was inaugurated; built as a church, it later became a mosque and a museum.",
+   "url": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+   "sa": false
+  },
+  {
+   "year": 1657,
+   "text": "Citizens of New Netherland presented the Flushing Remonstrance to Peter Stuyvesant, the director general of the colonial province, requesting an exemption to his ban on Quaker worship.",
+   "url": "https://en.wikipedia.org/wiki/New_Netherland",
+   "sa": false
+  },
+  {
+   "year": 1922,
+   "text": "The Imperial Japanese Navy commissioned Hōshō, the world's first purpose-built aircraft carrier.",
+   "url": "https://en.wikipedia.org/wiki/Imperial_Japanese_Navy",
+   "sa": false
+  },
+  {
+   "year": 1985,
+   "text": "The body of murdered American primatologist Dian Fossey was discovered inside her cabin in Volcanoes National Park, Rwanda.",
+   "url": "https://en.wikipedia.org/wiki/Primatology",
+   "sa": false
+  },
+  {
+   "year": 2007,
+   "text": "Former prime minister Benazir Bhutto was assassinated while leaving a Pakistan People's Party political rally at Liaqat National Bagh in Rawalpindi.",
+   "url": "https://en.wikipedia.org/wiki/Benazir_Bhutto",
+   "sa": false
+  }
+ ]
+}

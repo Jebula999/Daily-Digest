@@ -708,7 +708,10 @@
    "url": "https://www.quicket.co.za/events/402923-the-world-caf-trio-south-africa-presents-the-story-of-vivaldis-four-seasons/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-19"
+   "added": "2026-12-19",
+   "sessions": [
+    "2026-12-20T17:00+02:00"
+   ]
   },
   {
    "id": "f6b0d1a2b8",
@@ -766,6 +769,11 @@
    "id": "21b1fde287",
    "title": "Experience Festive Magic at Hazendal Wine Estate!",
    "reason": "Wine estate festive promotion running all season, not a weekend event"
+  },
+  {
+   "id": "fb0ed617f0",
+   "title": "Her Highness | The Elevated Women's Social",
+   "reason": "Women's networking social, not a public event"
   }
  ],
  "articles_seen": [
@@ -818,6 +826,7 @@
   "https://www.capetownetc.com/things-to-do-cape-town/outdoors/waddle-into-festive-fun-at-the-two-oceans-aquarium/",
   "https://www.capetownetc.com/things-to-do-cape-town/swan-lake-returns-to-cape-town-with-extra-valentines-day-performances/",
   "https://www.capetownetc.com/things-to-do-cape-town/the-cape-1000-returns-in-march-2027-with-a-spectacular-five-day-western-cape-journey/",
+  "https://www.capetownetc.com/things-to-do-cape-town/top-attractions-in-cape-town/cape-town-named-worlds-leading-seaside-destination-for-2026/",
   "https://www.capetownetc.com/things-to-do-cape-town/travel/be-cautious-cape-town-warns-holidaymakers-against-e-hailing-scams/",
   "https://www.capetownetc.com/things-to-do-cape-town/travel/south-africa-closes-in-on-tourism-record-as-arrivals-surpass-10-4-million/",
   "https://www.capetownetc.com/things-to-do-cape-town/travel/us-embassy-warns-tourists-about-rising-drink-spiking-incidents-in-south-africa/",
