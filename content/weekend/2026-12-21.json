@@ -1,0 +1,320 @@
+{
+ "week_start": "2026-12-21",
+ "weekend_start": "2026-12-25",
+ "weekend_end": "2026-12-27",
+ "events": [
+  {
+   "id": "21b1fde287",
+   "title": "Festive season at Hazendal",
+   "category": "food",
+   "start": "2026-12-18T00:00+02:00",
+   "end": "2027-01-31T23:59+02:00",
+   "all_day": true,
+   "venue": "Hazendal Wine Estate",
+   "area": "Stellenbosch",
+   "price_from": null,
+   "url": "https://www.capetown.travel/event/experience-festive-magic-at-hazendal-wine-estate/",
+   "source": "Cape Town Tourism",
+   "description": "Celebrate the festive season at Hazendal Wine Estate in the Cape Winelands! Discover a stunning Christmas tree designed by renowned landscape designer Leon Kluge, crafted ...",
+   "added": "2026-12-21",
+   "sessions": [
+    "2026-12-18T00:00+02:00"
+   ],
+   "highlight": true,
+   "blurb": "A Christmas tree by landscape designer Leon Kluge, made from slangbos and burnt fynbos, is free to see in the Homestead Gardens."
+  },
+  {
+   "id": "m-chesters-got-talent",
+   "title": "Chester's Got Talent: Conrad Koch",
+   "category": "stage",
+   "start": "2026-12-21T00:00+02:00",
+   "end": "2027-01-03T23:59+02:00",
+   "all_day": true,
+   "venue": "Homecoming Centre",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.capetownetc.com/events/conrad-koch-brings-award-winning-puppet-comedy-show-to-cape-town-this-festive-season/",
+   "source": "Cape Town ETC",
+   "description": "",
+   "added": "2026-12-21",
+   "highlight": true,
+   "blurb": "Ventriloquist Conrad Koch and Chester Missing host a family-friendly puppet talent show; check Webtickets for performance days."
+  },
+  {
+   "id": "14ebb857c5",
+   "title": "Christmas Day buffet lunch",
+   "category": "food",
+   "start": "2026-12-25T12:00+02:00",
+   "end": "2026-12-25T15:00+02:00",
+   "all_day": false,
+   "venue": "Pullman Hotel Cape Town",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.capetown.travel/event/christmas-day-buffet-lunch-at-pullman-cape-town/",
+   "source": "Cape Town Tourism",
+   "description": "Bring everyone together at Stratus Restaurant this Christmas for a festive buffet filled with the flavours of the season. Look forward to seasonal ingredients, live ...",
+   "added": "2026-12-21",
+   "sessions": [
+    "2026-12-25T12:00+02:00"
+   ]
+  },
+  {
+   "id": "66cf7ba64b",
+   "title": "Altitude Birthday Festival",
+   "category": "festivals",
+   "start": "2026-12-26T13:00+02:00",
+   "end": "2026-12-27T01:00+02:00",
+   "all_day": false,
+   "venue": "Cape Town High School",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/393453-altitude-birthday-festival/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-21",
+   "sessions": [
+    "2026-12-26T13:00+02:00"
+   ]
+  },
+  {
+   "id": "253e4a7990",
+   "title": "Let It Play: Garth B's Birthday",
+   "category": "other",
+   "start": "2026-12-26T20:00+02:00",
+   "end": "2026-12-27T02:00+02:00",
+   "all_day": false,
+   "venue": "The White Box",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/400671-let-it-play-garth-b-day/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-21",
+   "sessions": [
+    "2026-12-26T20:00+02:00"
+   ]
+  },
+  {
+   "id": "0e51996779",
+   "title": "ComUnity Fest",
+   "category": "festivals",
+   "start": "2026-12-27T11:00+02:00",
+   "end": "2026-12-28T00:00+02:00",
+   "all_day": false,
+   "venue": "Castle of Good Hope",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/396107-comunity-fest/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-21",
+   "sessions": [
+    "2026-12-27T11:00+02:00"
+   ]
+  },
+  {
+   "id": "334f394a4f",
+   "title": "LOLA by Clint L & Zane Gulston",
+   "category": "other",
+   "start": "2026-12-27T12:00+02:00",
+   "end": "2026-12-28T00:00+02:00",
+   "all_day": false,
+   "venue": "The Ostrich - Cape Town",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/400212-cpt-lola-by-clint-l-zane-gulston-sunday-27-december-2026-the-ostrich-cape-town/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-21",
+   "sessions": [
+    "2026-12-27T12:00+02:00"
+   ]
+  },
+  {
+   "id": "11a2be4d41",
+   "title": "Sanctum: Rebel Hearts",
+   "category": "other",
+   "start": "2026-12-27T12:00+02:00",
+   "end": "2026-12-28T00:00+02:00",
+   "all_day": false,
+   "venue": "Nelson Wine Estate",
+   "area": "Paarl",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/383874-sanctum-rebel-hearts-26/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-21",
+   "sessions": [
+    "2026-12-27T12:00+02:00"
+   ]
+  },
+  {
+   "id": "e09131d2bc",
+   "title": "Grxxvy Escape",
+   "category": "other",
+   "start": "2026-12-27T14:00+02:00",
+   "end": "2026-12-28T01:00+02:00",
+   "all_day": false,
+   "venue": "Black River Park",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/354300-grxxvy-escape-cape-town/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-21",
+   "sessions": [
+    "2026-12-27T14:00+02:00"
+   ]
+  },
+  {
+   "id": "71e3011f8d",
+   "title": "SO RNB: The Last Rodeo",
+   "category": "other",
+   "start": "2026-12-27T14:00+02:00",
+   "end": "2026-12-27T22:00+02:00",
+   "all_day": false,
+   "venue": "Tiger's Milk Kloof Street",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/412617-so-rnb-the-last-rodeo/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-21",
+   "sessions": [
+    "2026-12-27T14:00+02:00"
+   ]
+  },
+  {
+   "id": "70f5af80e1",
+   "title": "Sunset Social: The Summer Rooftop Affair",
+   "category": "other",
+   "start": "2026-12-27T14:00+02:00",
+   "end": "2026-12-28T00:00+02:00",
+   "all_day": false,
+   "venue": "Rooftop on Bree",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/403989-sunset-social-the-summer-rooftop-affair/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-21",
+   "sessions": [
+    "2026-12-27T14:00+02:00"
+   ]
+  },
+  {
+   "id": "9b8744c1bb",
+   "title": "Springbok Nude Girls live",
+   "category": "other",
+   "start": "2026-12-27T15:00+02:00",
+   "end": "2026-12-27T19:00+02:00",
+   "all_day": false,
+   "venue": "Brass Bell Kalk Bay",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/408189-springbok-nude-girls-live-at-the-brass-bell/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-21",
+   "sessions": [
+    "2026-12-27T15:00+02:00"
+   ],
+   "highlight": true,
+   "blurb": "The Cape rock band plays beside the water in Kalk Bay, with doors at 15:00 and the band on at 17:00."
+  },
+  {
+   "id": "1e499b945c",
+   "title": "Ballyhoo: 50 Years Celebration Tour",
+   "category": "music",
+   "start": "2026-12-27T16:30+02:00",
+   "end": "2026-12-27T20:00+02:00",
+   "all_day": false,
+   "venue": "Cafe Roux",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/384442-ballyhoos-50-years-celebration-tour-a-golden-circle-concert/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-21",
+   "sessions": [
+    "2026-12-27T16:30+02:00"
+   ]
+  },
+  {
+   "id": "m-kirstenbosch-lira",
+   "title": "Kirstenbosch Summer Sunset Concert: Lira",
+   "category": "music",
+   "start": "2026-12-27T17:15+02:00",
+   "end": "2026-12-27T19:00+02:00",
+   "all_day": false,
+   "venue": "Kirstenbosch National Botanical Garden",
+   "area": "Newlands",
+   "price_from": null,
+   "url": "https://www.capetownetc.com/entertainment/lira-matthew-mole-simphiwe-dana-lead-kirstenbosch-summer-sunset-concerts-festive-line-up/",
+   "source": "Cape Town ETC",
+   "description": "",
+   "added": "2026-12-21",
+   "highlight": true,
+   "blurb": "Lira sings soul, funk and jazz on the lawns; the concert area opens at 16:00 and tickets include the garden from 08:00."
+  }
+ ],
+ "skipped": [
+  {
+   "id": "d2cff1040a",
+   "title": "Boschendal Christmas Lunch",
+   "reason": "Christmas Day fully booked; other sitting is Thursday, outside the weekend"
+  }
+ ],
+ "articles_seen": [
+  "https://www.artscape.co.za/17194-2/",
+  "https://www.artscape.co.za/accessibility-festival-3-december-2026/",
+  "https://www.artscape.co.za/artscape-55-gala-concert/",
+  "https://www.artscape.co.za/artscape-ceo-marlene-le-roux-receives-lifetime-achievement-award-from-heart-fm/",
+  "https://www.artscape.co.za/belinda-davids-cast-as-lead-role-in-the-bodyguard/",
+  "https://www.artscape.co.za/cape-town-welcomes-the-world-as-womad-south-africa-2026-celebrates-heritage-humanity-and-global-collaboration/",
+  "https://www.artscape.co.za/persverklaring-gedenkkonsert-vir-abdullah-ibrahim-in-suid-afrika/",
+  "https://www.artscape.co.za/superb-cast-announced-for-the-bodyguard-the-musicals-sa-debut/",
+  "https://www.artscape.co.za/the-bodyguard-the-musical-makes-its-sa-debut-in-march-2027/",
+  "https://www.artscape.co.za/youth-classical-concert/",
+  "https://www.capetown.travel/12-days-of-summer-giveaways-day-10-radisson-collection-hotel-waterfront-cape-town/",
+  "https://www.capetown.travel/12-days-of-summer-giveaways-day-11-va-waterfront/",
+  "https://www.capetown.travel/12-days-of-summer-giveaways-day-12-the-ultimate-cape-town-experience-for-2/",
+  "https://www.capetown.travel/12-days-of-summer-giveaways-day-8-onomo-hotel-cape-town-inn-on-the-square/",
+  "https://www.capetown.travel/12-days-of-summer-giveaways-day-8-onomo-waterfront/",
+  "https://www.capetown.travel/12-days-of-summer-giveaways-day-9-zeitz-mocaa-and-time-out-market-cape-town/",
+  "https://www.capetown.travel/cape-town-on-a-r250-budget/",
+  "https://www.capetown.travel/museum-hopping-in-cape-town-tips-for-exploring-safely-this-summer/",
+  "https://www.capetown.travel/stay-safe-on-cape-towns-trails/",
+  "https://www.capetown.travel/whats-on-cape-town-jan-mar-2027/",
+  "https://www.capetownetc.com/entertainment/lira-matthew-mole-simphiwe-dana-lead-kirstenbosch-summer-sunset-concerts-festive-line-up/",
+  "https://www.capetownetc.com/events/cape-town-events-this-weekend-december-2026/",
+  "https://www.capetownetc.com/events/cape-town-festive-lights-switch-on-record-crowd-2026/",
+  "https://www.capetownetc.com/events/conrad-koch-brings-award-winning-puppet-comedy-show-to-cape-town-this-festive-season/",
+  "https://www.capetownetc.com/events/pieter-dirk-uys-brings-christmas-comedy-to-darling/",
+  "https://www.capetownetc.com/events/ready-for-one-last-ride-stanford-100-miler-returns-this-december/",
+  "https://www.capetownetc.com/food-and-drink/milk-cookies-festival-and-mondvol-invite-fans-to-create-cookie/",
+  "https://www.capetownetc.com/lifestyle/5-south-african-destinations-to-consider-for-a-solo-trip/",
+  "https://www.capetownetc.com/lifestyle/rust-en-vrede-portrait-award-2027-offers-r310-000-in-prizes/",
+  "https://www.capetownetc.com/news/capenature-issues-summer-safety-warning-for-western-cape-visitors/",
+  "https://www.capetownetc.com/sponsored/dont-just-ring-in-2027-check-into-it/",
+  "https://www.capetownetc.com/sponsored/festive-dining-by-the-ocean-at-radisson-collection-hotel-waterfront-cape-town/",
+  "https://www.capetownetc.com/sponsored/hollywoodbets-cape-guineas-festive-fair-get-festive-at-the-races/",
+  "https://www.capetownetc.com/sponsored/your-summer-escape-starts-at-franschhoek-cellar/",
+  "https://www.capetownetc.com/things-to-do-cape-town/great-white-shark-talk-coming-to-simons-town-this-december/",
+  "https://www.capetownetc.com/things-to-do-cape-town/swan-lake-returns-to-cape-town-with-extra-valentines-day-performances/",
+  "https://www.capetownetc.com/things-to-do-cape-town/top-attractions-in-cape-town/cape-town-named-worlds-leading-seaside-destination-for-2026/",
+  "https://www.capetownetc.com/things-to-do-cape-town/travel/cape-town-edges-joburg-in-global-rankings-securing-sas-top-airport-spot/",
+  "https://www.capetownetc.com/things-to-do-cape-town/travel/south-africa-closes-in-on-tourism-record-as-arrivals-surpass-10-4-million/",
+  "https://www.capetownetc.com/things-to-do-cape-town/travel/us-embassy-warns-tourists-about-rising-drink-spiking-incidents-in-south-africa/",
+  "https://zeitzmocaa.museum/elvira-dyangani-ose-announced-as-artistic-director-of-zeitz-mocaa/",
+  "https://zeitzmocaa.museum/everything-but-the-exhibition/",
+  "https://zeitzmocaa.museum/zeitz-mocaa-announces-upcoming-exhibition-season-2026-2027/",
+  "https://zeitzmocaa.museum/zeitz-mocaa-celebrates-heritage-day-2026-with-free-access-for-all/",
+  "https://zeitzmocaa.museum/zeitz-mocaa-presents-a-black-consciousness-of-spacetime-by-nolan-oswald-dennis-at-fnb-art-joburg/",
+  "https://zeitzmocaa.museum/zeitz-mocaa-presents-imprint-publishing-atelier/",
+  "https://zeitzmocaa.museum/zeitz-mocaa-presents-turning-towards-the-sun/",
+  "https://zeitzmocaa.museum/zeitz-mocaa-presents-were-it-not-for-shadows/",
+  "https://zeitzmocaa.museum/zeitz-mocaa-reinvents-its-annual-gala-with-shake-the-silo-2027/",
+  "https://zeitzmocaa.museum/zeitz-mocaa-welcomes-jessica-nowitzki-to-its-board-of-trustees/"
+ ]
+}

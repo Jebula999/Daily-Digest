@@ -266,6 +266,11 @@
   "lon": 18.50795,
   "match": "Daniell Road, Sanddrift, Milnerton, City of Cape Town, Western Cape, 2251, South Africa"
  },
+ "De Kelders": {
+  "lat": -34.55722,
+  "lon": 19.365,
+  "match": "De Kelders, Overstrand Ward 2, Gansbaai, Overstrand Local Municipality, Overberg District Municipality, Western Cape, South Africa"
+ },
  "Delft": {
   "lat": -33.9754,
   "lon": 18.64985,
@@ -501,6 +506,11 @@
   "lat": -33.98561,
   "lon": 18.43014,
   "match": "Kirstenbosch Botanical Gardens, Newlands, Cape Town, City of Cape Town, Western Cape, South Africa"
+ },
+ "Kleinmond": {
+  "lat": -34.33889,
+  "lon": 19.02528,
+  "match": "Kleinmond, Overstrand Local Municipality, Overberg District Municipality, Western Cape, 7195, South Africa"
  },
  "Kleinvlei": {
   "lat": -33.98583,
@@ -799,6 +809,11 @@
   "lat": -33.57417,
   "lon": 18.49471,
   "match": "Protea Park, Atlantis, City of Cape Town, Western Cape, South Africa"
+ },
+ "Rawsonville": {
+  "lat": -33.68471,
+  "lon": 19.31517,
+  "match": "Rawsonville, Breede Valley Local Municipality, Cape Winelands District Municipality, Western Cape, South Africa"
  },
  "Red Cross War Memorial Children's Hospital": {
   "lat": -33.95425,
