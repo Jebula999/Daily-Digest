@@ -331,6 +331,11 @@
   "lon": 18.65549,
   "match": "False Bay, City of Cape Town, Western Cape, South Africa"
  },
+ "Fernkloof Nature Reserve": {
+  "lat": -34.3913,
+  "lon": 19.27979,
+  "match": "Fernkloof Nature Reserve, Hermanus, Overstrand Local Municipality, Overberg District Municipality, Western Cape, South Africa"
+ },
  "Firdale Avenue, Gardens": {
   "lat": -33.93616,
   "lon": 18.40226,
@@ -718,6 +723,11 @@
   "lat": -33.97339,
   "lon": 18.46918,
   "match": "Newlands Cricket Ground, 146, Campground Road, Newlands, Cape Town, City of Cape Town, Western Cape, 7780, South Africa"
+ },
+ "Newlands Swimming Pool": {
+  "lat": -33.97313,
+  "lon": 18.46383,
+  "match": "Newlands Swimming Pool, Liesbeel Trail, Newlands, Cape Town, City of Cape Town, Western Cape, 7700, South Africa"
  },
  "Nyanga": {
   "lat": -33.99297,

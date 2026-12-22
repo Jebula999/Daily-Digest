@@ -1,0 +1,100 @@
+{
+ "day": "12-29",
+ "south_africa": [
+  {
+   "year": 1983,
+   "title": "Commodore Dieter Gerhardt and his wife are sentenced to life imprisonment",
+   "text": "Commodore Dieter Gerhardt, the former commanding officer of the Simonstown naval base, and his second wife Ruth Gerhardt, were sentenced to life imprisonment and ten years' imprisonment respectively,…",
+   "url": "https://sahistory.org.za/dated-event/commodore-dieter-gerhardt-and-his-wife-are-sentenced-life-imprisonment",
+   "cape_town": true
+  },
+  {
+   "year": 1895,
+   "title": "Jameson Raid starts",
+   "text": "Leander Starr Jameson led a group of about six hundred men of the Mashonaland Mounted Police from Bechuanaland (now Botswana) over the border of the Zuid-Afrikaansche Republiek (also called Republic…",
+   "url": "https://sahistory.org.za/dated-event/jameson-raid-starts",
+   "cape_town": false
+  },
+  {
+   "year": 1948,
+   "title": "Rev. Michael Scott besiege the UN for justice regarding Herero people",
+   "text": "On 29 December 1948, a well known human rights activist Rev. Michael Guthrie Scott, who lived in South Africa, besieged the United Nations(UN) for justice regarding 30 000 Herero people who had had…",
+   "url": "https://sahistory.org.za/dated-event/rev-michael-scott-besiege-un-justice-regarding-herero-people",
+   "cape_town": false
+  },
+  {
+   "year": 1953,
+   "title": "Alan Charles Rusbridger, editor of The Guardian is born",
+   "text": "Alan Charles Rusbridger is an English journalist and editor of The Guardian newspaper. He was born in Northern Rodesia (Now Zambia) to English parents. The family moved back to Britain when…",
+   "url": "https://sahistory.org.za/dated-event/alan-charles-rusbridger-editor-guardian-born",
+   "cape_town": false
+  },
+  {
+   "year": 1976,
+   "title": "Minister introduces free and compulsory education",
+   "text": "The Minister of Bantu Education M.C. Botha announced that the government moved towards the introduction of free and compulsory education for Black pupils. This was the fifth concession to Black…",
+   "url": "https://sahistory.org.za/dated-event/minister-introduces-free-and-compulsory-education",
+   "cape_town": false
+  },
+  {
+   "year": 1978,
+   "title": "Rev. Allan Hendrickse is elected leader of the Coloured Labour Party",
+   "text": "Rev. Allan Hendrickse was elected leader of the Coloured Labour Party of South Africa at its thirteenth Congress in Bloemfontein. The party declared its support for the banned African National…",
+   "url": "https://sahistory.org.za/dated-event/rev-allan-hendrickse-elected-leader-coloured-labour-party",
+   "cape_town": false
+  },
+  {
+   "year": 1980,
+   "title": "Justice Coetzee refuses to lift banishment on four Black newspapers",
+   "text": "In the Rand Supreme Court, Justice Coetzee, refused to lift the banning order on four Black newspapers, the Post Transvaal, Saturday Post, Sunday Post and the Sowetan. In additon, the security…",
+   "url": "https://sahistory.org.za/dated-event/justice-coetzee-refuses-lift-banishment-four-black-newspapers",
+   "cape_town": false
+  },
+  {
+   "year": 1981,
+   "title": "Winnie is served with Banning Order",
+   "text": "Winnie Mandela was banned for another five years and continued to be banished and restricted to the small Orange Free State town of Brandfort.",
+   "url": "https://sahistory.org.za/dated-event/winnie-served-banning-order",
+   "cape_town": false
+  },
+  {
+   "year": 1992,
+   "title": "Daniel Toroitich arap Moi arap Moi wins the first multi",
+   "text": "Daniel Toroitich arap Moi was first appointed to one of the African seats in Kenya's Legislative Council in 1955. Moi then won an elected seat on the council in 1957; he and other African council…",
+   "url": "https://sahistory.org.za/dated-event/daniel-toroitich-arap-moi-arap-moi-wins-first-multi",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1812,
+   "text": "War of 1812: In a three-hour single-ship action, HMS Java was captured by USS Constitution off the coast of Brazil.",
+   "url": "https://en.wikipedia.org/wiki/War_of_1812",
+   "sa": false
+  },
+  {
+   "year": 1860,
+   "text": "To counter the French Navy's Gloire, the world's first ironclad warship, the Royal Navy launched HMS Warrior, the world's first iron-hulled armoured warship.",
+   "url": "https://en.wikipedia.org/wiki/French_Navy",
+   "sa": false
+  },
+  {
+   "year": 1890,
+   "text": "Sioux Wars: The United States Army killed 250 to 300 Lakota men, women and children at the Wounded Knee Massacre, beginning the Ghost Dance War.",
+   "url": "https://en.wikipedia.org/wiki/Sioux_Wars",
+   "sa": false
+  },
+  {
+   "year": 1928,
+   "text": "The Northern Expedition, a military campaign by the National Revolutionary Army of the Kuomintang, ended with the complete control of the Republic of China.",
+   "url": "https://en.wikipedia.org/wiki/Northern_Expedition",
+   "sa": false
+  },
+  {
+   "year": 1959,
+   "text": "American physicist Richard Feynman gave a speech entitled \"There's Plenty of Room at the Bottom\" at Caltech, anticipating the field of nanotechnology.",
+   "url": "https://en.wikipedia.org/wiki/Richard_Feynman",
+   "sa": false
+  }
+ ]
+}
