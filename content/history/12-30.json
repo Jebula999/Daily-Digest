@@ -1,0 +1,79 @@
+{
+ "day": "12-30",
+ "south_africa": [
+  {
+   "year": 1875,
+   "title": "Adam Kok III is killed in an accident",
+   "text": "Adam Kok III, founder and chief of Griqualand East, was killed in an accident when he fell from his buggy. The Cape Colonial government unilaterally annexed Griqualand East in 1874 as result of…",
+   "url": "https://sahistory.org.za/dated-event/adam-kok-iii-killed-accident",
+   "cape_town": true
+  },
+  {
+   "year": 1831,
+   "title": "The first edition of the Graham’s Town Journal, mouthpiece of the Eastern Frontier settlers, is published",
+   "text": "The Gramstown Journal, one of South Africa's important and influential early newspapers, ran from 1831- 1920. From its early days its editorial slant voiced the interests of English settlers in the…",
+   "url": "https://sahistory.org.za/dated-event/first-edition-grahams-town-journal-mouthpiece-eastern-frontier-settlers-published",
+   "cape_town": false
+  },
+  {
+   "year": 1932,
+   "title": "Daisy de Melker is hung for poisoning her two husbands and her son.",
+   "text": "Daisy De Melker was a nurse believed to marry men, only to kill them for financial gain. She married three times and killed two of her husbands and her son. All the men she married were plumbers and,…",
+   "url": "https://sahistory.org.za/dated-event/daisy-de-melker-hung-poisoning-her-two-husbands-and-her-son",
+   "cape_town": false
+  },
+  {
+   "year": 1935,
+   "title": "Omar Bongo, former president of Gabon is born",
+   "text": "Born Alhaji Omar Bongo Ondimba, he was president of Gabon for 41 years, making him one of the longest serving non-monarch rulers in the world. In 1990, under intense pressure from its citizens, Gabon…",
+   "url": "https://sahistory.org.za/dated-event/omar-bongo-former-president-gabon-born",
+   "cape_town": false
+  },
+  {
+   "year": 1969,
+   "title": "The International Monetary Fund buys gold from SA",
+   "text": "The International Monetary Fund announces that it will agree to purchase gold from South Africa, subject to certain conditions. The price of $35 per oz. is agreed upon. Read more on the history of…",
+   "url": "https://sahistory.org.za/dated-event/international-monetary-fund-buys-gold-sa",
+   "cape_town": false
+  },
+  {
+   "year": 1987,
+   "title": "Bantu Holomisa deposes Stella Sigcau as President of the Transkei",
+   "text": "On 30 December 1987, Major General Bantu Holomisa, commander of the Transkei Defence Force (TDF), a staunch African National Congress (ANC) activist, led a bloodless coup against the Transkei…",
+   "url": "https://sahistory.org.za/dated-event/bantu-holomisa-deposes-stella-sigcau-president-transkei",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 999,
+   "text": "In Ireland, the combined forces of Munster and Meath crushed a rebellion by Leinster and Dublin.",
+   "url": "https://en.wikipedia.org/wiki/AD_999",
+   "sa": false
+  },
+  {
+   "year": 1902,
+   "text": "The Discovery Expedition under Robert Falcon Scott attained a new Farthest South point in Antarctica.",
+   "url": "https://en.wikipedia.org/wiki/Discovery_Expedition",
+   "sa": false
+  },
+  {
+   "year": 1940,
+   "text": "The Arroyo Seco Parkway, one of the first freeways built in the U.S., connecting downtown Los Angeles with Pasadena, California, was officially dedicated.",
+   "url": "https://en.wikipedia.org/wiki/Arroyo_Seco_Parkway",
+   "sa": false
+  },
+  {
+   "year": 2005,
+   "text": "Tropical Storm Zeta became a tropical depression, making it the record-breaking 28th tropical cyclone of the 2005 Atlantic hurricane season, the most active in recorded history until 2020.",
+   "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Zeta",
+   "sa": false
+  },
+  {
+   "year": 2006,
+   "text": "Saddam Hussein, the former president of Iraq, was executed after being found guilty of crimes against humanity by the Iraqi High Tribunal.",
+   "url": "https://en.wikipedia.org/wiki/Saddam_Hussein",
+   "sa": false
+  }
+ ]
+}

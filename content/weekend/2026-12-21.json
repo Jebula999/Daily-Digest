@@ -41,6 +41,21 @@
    "blurb": "Ventriloquist Conrad Koch and Chester Missing host a family-friendly puppet talent show; check Webtickets for performance days."
   },
   {
+   "id": "78cbdca6d2",
+   "title": "Masood Boomgaard live",
+   "category": "other",
+   "start": "2026-12-21T20:00+02:00",
+   "end": "2026-12-27T21:00+02:00",
+   "all_day": false,
+   "venue": "Protea Hotel Fire & Ice! Cape Town",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/401634-masood-boomgaard-live-in-cape-town-at-the-protea-hotel-fire-ice-21-27-december/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-23"
+  },
+  {
    "id": "14ebb857c5",
    "title": "Christmas Day buffet lunch",
    "category": "food",
@@ -75,6 +90,21 @@
    "sessions": [
     "2026-12-26T13:00+02:00"
    ]
+  },
+  {
+   "id": "38dc2d56ca",
+   "title": "Oh So 2000's Street Fest",
+   "category": "festivals",
+   "start": "2026-12-26T16:00+02:00",
+   "end": "2026-12-27T03:00+02:00",
+   "all_day": false,
+   "venue": "Constitution Street, Harringtons Lounge, District Nightclub",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/411933-oh-so-2000s-street-fest-boxing-day-outdoor/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-23"
   },
   {
    "id": "253e4a7990",
@@ -271,6 +301,21 @@
    "added": "2026-12-21",
    "highlight": true,
    "blurb": "Lira sings soul, funk and jazz on the lawns; the concert area opens at 16:00 and tickets include the garden from 08:00."
+  },
+  {
+   "id": "ce57a548c1",
+   "title": "Azio Clutch live",
+   "category": "other",
+   "start": "2026-12-27T19:00+02:00",
+   "end": "2026-12-28T02:00+02:00",
+   "all_day": false,
+   "venue": "The Chilli Bar",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/412132-azio-clutch-live-a-chilli-bar/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-23"
   }
  ],
  "skipped": [
@@ -297,8 +342,10 @@
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-8-onomo-hotel-cape-town-inn-on-the-square/",
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-8-onomo-waterfront/",
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-9-zeitz-mocaa-and-time-out-market-cape-town/",
+  "https://www.capetown.travel/best-wine-pairings-in-cape-town-and-the-winelands-this-summer/",
   "https://www.capetown.travel/cape-town-on-a-r250-budget/",
   "https://www.capetown.travel/museum-hopping-in-cape-town-tips-for-exploring-safely-this-summer/",
+  "https://www.capetown.travel/scenic-drives-cape-town/",
   "https://www.capetown.travel/stay-safe-on-cape-towns-trails/",
   "https://www.capetown.travel/whats-on-cape-town-jan-mar-2027/",
   "https://www.capetownetc.com/entertainment/lira-matthew-mole-simphiwe-dana-lead-kirstenbosch-summer-sunset-concerts-festive-line-up/",

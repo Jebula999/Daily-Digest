@@ -972,6 +972,11 @@
   "lon": 18.45934,
   "match": "St James Beach, Cape Town Ward 64, City of Cape Town, Western Cape, South Africa"
  },
+ "St James Tidal Pool": {
+  "lat": -34.11873,
+  "lon": 18.45955,
+  "match": "St James Tidal Pool, Main Road, St. James, City of Cape Town, Western Cape, 7990, South Africa"
+ },
  "St James Tidal Pool, St James": {
   "lat": -34.11873,
   "lon": 18.45955,

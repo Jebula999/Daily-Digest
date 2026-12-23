@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-23",
+ "loadshedding": {
+  "stage": 0,
+  "label": "No load-shedding",
+  "source": "Eskom",
+  "url": "https://loadshedding.eskom.co.za/"
+ },
+ "weather": {
+  "min": 15,
+  "max": 22,
+  "rain_mm": 0.0,
+  "rain_chance": 24,
+  "wind_kmh": 35,
+  "gust_kmh": 102,
+  "wind_deg": 143,
+  "wind_from": "SE",
+  "uv": 10,
+  "code": 3,
+  "source": "Open-Meteo"
+ },
+ "meetings": []
+}
