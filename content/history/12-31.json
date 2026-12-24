@@ -1,0 +1,72 @@
+{
+ "day": "12-31",
+ "south_africa": [
+  {
+   "year": 1851,
+   "title": "Frederick Courteney Selous, traveller, hunter, writer and naturalist is born 31 December 1959 Final evacuation of Sophiatown by black residents",
+   "text": "Forced removals from Sophiatown had started in 1955 and by 1963 the demolition of the existing houses started. The area was reassigned to White residents and called Triomf (meaning triumph). Click…",
+   "url": "https://sahistory.org.za/dated-event/frederick-courteney-selous-traveller-hunter-writer-and-naturalist-born",
+   "cape_town": false
+  },
+  {
+   "year": 1980,
+   "title": "Léopold Sédar Senghor resigns after twenty years as Senegalese president.",
+   "text": "Léopold Sédar Senghor was a poet and writer who later became president of Senegal. He was educated in Paris where he got acquainted with Aimé Césaire. After his studies, Senghor remained in Paris…",
+   "url": "https://sahistory.org.za/dated-event/leopold-sedar-senghor-resigns-after-twenty-years-senegalese-president",
+   "cape_town": false
+  },
+  {
+   "year": 1986,
+   "title": "The Esso Oil Company closes its business in South Africa",
+   "text": "Esso South Africa withdrew business from South Africa on 31 December 1986. The country was at the height of political conflict and violence that made it hard for most foreign companies to remain…",
+   "url": "https://sahistory.org.za/dated-event/esso-oil-company-closes-its-business-south-africa",
+   "cape_town": false
+  },
+  {
+   "year": 1989,
+   "title": "Ex-mutineers consider resigning from the ANC",
+   "text": "On 31 December 1989, ex-mutineers in exile considered resigning from the African National Congress (ANC). This came after the suppression of political and cultural renewal by the ANC and the…",
+   "url": "https://sahistory.org.za/dated-event/ex-mutineers-consider-resigning-anc",
+   "cape_town": false
+  },
+  {
+   "year": 2003,
+   "title": "Eight British tourists are killed",
+   "text": "Eight British tourists, five men and three women, were killed on their way to the Royal Natal National Park when their bus swerved to avoid a pedestrian on the R74 between Harrismith and Bergville…",
+   "url": "https://sahistory.org.za/dated-event/eight-british-tourists-are-killed",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1759,
+   "text": "Arthur Guinness signed a 9,000-year lease at £45 per annum to the St. James's Gate Brewery in Dublin to begin brewing a stout, Guinness.",
+   "url": "https://en.wikipedia.org/wiki/Arthur_Guinness",
+   "sa": false
+  },
+  {
+   "year": 1862,
+   "text": "The Battle of Stones River in Murfreesboro, Tennessee, began with an engagement in which both sides would suffer their highest casualty rates in the American Civil War.",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Stones_River",
+   "sa": false
+  },
+  {
+   "year": 1950,
+   "text": "Korean War: North Korean troops attacked United Nations forces in the first of two battles at Wonju.",
+   "url": "https://en.wikipedia.org/wiki/Korean_War",
+   "sa": false
+  },
+  {
+   "year": 1972,
+   "text": "Puerto Rican baseball player Roberto Clemente died in a plane crash en route to deliver aid to victims of that year's Nicaragua earthquake.",
+   "url": "https://en.wikipedia.org/wiki/Roberto_Clemente",
+   "sa": false
+  },
+  {
+   "year": 1993,
+   "text": "Brandon Teena, an American trans man, was raped and murdered in Humboldt, Nebraska; his death led to increased lobbying for hate crime laws in the United States.",
+   "url": "https://en.wikipedia.org/wiki/Brandon_Teena",
+   "sa": false
+  }
+ ]
+}
