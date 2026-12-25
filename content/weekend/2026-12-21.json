@@ -74,6 +74,21 @@
    ]
   },
   {
+   "id": "bd992908ec",
+   "title": "Ho! Ho! Ho! Christmas party",
+   "category": "other",
+   "start": "2026-12-25T19:00+02:00",
+   "end": "2026-12-26T02:00+02:00",
+   "all_day": false,
+   "venue": "Hearty / The Old Biscuit Mill",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/412911-ho-ho-ho-christmas-party/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-25"
+  },
+  {
    "id": "66cf7ba64b",
    "title": "Altitude Birthday Festival",
    "category": "festivals",
@@ -323,6 +338,11 @@
    "id": "d2cff1040a",
    "title": "Boschendal Christmas Lunch",
    "reason": "Christmas Day fully booked; other sitting is Thursday, outside the weekend"
+  },
+  {
+   "id": "91b4d18081",
+   "title": "Roan Ash live in Plettenberg Bay",
+   "reason": "Plettenberg Bay is outside the metro and Winelands"
   }
  ],
  "articles_seen": [
@@ -347,6 +367,7 @@
   "https://www.capetown.travel/museum-hopping-in-cape-town-tips-for-exploring-safely-this-summer/",
   "https://www.capetown.travel/scenic-drives-cape-town/",
   "https://www.capetown.travel/stay-safe-on-cape-towns-trails/",
+  "https://www.capetown.travel/steenberg-hotel-spa-unveils-refurbished-rooms-in-cape-town/",
   "https://www.capetown.travel/whats-on-cape-town-jan-mar-2027/",
   "https://www.capetownetc.com/entertainment/lira-matthew-mole-simphiwe-dana-lead-kirstenbosch-summer-sunset-concerts-festive-line-up/",
   "https://www.capetownetc.com/events/cape-town-events-this-weekend-december-2026/",

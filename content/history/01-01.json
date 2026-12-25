@@ -1,0 +1,100 @@
+{
+ "day": "01-01",
+ "south_africa": [
+  {
+   "year": 1895,
+   "title": "C. Lindenberg Letty, botanical artist, is born",
+   "text": "Cynthia Lindenberg Letty was born in Standerton, in the old Transvaal Province in 1895. She was the eldest of five children. At the outbreak of the South African War in 1899, the family moved to…",
+   "url": "https://sahistory.org.za/dated-event/c-lindenberg-letty-botanical-artist-born",
+   "cape_town": false
+  },
+  {
+   "year": 1906,
+   "title": "Dr Benedict Wallet Vilakazi born",
+   "text": "Dr Benedict Vilakazi, poet and writer, is born in Groutville, KwaZulu Natal, home to Nobel Peace Prize winner, Chief Albert Luthuli. He was the first Black South African to receive a Doctorate in…",
+   "url": "https://sahistory.org.za/dated-event/dr-benedict-wallet-vilakazi-born",
+   "cape_town": false
+  },
+  {
+   "year": 1922,
+   "title": "Coal Miners Strike on the Rand",
+   "text": "On this day Transvaal coal miners embarked on a strike because of a wage cut of 5 percent per shift. On 10 January 1922 White mine workers on the Rand gold mines followed their example, because they…",
+   "url": "https://sahistory.org.za/dated-event/coal-miners-strike-rand",
+   "cape_town": false
+  },
+  {
+   "year": 1948,
+   "title": "Zakes Mda was born on this day",
+   "text": "The novelist, playwright, poet and academic is born on this day in the Eastern Cape.[1] End Notes [1]Zakes Mda, http://openbookfestival.co.za/authors/zakes-mda/ (7 March 2017). ↵",
+   "url": "https://sahistory.org.za/dated-event/zakes-mda-was-born-day",
+   "cape_town": false
+  },
+  {
+   "year": 1970,
+   "title": "old Indian flower seller is fined for trading in a racially restricted area",
+   "text": "A 17 year-old Indian flower seller was fined R24 or 60 days in prison for breaking the municipal by-laws. The young man was charged on 29 counts for resisting moving after every 20 minutes, failing…",
+   "url": "https://sahistory.org.za/dated-event/old-indian-flower-seller-fined-trading-racially-restricted-area",
+   "cape_town": false
+  },
+  {
+   "year": 1972,
+   "title": "Policewomen are enlisted as full members of South African Police Force for the first time.",
+   "text": "On 1 January 1972, for the first time in the history of the South African Police (SAP), policewomen were enlisted as 'full members of the force'. Two white women were appointed as commanders of the…",
+   "url": "https://sahistory.org.za/dated-event/policewomen-are-enlisted-full-members-south-african-police-force-first-time",
+   "cape_town": false
+  },
+  {
+   "year": 1986,
+   "title": "South Africa closes its borders with Lesotho",
+   "text": "On 1 January 1986 the South African Government closed its borders with Lesotho, cutting off fundamental food and fuel supplies. The relationship of the South African and Lesotho in the 1970s and…",
+   "url": "https://sahistory.org.za/dated-event/south-africa-closes-its-borders-lesotho",
+   "cape_town": false
+  },
+  {
+   "year": 1999,
+   "title": "The Defence Special Tribunal Act becomes effective",
+   "text": "The Defence Special Tribunal Act, No 81 of 1998, providing for the expeditious adjudication of disputes concerning military institutions and the rationalisation process of the Department of Defence,…",
+   "url": "https://sahistory.org.za/dated-event/defence-special-tribunal-act-becomes-effective",
+   "cape_town": false
+  },
+  {
+   "year": 2007,
+   "title": "Professor Roland Levinsky, world leading researcher in biomedicine dies",
+   "text": "Professor Roland Levinsky, of the University of Plymouth, was born in South Africa to a British mother and Jewish father on 16 October 1943. His father was born in the Lethuania/Poland area and had…",
+   "url": "https://sahistory.org.za/dated-event/professor-roland-levinsky-world-leading-researcher-biomedicine-dies",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1068,
+   "text": "Having been pardoned by Eudokia Makrembolitissa, the regent of the Byzantine Empire, for attempting to usurp the throne, Romanos IV Diogenes married her to become Byzantine emperor.",
+   "url": "https://en.wikipedia.org/wiki/Eudokia_Makrembolitissa",
+   "sa": false
+  },
+  {
+   "year": 1785,
+   "text": "The Times began publication in London as The Daily Universal Register.",
+   "url": "https://en.wikipedia.org/wiki/The_Times",
+   "sa": false
+  },
+  {
+   "year": 1892,
+   "text": "The immigration station on Ellis Island in New York Harbor opened, and would process almost 12 million immigrants to the United States over the course of its existence.",
+   "url": "https://en.wikipedia.org/wiki/Ellis_Island",
+   "sa": false
+  },
+  {
+   "year": 1945,
+   "text": "Second World War: The Luftwaffe launched Operation Bodenplatte in an attempt to cripple Allied air forces in the Low Countries.",
+   "url": "https://en.wikipedia.org/wiki/World_War_II",
+   "sa": false
+  },
+  {
+   "year": 1995,
+   "text": "The World Trade Organization, the international organization designed to supervise and liberalize international trade, came into being, replacing the General Agreement on Tariffs and Trade.",
+   "url": "https://en.wikipedia.org/wiki/World_Trade_Organization",
+   "sa": false
+  }
+ ]
+}

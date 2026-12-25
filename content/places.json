@@ -266,6 +266,11 @@
   "lon": 18.50795,
   "match": "Daniell Road, Sanddrift, Milnerton, City of Cape Town, Western Cape, 2251, South Africa"
  },
+ "Darling Street, Cape Town City Centre": {
+  "lat": -33.92519,
+  "lon": 18.42409,
+  "match": "Darling Street, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8001, South Africa"
+ },
  "De Kelders": {
   "lat": -34.55722,
   "lon": 19.365,
@@ -275,6 +280,11 @@
   "lat": -33.9754,
   "lon": 18.64985,
   "match": "Delft Primary School, Voorbrug Road, Voorbrug, Cape Town Ward 20, Cape Town, City of Cape Town, Western Cape, 7100, South Africa"
+ },
+ "Delft South": {
+  "lat": -33.99103,
+  "lon": 18.63354,
+  "match": "Delft South, Cape Town Ward 106, City of Cape Town, Western Cape, 7100, South Africa"
  },
  "Devil's Peak": {
   "lat": -33.95461,
@@ -396,15 +406,30 @@
   "lon": 18.4248,
   "match": "Grand Parade, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, South Africa"
  },
+ "Granger Bay": {
+  "lat": -33.90167,
+  "lon": 18.41917,
+  "match": "Granger Bay, Cape Town, Western Cape, South Africa"
+ },
  "Grassy Park": {
   "lat": -34.04513,
   "lon": 18.50325,
   "match": "Grassy Park, Cape Town, City of Cape Town, Western Cape, South Africa"
  },
+ "Green Point": {
+  "lat": -33.90426,
+  "lon": 18.40597,
+  "match": "Green Point, Cape Town, City of Cape Town, Western Cape, South Africa"
+ },
  "Greenmarket Square": {
   "lat": -33.92271,
   "lon": 18.42008,
   "match": "Greenmarket Square, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8001, South Africa"
+ },
+ "Groote Schuur Hospital": {
+  "lat": -33.94117,
+  "lon": 18.46262,
+  "match": "Groote Schuur Hospital, Main Road, Cape Town Ward 57, Cape Town, City of Cape Town, Western Cape, 7937, South Africa"
  },
  "Gugulethu": {
   "lat": -33.97304,
