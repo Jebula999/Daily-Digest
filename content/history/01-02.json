@@ -1,0 +1,86 @@
+{
+ "day": "01-02",
+ "south_africa": [
+  {
+   "year": 1666,
+   "title": "The four corner stones of the castle (Kasteel de Goede Hoop) at the Cape are laid",
+   "text": "On 2 January 1666 the four corner stones of the Castle of Good Hope (Kasteel van Goede Hoop) at the Cape were laid by Zacharias Wagenaer, Johan van Arckel, Gabbema and Lacus, the structure was…",
+   "url": "https://sahistory.org.za/dated-event/four-corner-stones-castle-kasteel-de-goede-hoop-cape-are-laid",
+   "cape_town": true
+  },
+  {
+   "year": 1968,
+   "title": "Dr Chris Barnard performs second heart transplant at Groote Schuur Hospital",
+   "text": "Renowned surgeon, Dr Chris Barnard, performed his second heart transplant operation at Groote Schuur Hospital a month after his first transplant. Hamilton Naki was part of the team that assisted him…",
+   "url": "https://sahistory.org.za/dated-event/dr-chris-barnard-performs-second-heart-transplant-groote-schuur-hospital",
+   "cape_town": true
+  },
+  {
+   "year": 1837,
+   "title": "Voortrekker leaders punish Mzilikazi 2 January 1950 Richard Mzamane Mabaso is born",
+   "text": "South African artist, Richard Mzamane Mabaso, is born in Alexandra, Johannesburg. He started drawing and carving without any instruction and worked for a variety of firms until 1985, when he became a…",
+   "url": "https://sahistory.org.za/dated-event/voortrekker-leaders-punish-mzilikazi",
+   "cape_town": false
+  },
+  {
+   "year": 1964,
+   "title": "Kwame Nkrumah, the first President of independent Ghana escapes 5th assassination attempt",
+   "text": "On 2 January 1964, Kwame Nkrumah, first Ghanaian President survived fifth assassination attempt. Shortly thereafter, he declared Ghana a one party state. During the same year Nkrumah forced a…",
+   "url": "https://sahistory.org.za/dated-event/kwame-nkrumah-first-president-independent-ghana-escapes-5th-assassination-attempt",
+   "cape_town": false
+  },
+  {
+   "year": 1967,
+   "title": "Former Springbok rugby captain, Franscois Pienaar, is born",
+   "text": "On 02 January 1969, Jacobus Francois Pienaar was born in Vereeniging,Transvaal (now known as Gauteng Province). Born into a working class Afrikaner family, he captained the South African national…",
+   "url": "https://sahistory.org.za/dated-event/former-springbok-rugby-captain-franscois-pienaar-born",
+   "cape_town": false
+  },
+  {
+   "year": 1985,
+   "title": "Moses Madiba dies in Seshego, Limpopo",
+   "text": "Moses Josiah Madiba, author, educationist and first Black chancellor of the University of the North, died in Seshego, Pietersburg (now Polokwane) district. He was a protagonist of mother tongue…",
+   "url": "https://sahistory.org.za/dated-event/moses-madiba-dies-seshego-limpopo",
+   "cape_town": false
+  },
+  {
+   "year": 2005,
+   "title": "Six SA Tsunami survivors arrive at Lanseria",
+   "text": "Six injured South African survivors of the tsunami in Thailand arrived at Lanseria airport on board a rescue flight from Bangkok. The tsunamis were set off a week previously by a massive earthquake…",
+   "url": "https://sahistory.org.za/dated-event/six-sa-tsunami-survivors-arrive-lanseria",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 533,
+   "text": "Mercurius, a Roman priest, was elected Pope John II; he was likely the first pope to adopt a new name upon elevation to the papacy.",
+   "url": "https://en.wikipedia.org/wiki/Pope_John_II",
+   "sa": false
+  },
+  {
+   "year": 1860,
+   "text": "The putative discovery of the planet Vulcan was announced at a meeting at the French Academy of Sciences in Paris.",
+   "url": "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)",
+   "sa": false
+  },
+  {
+   "year": 1941,
+   "text": "Second World War: Llandaff Cathedral in Cardiff, Wales, was severely damaged by German bombing during the Cardiff Blitz.",
+   "url": "https://en.wikipedia.org/wiki/World_War_II",
+   "sa": false
+  },
+  {
+   "year": 1963,
+   "text": "Vietnam War: The Viet Cong won its first major victory at the Battle of Ap Bac.",
+   "url": "https://en.wikipedia.org/wiki/Vietnam_War",
+   "sa": false
+  },
+  {
+   "year": 2004,
+   "text": "The Stardust space probe flew by the comet Wild 2 and collected particle samples from its coma, which were later returned to Earth.",
+   "url": "https://en.wikipedia.org/wiki/Stardust_(spacecraft)",
+   "sa": false
+  }
+ ]
+}
