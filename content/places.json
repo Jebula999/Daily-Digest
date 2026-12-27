@@ -683,6 +683,11 @@
   "match": "Manenberg, Cape Town, City of Cape Town, Western Cape, South Africa"
  },
  "Marikana, Philippi": null,
+ "Mbekweni, Paarl": {
+  "lat": -33.67412,
+  "lon": 18.9855,
+  "match": "Mbekweni, Drommedaris Street, Drakenstein Ward 6, Wellington, Drakenstein Local Municipality, Cape Winelands District Municipality, Western Cape, 7654, South Africa"
+ },
  "Melkbosstrand": {
   "lat": -33.72222,
   "lon": 18.44583,
@@ -759,6 +764,8 @@
   "lon": 18.46383,
   "match": "Newlands Swimming Pool, Liesbeel Trail, Newlands, Cape Town, City of Cape Town, Western Cape, 7700, South Africa"
  },
+ "Nieuwedrift Cemetery, Paarl": null,
+ "Nieuwedrift, Paarl": null,
  "Nyanga": {
   "lat": -33.99297,
   "lon": 18.55989,
@@ -783,6 +790,11 @@
   "lat": -33.91405,
   "lon": 18.47119,
   "match": "Paarden Eiland, Cape Town, City of Cape Town, Western Cape, South Africa"
+ },
+ "Paarl": {
+  "lat": -33.92272,
+  "lon": 18.52331,
+  "match": "Paarl Rock, Spine Boulevard, Goodwood, Cape Town, City of Cape Town, Western Cape, 7405, South Africa"
  },
  "Pallotti Road, Airport Industria": {
   "lat": -33.96317,

@@ -1,0 +1,79 @@
+{
+ "day": "01-03",
+ "south_africa": [
+  {
+   "year": 1892,
+   "title": "JRR Tolkien born in Bloemfontein",
+   "text": "J.R.R. Tolkien was born in Bloemfontein, Orange Free State. His parents, Mabel and Arthur Tolkien, were British but worked in a bank in South Africa. He was a sickly child, so he and his mother and…",
+   "url": "https://sahistory.org.za/dated-event/jrr-tolkien-born-bloemfontein",
+   "cape_town": false
+  },
+  {
+   "year": 1980,
+   "title": "Author of the book, Born Free, Joy Adamson, is killed",
+   "text": "Author of the book Born Freeand naturalist, Joy Adamson died under mysterious circumstances in a Kenyan bush. Initially it was reported that she was attacked to death in the bush by a lion, but…",
+   "url": "https://sahistory.org.za/dated-event/author-book-born-free-joy-adamson-killed",
+   "cape_town": false
+  },
+  {
+   "year": 1987,
+   "title": "Rev Allan Hendrikse and 150 Supporters Swim at a Whites Only Beach in Port Elizabeth.",
+   "text": "Labour Party Leader, Reverend Allan Hendrikse, who is known for voicing his disagreement with the government publicly despite being part of P W Botha's cabinet, swimed at a \"Whites-only\" beach in…",
+   "url": "https://sahistory.org.za/dated-event/rev-allan-hendrikse-and-150-supporters-swim-whites-only-beach-port-elizabeth",
+   "cape_town": false
+  },
+  {
+   "year": 1993,
+   "title": "Joseph Skosana is killed 3 January 1994 Millions Regain SA citizenship",
+   "text": "Restoration of South African citizenship, announced on 15 December 1993 by the South African parliament led by President F.W. de Klerk, became effective four months before the first South Africa non…",
+   "url": "https://sahistory.org.za/dated-event/joseph-skosana-killed",
+   "cape_town": false
+  },
+  {
+   "year": 2005,
+   "title": "The SA department of foreign affairs announces that the bodies of two South Africans have been found in Thailand",
+   "text": "It is estimated that 11 South Africans lost their lives during the devastating Tsunami that lashed large parts of Indian Ocean countries in 2004. By late January 2005, 4 South Africans remained…",
+   "url": "https://sahistory.org.za/dated-event/sa-department-foreign-affairs-announces-bodies-two-south-africans-have-been-found",
+   "cape_town": false
+  },
+  {
+   "year": 2008,
+   "title": "Mlungisi Sisulu dies.",
+   "text": "On 3 January 2008 Mlungisi Sisulu, the grandson of Walter Sisulu died in London from Cerebral Malaria. Sisulu, better known as Lungi, was born on 20 August 1966 in Moscow to Max Sisulu and Mercy…",
+   "url": "https://sahistory.org.za/dated-event/mlungisi-sisulu-dies",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 250,
+   "text": "Decius ordered all people in the Roman Empire (except Jews) to perform a sacrifice to the Roman gods, resulting in widespread persecution of Christians.",
+   "url": "https://en.wikipedia.org/wiki/Decius",
+   "sa": false
+  },
+  {
+   "year": 1777,
+   "text": "American Revolutionary War: American forces commanded by George Washington defeated British troops at the Battle of Princeton.",
+   "url": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+   "sa": false
+  },
+  {
+   "year": 1920,
+   "text": "A magnitude 6.4 earthquake struck the Mexican states Puebla and Veracruz, killing mor than 640 people.",
+   "url": "https://en.wikipedia.org/wiki/1920_Xalapa_earthquake",
+   "sa": false
+  },
+  {
+   "year": 1961,
+   "text": "All 25 people on board Aero Flight 311 died in Finland's worst civilian air accident when the aircraft crashed near Kvevlax.",
+   "url": "https://en.wikipedia.org/wiki/Aero_Flight_311",
+   "sa": false
+  },
+  {
+   "year": 2002,
+   "text": "Second Intifada: Israeli forces seized MV Karine A, which was carrying 50 tons of smuggled weapons on behalf of the Palestinian Authority.",
+   "url": "https://en.wikipedia.org/wiki/Second_Intifada",
+   "sa": false
+  }
+ ]
+}
