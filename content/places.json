@@ -749,6 +749,11 @@
   "lon": 18.42252,
   "match": "Nelson Mandela Gateway to Robben Island, Jetty 1, Foreshore, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8001, South Africa"
  },
+ "Newfields, Cape Town": {
+  "lat": -33.98517,
+  "lon": 18.53324,
+  "match": "Newfields, Cape Town, City of Cape Town, Western Cape, South Africa"
+ },
  "Newlands": {
   "lat": -33.97428,
   "lon": 18.4573,
@@ -773,6 +778,11 @@
   "lat": -33.93694,
   "lon": 18.46833,
   "match": "Observatory, Cape Town, City of Cape Town, Western Cape, South Africa"
+ },
+ "Old Harbour, Hermanus": {
+  "lat": -34.42016,
+  "lon": 19.24381,
+  "match": "Old Harbour Museum, Cliff Path, Overstrand Ward 3, Hermanus, Overstrand Local Municipality, Overberg District Municipality, Western Cape, 7200, South Africa"
  },
  "Old Oak Road, Bellville": {
   "lat": -33.87268,
@@ -844,6 +854,11 @@
   "lat": -33.93167,
   "lon": 18.51278,
   "match": "Pinelands, Cape Town, City of Cape Town, Western Cape, South Africa"
+ },
+ "Platteklip Gorge": {
+  "lat": -33.96019,
+  "lon": 18.41153,
+  "match": "Platteklip Gorge, Cape Town Ward 77, Cape Town, City of Cape Town, Western Cape, South Africa"
  },
  "Pollsmoor Prison": {
   "lat": -34.06951,
@@ -981,6 +996,11 @@
   "lat": -34.02305,
   "lon": 18.66632,
   "match": "Nonqubela (Site B), Cape Town Ward 89, Khayelitsha, City of Cape Town, Western Cape, 7783, South Africa"
+ },
+ "Somerset Road, Green Point": {
+  "lat": -33.91196,
+  "lon": 18.41612,
+  "match": "Somerset Road, Cape Town Ward 115, Cape Town, City of Cape Town, Western Cape, 8005, South Africa"
  },
  "Somerset West": {
   "lat": -34.06797,

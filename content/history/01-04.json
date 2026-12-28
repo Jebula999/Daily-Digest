@@ -1,0 +1,86 @@
+{
+ "day": "01-04",
+ "south_africa": [
+  {
+   "year": 1953,
+   "title": "Protest against pass laws in Langa",
+   "text": "Hundreds of Blacks assembled in the Langa township outside Cape Town to protest against new pass laws. Delivering a fiery speech to the crowd Dora Tamana, a member of the ANC Women's League and later…",
+   "url": "https://sahistory.org.za/dated-event/protest-against-pass-laws-langa",
+   "cape_town": true
+  },
+  {
+   "year": 1893,
+   "title": "Raymond Arthur Dart is born",
+   "text": "Anthropologist, Professor Raymond Arthur Dart, is born in Brisbane, Australia. Raymond Dart discovered the Taung Child skull fossil near Taung in North West, South Africa.In 1922, Dart became the…",
+   "url": "https://sahistory.org.za/dated-event/raymond-arthur-dart-born",
+   "cape_town": false
+  },
+  {
+   "year": 1917,
+   "title": "Frederick Courteney Selous, traveller, hunter, writer and naturalist dies in Beho-Beho, Tanganyika. He came to Southern Africa",
+   "text": "British explorer, officer, hunter, and conservationist Frederick Courtney Selous came to South Africa at the age of nineteen in 1871. Inspired by the writings of explorers such as Dr. David…",
+   "url": "https://sahistory.org.za/dated-event/frederick-courteney-selous-traveller-hunter-writer-and-naturalist-dies-beho-beho",
+   "cape_town": false
+  },
+  {
+   "year": 1948,
+   "title": "The Flag of the Union of South Africa is hoisted on Prince Edward Island",
+   "text": "On 4 January 1948, the National Flag of the Union of South Africa was hoisted on Prince Edward Island. Prince Edward Island is one of two Islands annexed by South African which includes Marion Island…",
+   "url": "https://sahistory.org.za/dated-event/flag-union-south-africa-hoisted-prince-edward-island",
+   "cape_town": false
+  },
+  {
+   "year": 1969,
+   "title": "Morocco reclaims its long lost region of Sidi Ifni from Spain",
+   "text": "On 4 January 1969 an agreement to return Sidi Ifni to Morocco was signed between Spain and Morocco. One of the terms of the agreement was the awarding of fishing rights to Spain, off Morocco's…",
+   "url": "https://sahistory.org.za/dated-event/morocco-reclaims-its-long-lost-region-sidi-ifni-spain",
+   "cape_town": false
+  },
+  {
+   "year": 1978,
+   "title": "Daniel Arap Moi is elected President of Kenya",
+   "text": "Daniel Arap Moi was elected President of Kenya in what would be his twentieth year in office since his swearing in, in 1978 following the death of Mzee Jomo Kenyatta.",
+   "url": "https://sahistory.org.za/dated-event/daniel-arap-moi-elected-president-kenya",
+   "cape_town": false
+  },
+  {
+   "year": 1983,
+   "title": "The Labour Party (LP) adopts a resolution to represent the Coloured community",
+   "text": "At its annual conference held in Eshowe, Natal, the Labour Party (LP) adopted a resolution stating that it seeks to represent the Coloured community in a restructured Parliament. The resolution was…",
+   "url": "https://sahistory.org.za/dated-event/labour-party-lp-adopts-resolution-represent-coloured-community",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1698,
+   "text": "Most of London's Palace of Whitehall, the main residence of English monarchs since 1530, was destroyed by fire.",
+   "url": "https://en.wikipedia.org/wiki/Palace_of_Whitehall",
+   "sa": false
+  },
+  {
+   "year": 1853,
+   "text": "Solomon Northup regained his freedom after having been sold into slavery in the American South; his memoir Twelve Years a Slave later became a bestseller.",
+   "url": "https://en.wikipedia.org/wiki/Solomon_Northup",
+   "sa": false
+  },
+  {
+   "year": 1951,
+   "text": "Korean War: Chinese and North Korean troops captured Seoul from United Nations forces.",
+   "url": "https://en.wikipedia.org/wiki/Korean_War",
+   "sa": false
+  },
+  {
+   "year": 1973,
+   "text": "Last of the Summer Wine, the longest-running sitcom in the world, premiered as an episode of the BBC's Comedy Playhouse.",
+   "url": "https://en.wikipedia.org/wiki/Last_of_the_Summer_Wine",
+   "sa": false
+  },
+  {
+   "year": 2007,
+   "text": "Nancy Pelosi became the first female Speaker of the United States House of Representatives.",
+   "url": "https://en.wikipedia.org/wiki/Nancy_Pelosi",
+   "sa": false
+  }
+ ]
+}
