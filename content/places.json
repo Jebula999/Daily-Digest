@@ -331,6 +331,11 @@
   "lon": 18.56917,
   "match": "Elsies River, 1st Avenue, Vrijzee, Cape Town Ward 26, Parow, City of Cape Town, Western Cape, 7940, South Africa"
  },
+ "Eversdal Road, Durbanville": {
+  "lat": -33.85298,
+  "lon": 18.65038,
+  "match": "Eversdal Road, Eversdal Heights, Cape Town Ward 21, Durbanville, City of Cape Town, Western Cape, 7550, South Africa"
+ },
  "Eversdal Road, Stellenberg": {
   "lat": -33.85943,
   "lon": 18.66666,
@@ -586,6 +591,11 @@
   "lat": -33.92093,
   "lon": 18.47874,
   "match": "Koeberg Interchange, Black River Parkway, Cape Town Ward 56, Cape Town, City of Cape Town, Western Cape, 7425, South Africa"
+ },
+ "Kommetjie": {
+  "lat": -34.13986,
+  "lon": 18.32699,
+  "match": "Kommetjie, Cape Town Ward 61, City of Cape Town, Western Cape, 7976, South Africa"
  },
  "Kuyasa, Khayelitsha": {
   "lat": -34.0603,

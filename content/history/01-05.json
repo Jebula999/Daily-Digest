@@ -1,0 +1,65 @@
+{
+ "day": "01-05",
+ "south_africa": [
+  {
+   "year": 1965,
+   "title": "Mac Maharaj, Laloo Chiba, Raymond Nyanda and Andrew Masondo arrive on Robben Island prison",
+   "text": "On 5 January 1965, members of the African National Congress (ANC) Mac Maharaj, Laloo Chiba, Raymond Nyanda and Andrew Masondo arrived at Robben Island. They were all taken to B Section where their…",
+   "url": "https://sahistory.org.za/dated-event/mac-maharaj-laloo-chiba-raymond-nyanda-and-andrew-masondo-arrive-robben-island-prison",
+   "cape_town": true
+  },
+  {
+   "year": 1976,
+   "title": "Start of daily television transmissions",
+   "text": "The South African Broadcasting Corporation (SABC) started regular daily television transmissions on a single channel after seven months of trial transmissions during 1975. The service was officially…",
+   "url": "https://sahistory.org.za/dated-event/start-daily-television-transmissions",
+   "cape_town": false
+  },
+  {
+   "year": 2007,
+   "title": "Pretoria High Court Judge, Nkola Motata, is arrested",
+   "text": "In 2007, Pretoria High Court Judge Nkola Motata drove through garden wall of a house north of Johannesburg. He was found to be drunk by police and is said to have resisted arrest. The owner of the…",
+   "url": "https://sahistory.org.za/dated-event/pretoria-high-court-judge-nkola-motata-arrested",
+   "cape_town": false
+  },
+  {
+   "year": 2009,
+   "title": "The Proteas become the first South African team in history to win a Test cricket series in Australia",
+   "text": "The current South African national cricket team, The Proteas, is one of the most successful national teams in the country and the world. Their record in test cricket is quite outstanding for such a…",
+   "url": "https://sahistory.org.za/dated-event/proteas-become-first-south-african-team-history-win-test-cricket-series-australia",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1477,
+   "text": "Burgundian Wars: Charles the Bold, the Duke of Burgundy, was killed at the Battle of Nancy, eventually leading to the partition of Burgundy between the Kingdom of France and the House of Habsburg.",
+   "url": "https://en.wikipedia.org/wiki/Burgundian_Wars",
+   "sa": false
+  },
+  {
+   "year": 1869,
+   "text": "Te Kooti's War: After surviving a five-day siege in the pā at Ngātapa, Māori leader Te Kooti escaped from New Zealand's Armed Constabulary.",
+   "url": "https://en.wikipedia.org/wiki/Te_Kooti's_War",
+   "sa": false
+  },
+  {
+   "year": 1933,
+   "text": "Construction began on the Golden Gate Bridge across the Straits of the Golden Gate, the entrance to San Francisco Bay.",
+   "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+   "sa": false
+  },
+  {
+   "year": 1970,
+   "text": "A magnitude-7.1 earthquake struck Tonghai County in southern China, killing at least 10,000 people and eventually spurring the creation of the nation's largest earthquake monitoring system.",
+   "url": "https://en.wikipedia.org/wiki/1970_Tonghai_earthquake",
+   "sa": false
+  },
+  {
+   "year": 2000,
+   "text": "Sri Lankan Tamil politician Kumar Ponnambalam was killed in an assassination suspected to have been sanctioned by President Chandrika Kumaratunga.",
+   "url": "https://en.wikipedia.org/wiki/Sri_Lankan_Tamils",
+   "sa": false
+  }
+ ]
+}
