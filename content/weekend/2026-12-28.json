@@ -100,7 +100,7 @@
    "description": "",
    "added": "2026-12-28",
    "highlight": true,
-   "blurb": "About 12,000 minstrel performers are expected on a free-to-watch 1.8 km route from Dixon Street; the City was still finalising the permit on Sunday."
+   "blurb": "About 12,000 minstrel performers are expected on a free-to-watch 1.8 km route from Dixon Street; roads close from 06:00, so arrive early."
   },
   {
    "id": "4eff11a0f8",
@@ -118,6 +118,24 @@
    "added": "2026-12-28"
   },
   {
+   "id": "2d6a3ab503",
+   "title": "Arno Carstens live",
+   "category": "other",
+   "start": "2027-01-02T18:00+02:00",
+   "end": "2027-01-02T22:00+02:00",
+   "all_day": false,
+   "venue": "The Loft Houtbay",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/406880-arno-carstens-live-at-the-loft/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-30",
+   "sessions": [
+    "2027-01-02T18:00+02:00"
+   ]
+  },
+  {
    "id": "01a66ec075",
    "title": "BAZE: NWYRS Edition",
    "category": "other",
@@ -130,7 +148,28 @@
    "url": "https://www.quicket.co.za/events/413420-baze-nwyrs-edition/",
    "source": "Quicket",
    "description": "",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "sessions": [
+    "2027-01-02T18:00+02:00"
+   ]
+  },
+  {
+   "id": "ca442ecdd7",
+   "title": "The Saints: Little Forest Afterparty",
+   "category": "stage",
+   "start": "2027-01-02T20:00+02:00",
+   "end": "2027-01-03T04:00+02:00",
+   "all_day": false,
+   "venue": "Biblio",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/413736-the-saints-limited-crew-ticket-biblio-little-forest-afterparty-2-jan-3-dance-fl/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2026-12-30",
+   "sessions": [
+    "2027-01-02T20:00+02:00"
+   ]
   },
   {
    "id": "24f657826a",
@@ -265,6 +304,26 @@
    "id": "b6e1d698f3",
    "title": "LITTLE FOREST NYE FESTIVAL 2026",
    "reason": "Starts Thursday; farm location could not be confirmed as inside the metro or Winelands"
+  },
+  {
+   "id": "59291b0231",
+   "title": "New Years Summer Pool Party",
+   "reason": "New Year's Eve event on Thursday night, before the weekend"
+  },
+  {
+   "id": "2b21e503b3",
+   "title": "Kommetjie NYE Party Fisherman’s Garden",
+   "reason": "New Year's Eve event on Thursday night, before the weekend"
+  },
+  {
+   "id": "d395dc808e",
+   "title": "ANALOGUE FUTURISM CAPE TOWN NEW YEARS EVE",
+   "reason": "New Year's Eve event on Thursday night, before the weekend"
+  },
+  {
+   "id": "089b5faee2",
+   "title": "Bainskloof New Year's Hiking Retreat | 2026–2027",
+   "reason": "Multi-day private hiking retreat that starts Wednesday, not a weekend event"
   }
  ],
  "articles_seen": [
@@ -281,12 +340,14 @@
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-10-radisson-collection-hotel-waterfront-cape-town/",
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-11-va-waterfront/",
   "https://www.capetown.travel/12-days-of-summer-giveaways-day-12-the-ultimate-cape-town-experience-for-2/",
+  "https://www.capetown.travel/beat-the-summer-heat-at-these-cape-town-public-pools/",
   "https://www.capetown.travel/best-wine-pairings-in-cape-town-and-the-winelands-this-summer/",
   "https://www.capetown.travel/cape-town-on-a-r250-budget/",
   "https://www.capetown.travel/museum-hopping-in-cape-town-tips-for-exploring-safely-this-summer/",
   "https://www.capetown.travel/scenic-drives-cape-town/",
   "https://www.capetown.travel/stay-safe-on-cape-towns-trails/",
   "https://www.capetown.travel/steenberg-hotel-spa-unveils-refurbished-rooms-in-cape-town/",
+  "https://www.capetown.travel/tweede-nuwe-jaar-2027-everything-you-need-to-know/",
   "https://www.capetown.travel/whats-on-cape-town-jan-mar-2027/",
   "https://www.capetownetc.com/events/cape-town-events-this-weekend-december-2026/",
   "https://www.capetownetc.com/events/cape-town-festive-lights-switch-on-record-crowd-2026/",

@@ -1,0 +1,93 @@
+{
+ "day": "01-06",
+ "south_africa": [
+  {
+   "year": 1688,
+   "title": "A Dutch ship, the Rosenberg, carrying Huguenots, leaves for the Cape from the Netherlands",
+   "text": "The French Huguenots were refugees in the Netherlands fleeing religious persecution brought about by the ascendancy of Catholicism in France. The Edict of Nantes, passed in 1685, inspired a great…",
+   "url": "https://sahistory.org.za/dated-event/dutch-ship-rosenberg-carrying-huguenots-leaves-cape-netherlands",
+   "cape_town": true
+  },
+  {
+   "year": 1896,
+   "title": "Cecil John Rhodes is forced to resign",
+   "text": "Cecil John Rhodes, prime minister of the Cape Colony, was severely censured for his involvement in the infamous Jameson Raid and forced to resign by the British government. The raid failed because of…",
+   "url": "https://sahistory.org.za/dated-event/cecil-john-rhodes-forced-resign",
+   "cape_town": true
+  },
+  {
+   "year": 1906,
+   "title": "Walter Battiss is born in Somerset East",
+   "text": "Walter Battiss is born in Somerset East to an English Methodist family in 1906. He became one of South Africa's first and most important abstract painters. He first became interested in archaeology…",
+   "url": "https://sahistory.org.za/dated-event/walter-battiss-born-somerset-east",
+   "cape_town": false
+  },
+  {
+   "year": 1960,
+   "title": "Harold Macmillan begins his “winds of change” tour of Africa",
+   "text": "British Prime Minister Harold Macmillan began his \"winds of change\" tour of Africa in Ghana. Ghana became the first country in Sub-Sahara to gain independence in 1957, with Kwame Nkrumah as its first…",
+   "url": "https://sahistory.org.za/dated-event/harold-macmillan-begins-his-winds-change-tour-africa",
+   "cape_town": false
+  },
+  {
+   "year": 1978,
+   "title": "Daily Dispatch editor, Donald Woods, arrives in Britain with his family",
+   "text": "On 6 January 1978, Donald James Woods, editor of the banned Daily Dispatch a newspaper based in East London arrived in Britain with his family after fleeing South Africa via Lesotho and Botswana…",
+   "url": "https://sahistory.org.za/dated-event/daily-dispatch-editor-donald-woods-arrives-britain-his-family",
+   "cape_town": false
+  },
+  {
+   "year": 1995,
+   "title": "Joe Slovo dies",
+   "text": "Joe Slovo, the communist intellectual widely credited with being one of the masterminds of South Africa's national reconciliation, died after a long battle with cancer of the bone marrow. He was a…",
+   "url": "https://sahistory.org.za/dated-event/joe-slovo-dies",
+   "cape_town": false
+  },
+  {
+   "year": 2002,
+   "title": "ANC celebrates 90th anniversary",
+   "text": "On 6 January 2002, the African National Congress (ANC) celebrated its 90th Anniversary at a rally in Kings Park Stadium, Durban. ANC President Thabo Mbeki addressed the masses that came out in…",
+   "url": "https://sahistory.org.za/dated-event/anc-celebrates-90th-anniversary",
+   "cape_town": false
+  },
+  {
+   "year": 2005,
+   "title": "Makgatho Mandela dies",
+   "text": "Former president Nelson Mandela's only surviving son, Makgatho Mandela, died of HIV/AIDS in the Linksfield hospital in Johannesburg. His father put up a brave face and announced that his son had HIV…",
+   "url": "https://sahistory.org.za/dated-event/makgatho-mandela-dies",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1066,
+   "text": "Harold Godwinson, the last Anglo-Saxon monarch before the Norman Conquest, was crowned King of England.",
+   "url": "https://en.wikipedia.org/wiki/Harold_Godwinson",
+   "sa": false
+  },
+  {
+   "year": 1536,
+   "text": "The oldest European school of higher learning in the Americas, the Colegio de Santa Cruz, was founded in Tlatelolco, Mexico City.",
+   "url": "https://en.wikipedia.org/wiki/Colegio_de_Santa_Cruz_de_Tlatelolco",
+   "sa": false
+  },
+  {
+   "year": 1839,
+   "text": "The worst storm to impact Ireland in 300 years damaged or destroyed more than 20 per cent of houses in Dublin with 100-knot (190 km/h) winds.",
+   "url": "https://en.wikipedia.org/wiki/Night_of_the_Big_Wind",
+   "sa": false
+  },
+  {
+   "year": 1941,
+   "text": "During his State of the Union address, U.S. president Franklin D. Roosevelt presented his Four Freedoms (composite poster depicted) as fundamental freedoms that all people ought to enjoy.",
+   "url": "https://en.wikipedia.org/wiki/State_of_the_Union",
+   "sa": false
+  },
+  {
+   "year": 1992,
+   "text": "President Zviad Gamsakhurdia of Georgia and members of his government fled to Azerbaijan as opposition forces took control of Tbilisi in a military coup.",
+   "url": "https://en.wikipedia.org/wiki/Zviad_Gamsakhurdia",
+   "sa": false
+  }
+ ]
+}
