@@ -1,0 +1,79 @@
+{
+ "day": "01-07",
+ "south_africa": [
+  {
+   "year": 1908,
+   "title": "Cecilia Makiwane, first Black woman to become a professional nurse in South Africa, is registered.",
+   "text": "Cecelia Makiwane was born in Alice in the Eastern Cape in 1880. Initially she studied teaching and obtained a teaching certificate before she went to nursing school. When the first nurse’s training…",
+   "url": "https://sahistory.org.za/dated-event/cecilia-makiwane-first-black-woman-become-professional-nurse-south-africa-registered",
+   "cape_town": false
+  },
+  {
+   "year": 1919,
+   "title": "Bantu Women’s League protests against pass laws",
+   "text": "The Bantu Women's League (BWL) under its first president Charlotte Maxeke, undertook a passive resistance on 7 January 1919 against the application of pass laws to women. What precipitated the 1919…",
+   "url": "https://sahistory.org.za/dated-event/bantu-womens-league-protests-against-pass-laws",
+   "cape_town": false
+  },
+  {
+   "year": 1919,
+   "title": "Industrial and Commercial Workers Union is founded under Clements Kadalie",
+   "text": "The Industrial and Commercial Union later renamed the Industrial and Commercial Workers Union (ICU) was founded by Clements Kadalie, a young Nyassalander who spoke no Black South African language but…",
+   "url": "https://sahistory.org.za/dated-event/industrial-and-commercial-workers-union-founded-under-clements-kadalie",
+   "cape_town": false
+  },
+  {
+   "year": 1957,
+   "title": "African bus boycott lasting ten weeks is initiated in Johannesburg and Pretoria.",
+   "text": "When the Public Utility Transport Corporation (PUTCO) increased the bus fare in 1957, it was met with resistance from the public. More than 80 percent of the Black population lived below the poverty…",
+   "url": "https://sahistory.org.za/dated-event/african-bus-boycott-lasting-ten-weeks-initiated-johannesburg-and-pretoria",
+   "cape_town": false
+  },
+  {
+   "year": 1959,
+   "title": "Peter Mokaba is born",
+   "text": "Peter Mokaba, a notable freedom fighter and patriot, was born on 7 January 1959. Mokoba played a significant role in the struggle for freedom especially amongst the youth, and this determination was…",
+   "url": "https://sahistory.org.za/dated-event/peter-mokaba-born",
+   "cape_town": false
+  },
+  {
+   "year": 1982,
+   "title": "Tshifiwa Muofhe, a Lutheran Church elder suspected of complicity in the Sibasa Police Station bomb blast, dies in police custody",
+   "text": "In October 1981 Umkhonto we Sizwe (MK) operatives bombed Sibasa Police Station in independent Vendaland. Several policemen were killed in the attack. The Homeland was seized by fear and panic, with…",
+   "url": "https://sahistory.org.za/dated-event/tshifiwa-muofhe-lutheran-church-elder-suspected-complicity-sibasa-police-station-bomb",
+   "cape_town": false
+  }
+ ],
+ "world": [
+  {
+   "year": 1327,
+   "text": "The Parliament of 1327, which was instrumental in the transfer of the English Crown from King Edward II to his son, Edward III, began at the Palace of Westminster.",
+   "url": "https://en.wikipedia.org/wiki/Parliament_of_1327",
+   "sa": false
+  },
+  {
+   "year": 1797,
+   "text": "The Italian tricolour was first adopted as an official flag by the government of the Cispadane Republic.",
+   "url": "https://en.wikipedia.org/wiki/Flag_of_Italy",
+   "sa": false
+  },
+  {
+   "year": 1939,
+   "text": "French physicist Marguerite Perey identified francium, the last element to be discovered in nature rather than by synthesis.",
+   "url": "https://en.wikipedia.org/wiki/Marguerite_Perey",
+   "sa": false
+  },
+  {
+   "year": 1979,
+   "text": "The People's Army of Vietnam captured Phnom Penh, marking the end of large-scale fighting in the Cambodian–Vietnamese War.",
+   "url": "https://en.wikipedia.org/wiki/People's_Army_of_Vietnam",
+   "sa": false
+  },
+  {
+   "year": 1993,
+   "text": "The Fourth Republic of Ghana was inaugurated with Jerry Rawlings, the country's former military ruler, as president.",
+   "url": "https://en.wikipedia.org/wiki/History_of_Ghana",
+   "sa": false
+  }
+ ]
+}
