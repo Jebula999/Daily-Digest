@@ -86,6 +86,36 @@
    ]
   },
   {
+   "id": "9ed46fbfbd",
+   "title": "Jesse Clegg live",
+   "category": "music",
+   "start": "2027-01-01T17:00+02:00",
+   "end": "2027-01-01T19:30+02:00",
+   "all_day": false,
+   "venue": "Camel Rock Restaurant",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/404020-jesse-clegg-live-at-camel-rock/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "64de81d587",
+   "title": "Oh So 2000's Freaky Friday",
+   "category": "other",
+   "start": "2027-01-01T21:00+02:00",
+   "end": "2027-01-02T03:00+02:00",
+   "all_day": false,
+   "venue": "Destiny Cape Town",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/413695-oh-so-2000s-freaky-friday/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2027-01-01"
+  },
+  {
    "id": "m-tweede-nuwe-jaar",
    "title": "Tweede Nuwe Jaar street parade",
    "category": "festivals",
@@ -101,6 +131,21 @@
    "added": "2026-12-28",
    "highlight": true,
    "blurb": "About 12,000 minstrel performers are expected on a free-to-watch 1.8 km route from Dixon Street; roads close from 06:00, so arrive early."
+  },
+  {
+   "id": "66dd749b32",
+   "title": "The Hip Hop Floor",
+   "category": "music",
+   "start": "2027-01-02T12:00+02:00",
+   "end": "2027-01-03T00:00+02:00",
+   "all_day": false,
+   "venue": "Rooftop on Bree",
+   "area": "Cape Town",
+   "price_from": null,
+   "url": "https://www.quicket.co.za/events/401588-the-hip-hop-floor/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2027-01-01"
   },
   {
    "id": "4eff11a0f8",
@@ -232,6 +277,21 @@
    "added": "2026-12-28",
    "highlight": true,
    "blurb": "Two South African Afro-jazz artists share the first Kirstenbosch concert of 2027; gates open at 16:00."
+  },
+  {
+   "id": "m-newlands-test",
+   "title": "Cricket: South Africa vs England, third Test (day one)",
+   "category": "sport",
+   "start": "2027-01-03T00:00+02:00",
+   "end": "2027-01-03T23:59+02:00",
+   "all_day": true,
+   "venue": "Newlands Cricket Ground",
+   "area": "Newlands",
+   "price_from": null,
+   "url": "https://www.capetownetc.com/news/over-6-000-extra-tickets-released-for-newlands-new-years-test/",
+   "source": "Cape Town ETC",
+   "description": "The first four days were reported sold out.",
+   "added": "2027-01-01"
   }
  ],
  "skipped": [
@@ -369,6 +429,7 @@
   "https://www.capetown.travel/steenberg-hotel-spa-unveils-refurbished-rooms-in-cape-town/",
   "https://www.capetown.travel/tweede-nuwe-jaar-2027-everything-you-need-to-know/",
   "https://www.capetown.travel/whats-on-cape-town-jan-mar-2027/",
+  "https://www.capetownetc.com/events/arts-and-culture/madame-zingaras-melanina-is-every-bit-as-magical-but-entirely-its-own-spectacle/",
   "https://www.capetownetc.com/events/cape-town-events-this-weekend-december-2026/",
   "https://www.capetownetc.com/events/cape-town-festive-lights-switch-on-record-crowd-2026/",
   "https://www.capetownetc.com/events/conrad-koch-brings-award-winning-puppet-comedy-show-to-cape-town-this-festive-season/",
