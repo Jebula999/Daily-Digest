@@ -145,7 +145,10 @@
    "url": "https://www.quicket.co.za/events/401588-the-hip-hop-floor/",
    "source": "Quicket",
    "description": "",
-   "added": "2027-01-01"
+   "added": "2027-01-01",
+   "sessions": [
+    "2027-01-02T12:00+02:00"
+   ]
   },
   {
    "id": "4eff11a0f8",
@@ -232,15 +235,30 @@
    "added": "2026-12-28"
   },
   {
+   "id": "m-newlands-test",
+   "title": "Cricket: South Africa vs England, third Test (day one)",
+   "category": "sport",
+   "start": "2027-01-03T00:00+02:00",
+   "end": "2027-01-03T23:59+02:00",
+   "all_day": true,
+   "venue": "Newlands Cricket Ground",
+   "area": "Newlands",
+   "price_from": null,
+   "url": "https://www.capetownetc.com/news/over-6-000-extra-tickets-released-for-newlands-new-years-test/",
+   "source": "Cape Town ETC",
+   "description": "The first four days were reported sold out.",
+   "added": "2027-01-01"
+  },
+  {
    "price_from": null,
    "description": "Free MyCiTi shuttle for match ticket holders from 12:30.",
    "added": "2026-12-28",
    "id": "m-stormers-bulls",
    "title": "Rugby: Stormers vs Bulls",
    "category": "sport",
-   "start": "2027-01-03T00:00+02:00",
-   "end": "2027-01-03T23:59+02:00",
-   "all_day": true,
+   "start": "2027-01-03T16:00+02:00",
+   "end": null,
+   "all_day": false,
    "venue": "DHL Stadium",
    "area": "Green Point",
    "url": "https://www.myciti.org.za/en/timetables/special-services/",
@@ -279,19 +297,19 @@
    "blurb": "Two South African Afro-jazz artists share the first Kirstenbosch concert of 2027; gates open at 16:00."
   },
   {
-   "id": "m-newlands-test",
-   "title": "Cricket: South Africa vs England, third Test (day one)",
-   "category": "sport",
-   "start": "2027-01-03T00:00+02:00",
-   "end": "2027-01-03T23:59+02:00",
-   "all_day": true,
-   "venue": "Newlands Cricket Ground",
-   "area": "Newlands",
+   "id": "66691554c7",
+   "title": "The NeverEnding Story: film screening and quiz",
+   "category": "film-talks",
+   "start": "2027-01-03T19:30+02:00",
+   "end": "2027-01-03T22:00+02:00",
+   "all_day": false,
+   "venue": "Theatre Arts",
+   "area": "Cape Town",
    "price_from": null,
-   "url": "https://www.capetownetc.com/news/over-6-000-extra-tickets-released-for-newlands-new-years-test/",
-   "source": "Cape Town ETC",
-   "description": "The first four days were reported sold out.",
-   "added": "2027-01-01"
+   "url": "https://www.quicket.co.za/events/410010-the-neverending-story-movie-screening-quiz-and-nostalgic-experience/",
+   "source": "Quicket",
+   "description": "",
+   "added": "2027-01-02"
   }
  ],
  "skipped": [
@@ -404,6 +422,11 @@
    "id": "202ee16a7f",
    "title": "The Saints - CrewcTicket - Biblio - 2 Jan - 3 Dance Floors - Black Dress Code - Book Now",
    "reason": "Repeat listing of The Saints at Biblio on 2 January"
+  },
+  {
+   "id": "21e34d6e78",
+   "title": "Elevate and Ignite",
+   "reason": "Fitness class and coaching promotion"
   }
  ],
  "articles_seen": [
